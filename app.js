@@ -22,7 +22,7 @@ const FMTS = {
   show:        "Шоу и спектакль",
 };
 const PRICE_OPTS = [
-  ["any", "Любая"], ["free", "Бесплатно"], ["300", "до 300 ₽"], ["700", "до 700 ₽"],
+  ["any", "Любая"], ["free", "Бесплатно"], ["300", "до 300 ₽"], ["700", "до 700 ₽"], ["1200", "до 1200 ₽"],
 ];
 const TRAVEL_OPTS = [["any", "Любая"], ["30", "до 30 мин"], ["45", "до 45 мин"], ["60", "до 1 часа"]];
 const DAY_OPTS = [["sat", "Суббота"], ["weekday", "Будни"]];
@@ -85,7 +85,7 @@ function score(e, c) {
   let s = e.boost || 0;
   if (e.teacher_pick === "proposed") s += 3;
   else if (e.teacher_pick) s += 1;
-  s += c.unknown ? 0 : c.total === 0 ? 3 : c.total <= 300 ? 2 : c.total <= 700 ? 1 : -1.5;
+  s += c.unknown ? 0 : c.total === 0 ? 3 : c.total <= 300 ? 2 : c.total <= 700 ? 1 : c.total <= 1200 ? -0.5 : -1.5;
   if (e.free_bus === "yes" || e.bus_included) s += 1;
   if ((e.formats || []).some((f) => f === "masterclass" || f === "interactive")) s += 1;
   if (e.take_home) s += 0.7;
@@ -142,6 +142,7 @@ function matches(e, c) {
   if (state.price === "free" && c.total > 0) return false;
   if (state.price === "300" && c.total > 300) return false;
   if (state.price === "700" && c.total > 700) return false;
+  if (state.price === "1200" && c.total > 1200) return false;
   if (state.travel !== "any" && (e._travel == null || e._travel > +state.travel)) return false;
   if (state.cat.size && !state.cat.has(e.cat)) return false;
   if (state.fmt.size && !(e.formats || []).some((f) => state.fmt.has(f))) return false;
