@@ -1,0 +1,2401 @@
+[
+ {
+  "id": "tsaritsyno-greenhouses",
+  "title": "Оранжереи Царицыно: сажаем семена",
+  "place": "Музей-заповедник «Царицыно», Первый оранжерейный корпус",
+  "program": "Уроки старого садовника",
+  "address": "Москва, Дольская ул., 1, стр. 32",
+  "lat": 55.6157,
+  "lon": 37.6889,
+  "cat": "nature",
+  "formats": [
+   "masterclass",
+   "tour"
+  ],
+  "teacher_pick": "proposed",
+  "age": "7+, для 1–2 классов",
+  "duration_min": 90,
+  "group_max": 15,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 650,
+   "text": "650 ₽ с участника, взрослые платят столько же. Группа 10–15 человек, класс можно разделить на две группы одновременно."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Ср–Вс по расписанию. Часы оранжерей: Ср–Чт и Вс 10:00–18:00, Пт–Сб 10:00–20:00.",
+  "season": "Круглый год",
+  "booking": "Экскурсионное бюро: +7 (495) 322-44-33, доб. 1141, buro_ts@culture.mos.ru. Сразу указать число детей и взрослых и запросить два одновременных сеанса. Срок и письмо от школы в карточке не указаны. Возможность автобуса на дату школа проверяет в Мосгортрансе: +7 (495) 951-08-67.",
+  "highlights": [
+   "Начнут в Первой оранжерее",
+   "Увидят растения, которые выращивали для императорского стола",
+   "Узнают, как заморские овощи попали в Россию",
+   "Посадят семена с садовником"
+  ],
+  "take_home": "горшочек с посаженными семенами",
+  "cautions": "В группе до 15 человек — класс делят на две группы, они идут одновременно. Сопровождающие платят по 650 ₽.",
+  "boost": 1,
+  "photo": "img/tsaritsyno-greenhouses.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Moscow_Tsaritsyno_First_Greenhous_2025-08-31_6875.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow_Tsaritsyno_First_Greenhous_2025-08-31_6875.jpg",
+  "photo_credit": "Mike1979 Russia / Wikimedia Commons · CC BY-SA 3.0",
+  "sources": [
+   "https://tsaritsyno-museum.ru/events/education/p/uroki-starogo-sadovnika/",
+   "https://tsaritsyno-museum.ru/park/locations/pervyj-oranzherejnyj-korpus/",
+   "https://tsaritsyno-museum.ru/the_museum/prices-and-benefits/",
+   "https://tsaritsyno-museum.ru/the_museum/press-center/news/ng-tusovka/",
+   "https://tsaritsyno-museum.ru/education/proekt-uchebnyj-den-v-muzee/",
+   "https://tsaritsyno-museum.ru/events/tours/p/ekskursiya-dve-oranzherei/",
+   "https://www.bebeshka.info/moskva/oranzhereynyy-kompleks-557675/",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://commons.wikimedia.org/wiki/File:Moscow_Tsaritsyno_First_Greenhous_2025-08-31_6875.jpg",
+   "https://tsaritsyno-museum.ru/events/education/p/zapovednye-progulki/",
+   "https://tsaritsyno-museum.ru/uploads/2025/11/Marshruty-ot-stantsij-metro-do-vhoda-v-muzej-TSaritsyno.pdf#page=2"
+  ]
+ },
+ {
+  "id": "moscow-zoo",
+  "title": "Московский зоопарк",
+  "place": "Московский государственный зоологический парк",
+  "program": "Животный мир разных континентов",
+  "address": "Москва, Большая Грузинская ул., 1. Действующий вход у метро «Баррикадная»: Большая Грузинская ул., 8, стр. 3.",
+  "lat": 55.761178,
+  "lon": 37.579331,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "1–11 классы",
+  "duration_min": 90,
+  "group_max": 20,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Вход для детей с московской регистрацией бесплатный, взрослый билет — 1 700 ₽. Экскурсовод по желанию: ориентир 7 500 ₽ за группу до 10 человек (по сторонним сайтам, уточнить в зоопарке)."
+  },
+  "free_bus": "no",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Групповые экскурсии по записи. Раздел экскурсий показывает часы касс 09:00–17:00. Слот для класса нужно согласовать.",
+  "season": "Зоопарк работает круглый год",
+  "booking": "Выбрать групповую экскурсию на сайте зоопарка. Адрес для вопросов об экскурсиях по его официальному каналу: education@moscowzoo.ru.",
+  "highlights": [
+   "Увидят животных из разных частей света",
+   "Узнают, как связаны животные и места, где они живут",
+   "Услышат о редких видах и о том, как их охраняют"
+  ],
+  "cautions": "Почти всё — на улице, лучше весной. Основной вход сейчас на ремонте. В будни можно бесплатно по «Учебному дню в музее».",
+  "photo": "img/moscow-zoo.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Open-air_exposition_Animals_of_Africa_in_Moscow_Zoo.jpg/1280px-Open-air_exposition_Animals_of_Africa_in_Moscow_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Open-air_exposition_Animals_of_Africa_in_Moscow_Zoo.jpg",
+  "photo_credit": "Dmitry Ivanov, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://moscowzoo.ru/visitors/excursions",
+   "https://moscowzoo.ru/visitors/tickets",
+   "https://mos-tour.com/tours/ekskursiya_v_moskovskij_zoopark/",
+   "https://moskvaved.ru/populyarnye-ekskursii/fermy-i-pitomniki/ekskursiya-v-moskovskiy-zoopark/",
+   "https://t.me/s/Moscowzoo_official?before=4497",
+   "https://www.mos.ru/upload/documents/files/4084/Prikaz699_ODot15avgusta.pdf#page=2",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_-_Moscow_zoo%2C_Moscow.jpg",
+   "https://moscowzoo.ru/visitors/tickets/buy-ticket",
+   "https://7holmov-moscow.ru/blog/zoopark",
+   "https://moscowzoo.moscow/kupit-bilet"
+  ]
+ },
+ {
+  "id": "moskvarium",
+  "title": "Москвариум: акулы и скаты",
+  "place": "Центр океанографии и морской биологии «Москвариум»",
+  "program": "Тайны царства Нептуна",
+  "address": "Москва, просп. Мира, 119, стр. 23, ВДНХ",
+  "lat": 55.83331,
+  "lon": 37.6194,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "младшие школьники",
+  "duration_min": 50,
+  "group_max": 35,
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 1100,
+   "group_rub": 8000,
+   "group_covers": 20,
+   "text": "Детский билет 1 100 ₽ в пятницу–воскресенье (950 ₽ в пн–чт). Экскурсия отдельно: 8 000 ₽ до 20 участников, 10 000 ₽ за 21–35. Взрослый билет 1 700 ₽."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Ежедневно, 10:00–20:00 по записи, кроме санитарных дней",
+  "season": "Круглый год",
+  "booking": "Форма заявки на странице экскурсии. Справочная: +7 (499) 677-77-77.",
+  "highlights": [
+   "Увидят акул, скатов и рыб-клоунов",
+   "Сравнят обитателей моря и рек",
+   "Узнают, как рыбы ориентируются в воде",
+   "Разберутся, что такое кораллы"
+  ],
+  "cautions": "Дорогой вариант: один детский билет уже 1 100 ₽. 18 января 2027 — санитарный день.",
+  "photo": "img/moskvarium.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/VDNKh_Moskvarium.jpg/1280px-VDNKh_Moskvarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:VDNKh_Moskvarium.jpg",
+  "photo_credit": "Dmitry Ivanov, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://moskvarium.ru/lectures/exkursiya-dlya-organizovanih-grup/tayni_carstva_neptyna/",
+   "https://moskvarium.ru/prices/",
+   "https://moskvarium.ru/about/news/spetsialnye-programmy-dlya-shkolnykh-grupp/",
+   "https://kartogid.ru/moskva-moskvarium.html"
+  ]
+ },
+ {
+  "id": "darwin-museum",
+  "title": "Дарвиновский музей: природа на ощупь",
+  "place": "Государственный Дарвиновский музей",
+  "program": "Познай себя — познай мир",
+  "address": "Москва, ул. Вавилова, 57, основное здание",
+  "lat": 55.690645,
+  "lon": 37.561471,
+  "cat": "nature",
+  "formats": [
+   "interactive"
+  ],
+  "age": "1–4 классы",
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 120,
+   "text": "Вход в музей по «Москвёнку» бесплатный, интерактивный центр — 120 ₽. Двое взрослых на группу от 15 детей проходят в центр бесплатно; полный взрослый билет — 720 ₽."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт, Ср, Пт–Вс 10:00–18:00, Чт 10:00–20:00. По четвергам после 18:00 вход через выставочный комплекс.",
+  "season": "Круглый год",
+  "booking": "Для школьных групп предусмотрены разовые входные билеты. Уточнить допустимое число участников на одном сеансе в экскурсионном бюро: +7 (499) 134-61-24, exburo@darwinmuseum.ru.",
+  "highlights": [
+   "Посмотрят на мир глазами мыши и с высоты птичьего полёта",
+   "Послушают, как бьётся сердце колибри",
+   "Померятся силой со слоном на интерактивном экспонате",
+   "Выполнят задания путеводителя"
+  ],
+  "cautions": "Интерактивный центр — для самостоятельного исследования по путеводителю. Экскурсовод заказывается отдельно.",
+  "boost": 1,
+  "photo": "img/darwin-museum.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Darvinovskiy_museum.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Darvinovskiy_museum.jpg",
+  "photo_credit": "Cybersky / Wikimedia Commons · CC BY-SA 3.0",
+  "sources": [
+   "https://www.darwinmuseum.ru/projects/event/poznaj-sebya-poznaj-mir",
+   "https://www.darwinmuseum.ru/pages/poznaj-sebya-poznaj-mir-1-4-kl",
+   "https://www.darwinmuseum.ru/section/ekskursii",
+   "https://www.darwinmuseum.ru/projects/constant-exp/info",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://base.garant.ru/414847458/",
+   "https://commons.wikimedia.org/wiki/File:Darvinovskiy_museum.jpg",
+   "https://www.komandirovka.ru/sights/moscow/gosudarstvennyiy-darvinovskiy-muzey/"
+  ]
+ },
+ {
+  "id": "aptekarsky-ogorod",
+  "title": "Аптекарский огород: тропические оранжереи",
+  "place": "Ботанический сад биологического факультета МГУ имени М. В. Ломоносова «Аптекарский огород»",
+  "program": "Мир живой природы: растения",
+  "address": "Москва, просп. Мира, 26, стр. 1",
+  "lat": 55.778789,
+  "lon": 37.636833,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "age": "Для младших школьников",
+  "duration_min": 50,
+  "group_max": 17,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 800,
+   "text": "В субботу — 800 ₽ со школьника. В будни до 17:00 — 9 000 ₽ за группу до 15 детей и 2 взрослых (600 ₽ на ребёнка)."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Будни и выходные по предварительной записи. Дневные цены действуют до 17:00.",
+  "season": "Оранжерейная тема — круглый год",
+  "booking": "Заявка на excursions@hortus.msu.ru или edubgmu@gmail.com. В письме указать состав группы, удобные даты и часы и телефон. Для выходных сверить контакт на странице экскурсий.",
+  "highlights": [
+   "Побывают в тропической оранжерее",
+   "Побывают в субтропической оранжерее",
+   "Познакомятся с живыми растениями двух климатических зон"
+  ],
+  "cautions": "Класс больше 15 детей придётся делить на две группы. В будни выходит дешевле, чем в субботу.",
+  "photo": "img/aptekarsky-ogorod.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/%D0%90%D0%BF%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_13.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BF%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_13.jpg",
+  "photo_credit": "Natalia Senatorova / Wikimedia Commons · CC BY-SA 4.0",
+  "sources": [
+   "https://www.hortus.msu.ru/uchebnyye-ekskursii.html",
+   "https://hortus.msu.ru/price-excursions.html",
+   "https://www.hortus.msu.ru/excursions.html",
+   "https://hortus.msu.ru/contacts.html",
+   "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BF%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_13.jpg"
+  ]
+ },
+ {
+  "id": "tsitsin-botanical-garden",
+  "title": "Ботанический сад: живые тропинки",
+  "place": "Главный ботанический сад имени Н. В. Цицина РАН",
+  "program": "Живые тропинки",
+  "address": "Москва, Ботаническая ул., 4, стр. 1, Лабораторный корпус. Старая фондовая оранжерея — стр. 2.",
+  "lat": 55.844289,
+  "lon": 37.589881,
+  "cat": "nature",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "6–11 лет",
+  "duration_min": 60,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 500,
+   "text": "500 ₽ с ребёнка для организованной группы от 10 детей, один взрослый на 10 детей бесплатно. Оранжерея — отдельно (600 ₽ льготный билет)."
+  },
+  "free_bus": "no",
+  "days": "Дата и время по согласованию с педагогом. Для организованных школьных групп оранжерея отдельно принимает заявки на будни.",
+  "season": "Лучше весной: программа проходит на улице",
+  "booking": "Педагог программы: +7 (966) 145-72-49, +7 (912) 865-11-97, телефон или WhatsApp. Оранжерея: +7 (495) 619-53-68, +7 (925) 494-76-54, greenhouse@gbsad.ru.",
+  "highlights": [
+   "Пройдут по лесным тропам и аллеям",
+   "Поищут необычные растения среди дубов",
+   "Узнают, кто ещё живёт в саду",
+   "Поиграют в игры о природе"
+  ],
+  "cautions": "Программа на улице и зависит от погоды. Оранжерея — отдельная экскурсия.",
+  "photo": "img/tsitsin-botanical-garden.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D1%8F_%D0%A4%D0%BE%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D1%80%D0%B5%D1%8F_%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B0%D0%B4%D0%B0_%2830552491733%29.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D1%8F_%D0%A4%D0%BE%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D1%80%D0%B5%D1%8F_%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B0%D0%B4%D0%B0_%2830552491733%29.jpg",
+  "photo_credit": "Gennady Grachev / Wikimedia Commons · CC BY 2.0",
+  "sources": [
+   "https://www.gbsad.ru/meropriyatiya",
+   "https://www.gbsad.ru/fondovaya-oranzhereya-bilety-i-abonementy",
+   "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D1%8F_%D0%A4%D0%BE%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BE%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D1%80%D0%B5%D1%8F_%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B0%D0%B4%D0%B0_%2830552491733%29.jpg",
+   "https://commons.wikimedia.org/wiki/Category:Laboratory_building_of_the_Moscow_Botanical_Garden_of_Academy_of_Sciences",
+   "https://gbsad.ru/doc/2026/delectus/MoscowIndexSeminum_2025-2026.pdf#page=3"
+  ]
+ },
+ {
+  "id": "timiryazev-biology-museum",
+  "title": "Биологический музей: жизнь леса",
+  "place": "Государственный биологический музей имени К. А. Тимирязева",
+  "program": "Жизнь леса",
+  "address": "Москва, Малая Грузинская ул., 15",
+  "lat": 55.764353,
+  "lon": 37.571533,
+  "cat": "nature",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "1–5 классы",
+  "duration_min": 60,
+  "group_max": 25,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 10000,
+   "group_covers": 25,
+   "text": "10 000 ₽ за экскурсию для группы до 25 человек. Вход по «Москвёнку» бесплатный, двое взрослых — бесплатно."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "По записи в часы музея: Вт, Ср, Пт, Сб 10:00–18:00, Чт 12:00–21:00, Вс 11:00–18:00. Последний вторник месяца санитарный.",
+  "season": "Круглый год",
+  "booking": "+7 (495) 544-38-38 или DFKU-excursioncultur@culture.mos.ru в рабочие дни музея до 16:00. Запись на январь–август открывается 1 декабря. Оплата в течение 7 календарных дней после заказа.",
+  "highlights": [
+   "Пройдут по залу как по смешанному лесу",
+   "Обсудят, кто живёт в кроне, в дуплах и под деревьями",
+   "Будут узнавать деревья по шишкам, плодам и семенам"
+  ],
+  "cautions": "У музея несколько площадок — место сбора уточнить при записи. Запись на январь–август открылась 1 декабря.",
+  "photo": "img/timiryazev-biology-museum.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hall_5_of_rusian_state_biological_museum_named_after_timiryazev.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Hall_5_of_rusian_state_biological_museum_named_after_timiryazev.jpg",
+  "photo_credit": "Sakrob / Wikimedia Commons · CC BY-SA 3.0",
+  "sources": [
+   "https://gbmt.ru/ru/excursion/zhizn-lesa/",
+   "https://www.gbmt.ru/ru/excursion/cost/",
+   "https://www.gbmt.ru/ru/ticket/",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://base.garant.ru/414847458/",
+   "https://commons.wikimedia.org/wiki/File:Hall_5_of_rusian_state_biological_museum_named_after_timiryazev.jpg",
+   "https://commons.wikimedia.org/wiki/Category:Timiryazev_Museum",
+   "https://disk.yandex.ru/i/pey76zUezMSIhw"
+  ]
+ },
+ {
+  "id": "orlov-paleontology-museum",
+  "title": "Палеонтологический музей: динозавры",
+  "place": "Палеонтологический музей имени Ю. А. Орлова Палеонтологического института имени А. А. Борисяка РАН",
+  "program": "Знакомьтесь: динозавры!",
+  "address": "Москва, Профсоюзная ул., 123",
+  "lat": 55.624246,
+  "lon": 37.514248,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "age": "1–4 классы",
+  "duration_min": 60,
+  "group_max": 15,
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 300,
+   "group_rub": 6000,
+   "group_covers": 15,
+   "text": "Экскурсия 6 000 ₽ за группу до 15 человек плюс билет: школьный 300 ₽, взрослый 600 ₽."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Ср–Вс 10:00–18:00, вход до 17:15. Экскурсия по записи.",
+  "season": "Круглый год",
+  "booking": "+7 (495) 339-45-44, +7 (916) 996-81-34, Ср–Вс 11:00–18:00. Уточнить возможность двух параллельных групп.",
+  "highlights": [
+   "Побывают в части зала палеозоя и в зале мезозоя",
+   "Увидят скелеты динозавров",
+   "Узнают о предках динозавров и сравнят разные виды"
+  ],
+  "cautions": "Класс больше 15 человек делят на две группы. Каждый третий четверг вход до 18 лет бесплатный, но без экскурсии.",
+  "boost": 0.5,
+  "photo": "img/orlov-paleontology-museum.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paleontology_museum_moscow.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Paleontology_museum_moscow.jpg",
+  "photo_credit": "Arseny / Wikimedia Commons · общественное достояние",
+  "sources": [
+   "https://www.paleo.ru/museum/excursions/",
+   "https://www.paleo.ru/museum/excursions/detail.php?ELEMENT_ID=11580",
+   "https://www.paleo.ru/museum/visitors/",
+   "https://www.paleo.ru/museum/",
+   "https://experience.tripster.ru/sights/246931-paleontologicheskij-muzej-im-yu-a-orlova/",
+   "https://commons.wikimedia.org/wiki/File:Paleontology_museum_moscow.jpg"
+  ]
+ },
+ {
+  "id": "kuzminki-ecocenter",
+  "title": "Экоцентр «Кузьминки»: козы и птицы",
+  "place": "Эколого-просветительский центр «Кузьминки» Государственного природоохранного центра Москвы",
+  "program": "Коза-дереза",
+  "address": "Москва, Кузьминская ул., 10, стр. 1, экоцентр у вольерного комплекса",
+  "lat": 55.693358,
+  "lon": 37.788171,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "age": "6+",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Интерактивная экскурсия бесплатная по записи (данные 2024 года, уточнить)."
+  },
+  "free_bus": "no",
+  "days": "Группа по договорённости. Режим открытого доступа в тёплый сезон 2025 года — Вт–Вс 10:00–17:00. Сеансы 2027 года не опубликованы.",
+  "season": "Лучше в мае: вольеры на улице, больше птиц",
+  "booking": "+7 (495) 377-35-93, TuninskyOL@eco.mos.ru. Запросить дату, вместимость и точку высадки.",
+  "highlights": [
+   "Посмотрят на коз, овцу и белок",
+   "Узнают, как ухаживают за животными",
+   "В тёплый сезон увидят фазанов, гусей и других птиц"
+  ],
+  "cautions": "Программа на улице. Наличие программы в 2027 году нужно уточнить по телефону.",
+  "photo": "img/kuzminki-ecocenter.webp",
+  "photo_url": "https://mag.shkolamoskva.ru/wp-content/uploads/2018/03/Sloj-109-1.png",
+  "photo_page": "https://mag.shkolamoskva.ru/ekologo-prosvetitelskij-tsentr-kuzminki/",
+  "photo_credit": "Пресс-служба природно-исторического парка «Кузьминки-Люблино» / «Школа.Москва» · лицензия не указана",
+  "sources": [
+   "https://www.kuzpark.ru/kuzpark/ru/excursions/o_17503",
+   "https://mosecopros.ru/kuzminki",
+   "https://uv-kurier.ru/wp-content/uploads/2024/06/YVK_19_2024.pdf#page=14",
+   "https://mdn.ru/download/BED/2026/bed-2026_list.pdf#page=8",
+   "https://yandex.com/maps/?text=55.693358%2C37.788171",
+   "https://mag.shkolamoskva.ru/ekologo-prosvetitelskij-tsentr-kuzminki/",
+   "https://www.kuzpark.ru/kuzpark/ru/news/o_25122",
+   "https://uv-kurier.ru/2024/06/13/v-volernyj-kompleks-ekotsentra-kuzminki-vernulis-fazany/"
+  ]
+ },
+ {
+  "id": "kuskovo-eco-school",
+  "title": "Экошкола в Кусково",
+  "place": "Эколого-просветительский центр «Экошкола Кусково»",
+  "program": "Экологическая экспозиция с заданиями и викториной",
+  "address": "Москва, 3-я Музейная ул., 40, стр. 1",
+  "lat": 55.736563,
+  "lon": 37.797348,
+  "cat": "nature",
+  "formats": [
+   "interactive"
+  ],
+  "age": "1–11 классы",
+  "duration_min": 60,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Бесплатно по предварительной записи."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Ежедневно 10:00–17:00, перерыв 12:00–13:00, по записи. С 28 декабря 2026 по 10 января 2027 не работает.",
+  "season": "В даты очного тура сезона 2026/27",
+  "booking": "Предварительная запись в будни: +7 (495) 370-07-50.",
+  "highlights": [
+   "Пройдут по экологической экспозиции",
+   "Будут искать ответы среди экспонатов",
+   "Сыграют в экологическую викторину и посмотрят интерактивные стенды"
+  ],
+  "cautions": "До центра идти пешком по парку. Нужны бахилы или сменная обувь. Формат для целого класса уточнить по телефону.",
+  "boost": -0.5,
+  "photo": "img/kuskovo-eco-school.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Moscow_Kuskovo_Park_asv2018-08_img5.jpg/1280px-Moscow_Kuskovo_Park_asv2018-08_img5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow_Kuskovo_Park_asv2018-08_img5.jpg",
+  "photo_credit": "A.Savin, FAL, Wikimedia Commons",
+  "sources": [
+   "https://museum.cpm.moscow/museums/286",
+   "https://mosecopros.ru/kyskovo",
+   "https://ecolink.earth/ecopoints/3895/",
+   "https://www.runcity.org/ru/events/msk2023/routes/all/#checkpoint155",
+   "https://dobrove.ru/gde-i-kak-rabotaem/"
+  ]
+ },
+ {
+  "id": "kolomenskoe-bees",
+  "title": "Коломенское: свеча из пчелиного воска",
+  "place": "Московский государственный объединённый музей-заповедник «Коломенское — Измайлово», территория «Коломенское»",
+  "program": "Волшебная свеча",
+  "address": "Москва, просп. Андропова, 39, музей-заповедник «Коломенское». Усадьба пасечника: стр. 33.",
+  "lat": 55.66778,
+  "lon": 37.66667,
+  "cat": "craft",
+  "formats": [
+   "masterclass"
+  ],
+  "age": "6+",
+  "duration_min": 45,
+  "price": {
+   "kind": "unknown",
+   "text": "Цена мастер-класса для группы на сайте не опубликована — уточнить по телефону. Вход по «Москвёнку» бесплатный, взрослым нужен билет."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Для своей группы — по согласованию. Экспозиция Усадьбы пасечника работает Вт–Вс 10:00–18:00.",
+  "season": "Заказной мастер-класс без опубликованного ограничения по сезону",
+  "booking": "Форма «Отправить заявку на программу» в карточке. Экскурсионное бюро +7 (499) 614-88-80, доб. 1. Уточнить лимит класса и место сбора.",
+  "highlights": [
+   "Узнают, зачем пчёлам воск",
+   "Разберутся, что делает пасечник и как устроены соты",
+   "Свернут собственную свечу из вощины"
+  ],
+  "take_home": "свеча из вощины",
+  "cautions": "Цену для класса и место проведения уточнить в экскурсионном бюро. Взрослым нужен билет.",
+  "photo": "img/kolomenskoe-bees.webp",
+  "photo_url": "https://api.mgomz.ru/storage/post/1311/detail_image-5b9e6e90ac88d1c90c4b1fc1233afee4.jpg",
+  "photo_page": "https://www.mgomz.ru/ru/event/volshebnaya-svecha-kolomenskoe",
+  "photo_credit": "Музей-заповедник «Коломенское — Измайлово» · лицензия не указана",
+  "sources": [
+   "https://www.mgomz.ru/ru/event/volshebnaya-svecha-kolomenskoe",
+   "https://www.mgomz.ru/ru/event/volshebnaya-svecha_kolomenskoe",
+   "https://www.mgomz.ru/ru/exhibition/medovoe-kolomenskoe",
+   "https://www.mgomz.ru/ru/pages/contacts_kolomenskoe",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://base.garant.ru/414847458/",
+   "https://www.mos.ru/upload/documents/docs/Perechenmyzeev%281%29.pdf",
+   "https://www.mgomz.ru/ru/news/vhod-1-vremenno-zakryt",
+   "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5"
+  ]
+ },
+ {
+  "id": "msu-zoology-museum",
+  "title": "Зоологический музей МГУ",
+  "place": "Научно-исследовательский зоологический музей МГУ имени М. В. Ломоносова",
+  "program": "Звери и птицы Москвы и Подмосковья",
+  "address": "Москва, Большая Никитская ул., 2",
+  "lat": 55.755667,
+  "lon": 37.608417,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "age": "1–4 классы",
+  "duration_min": 45,
+  "group_max": 20,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 10000,
+   "group_covers": 20,
+   "text": "10 000 ₽ за группу до 20 школьников, вход детям и двум взрослым включён. Дополнительный взрослый — 500 ₽."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт–Вс по записи, в том числе суббота. Экскурсионное бюро обычно 10:00–17:00, Чт 12:00–18:00, Пн и последний Вт месяца закрыто.",
+  "season": "Круглый год",
+  "booking": "Запись по ссылке на странице школьных групп или по +7 (495) 629-39-48. Бронь подтверждает администратор звонком. Оплатить в течение 5 календарных дней; прибыть за 15 минут.",
+  "highlights": [
+   "Рассмотрят лося, кабана, лису и волка",
+   "Увидят филина, глухаря и серую цаплю",
+   "Обсудят животных, которые живут рядом, но редко попадаются на глаза"
+  ],
+  "cautions": "Класс больше 20 детей — две путёвки. Животные — музейные чучела, не живые.",
+  "photo": "img/msu-zoology-museum.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Moscow_MSU_Zoological_Museum_asv2021-07_img01.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow_MSU_Zoological_Museum_asv2021-07_img01.jpg",
+  "photo_credit": "A.Savin, Wikipedia · Free Art License",
+  "sources": [
+   "https://zmmu.org/schoolgroups",
+   "https://zmmu.org/tickets",
+   "https://bio.msu.ru/about-faculty/msu-zoological-museum/",
+   "https://commons.wikimedia.org/wiki/File:Moscow_MSU_Zoological_Museum_asv2021-07_img01.jpg"
+  ]
+ },
+ {
+  "id": "vdnh-city-farm",
+  "title": "Городская ферма на ВДНХ: альпаки",
+  "place": "Семейный парк «Городская ферма» на ВДНХ",
+  "program": "Школьная экскурсия с мастер-классами",
+  "address": "Москва, просп. Мира, 119, стр. 45, ВДНХ",
+  "lat": 55.839264,
+  "lon": 37.626331,
+  "cat": "nature",
+  "formats": [
+   "masterclass",
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "5–16 лет",
+  "duration_min": 120,
+  "group_max": 30,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 2500,
+   "text": "2 500 ₽ с ребёнка, группа 15–30 человек."
+  },
+  "free_bus": "no",
+  "days": "По записи. Часы площадки: будни 10:00–18:00, выходные 10:00–19:00.",
+  "season": "Круглый год по FAQ фермы",
+  "booking": "Заявка на сайте фермы. Телефоны +7 (495) 968-31-28, +7 (495) 589-15-74.",
+  "highlights": [
+   "Пройдут по ферме с гидом",
+   "Приготовят угощение для животных",
+   "Познакомятся с альпаками, козами и другими обитателями",
+   "Сделают игрушку из шерсти альпаки"
+  ],
+  "take_home": "игрушка из шерсти альпаки",
+  "cautions": "Самый дорогой вариант в списке. Часть программы — на улице.",
+  "photo": "img/vdnh-city-farm.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%A4%D0%B5%D1%80%D0%BC%D0%B0_%D0%92%D0%94%D0%9D%D0%A5.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%A4%D0%B5%D1%80%D0%BC%D0%B0_%D0%92%D0%94%D0%9D%D0%A5.jpg",
+  "photo_credit": "Wowhaus Architecture Bureau / Wikimedia Commons · CC BY-SA 4.0",
+  "sources": [
+   "https://gorodskayaferma.ru/events4you/shkolnye_ekskursii/",
+   "https://gorodskayaferma.ru/contacts/",
+   "https://gorodskayaferma.ru/faq/",
+   "https://vdnh.ru/events/1898/",
+   "https://archi.ru/projects/russia/10739/gorodskaya-ferma-na-vdnh-2-ochered",
+   "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%A4%D0%B5%D1%80%D0%BC%D0%B0_%D0%92%D0%94%D0%9D%D0%A5.jpg",
+   "https://vdnh.ru/visitors/kak-dobratsya-1/"
+  ]
+ },
+ {
+  "id": "fersman-mineral-museum",
+  "title": "Минералогический музей: камни и кристаллы",
+  "place": "Минералогический музей имени А. Е. Ферсмана РАН",
+  "program": "Знакомство с минералами",
+  "address": "Москва, Ленинский просп., 18, корп. 2",
+  "lat": 55.718851,
+  "lon": 37.592613,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "age": "1–4 классы",
+  "duration_min": 60,
+  "group_max": 10,
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 250,
+   "group_rub": 3000,
+   "group_covers": 8,
+   "text": "Экскурсия 3 000 ₽ на группу до 10 человек вместе со взрослыми, плюс вход: школьникам 250 ₽, взрослым 500 ₽."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Ср–Вс 11:00–18:00, касса до 17:30. Слот экскурсии по согласованию.",
+  "season": "Круглый год",
+  "booking": "+7 (916) 629-80-52, Пн–Пт 11:00–18:00. Музей проводит экскурсии нескольких групп почти одновременно по предварительной записи.",
+  "highlights": [
+   "Рассмотрят минералы разной формы и цвета",
+   "Узнают, чем минералы отличаются друг от друга",
+   "Увидят образцы из музейной коллекции"
+  ],
+  "cautions": "Класс придётся делить на 2–3 маленькие группы, у каждой свой взрослый.",
+  "photo": "img/fersman-mineral-museum.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Inside_The_Fersman_Museum.JPG",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Inside_The_Fersman_Museum.JPG",
+  "photo_credit": "Антон Черный / Wikimedia Commons · общественное достояние",
+  "sources": [
+   "https://fmm.ru/%D0%AD%D0%BA%D1%81%D0%BA%D1%83%D1%80%D1%81%D0%B8%D0%B8_%D0%B4%D0%BB%D1%8F_%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
+   "https://fmm.ru/%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%BF%D0%BE%D1%81%D0%B5%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9",
+   "https://fmm.ru/Infoframe.htm",
+   "https://fmm.ru/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F",
+   "https://commons.wikimedia.org/wiki/File:Inside_The_Fersman_Museum.JPG"
+  ]
+ },
+ {
+  "id": "cosmonautics-museum",
+  "title": "Музей космонавтики: рассказы о космосе",
+  "place": "Музей космонавтики",
+  "program": "«Рассказы о космосе» только для школьников города Москвы",
+  "address": "Москва, проспект Мира, 111",
+  "lat": 55.82271,
+  "lon": 37.639743,
+  "cat": "science",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "7+, 1–5 классы",
+  "duration_min": 60,
+  "group_max": 20,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 7000,
+   "group_covers": 20,
+   "text": "7 000 ₽ за группу до 20 человек — программа только для московских школьников. Вход по «Москвёнку» бесплатный."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "По слотам записи. Музей открыт во вт, ср, пт, вс 10:00–19:00, в чт и сб 10:00–21:00.",
+  "season": "В помещении, по календарю музея.",
+  "booking": "На сайте программы или по +7 (499) 750-23-00, доб. 1017 (пн–пт 10:00–19:00). Для бесплатных билетов у школы нужен приказ о выезде, у детей — карта или справка, у взрослых — документы на сопровождение и удостоверение личности.",
+  "highlights": [
+   "Узнать, как началась космическая эра",
+   "Обсудить полёты и работу космонавтов",
+   "Придумать свой сюжет о покорении космоса"
+  ],
+  "cautions": "Группа до 20 человек; для большего класса — слот на две группы.",
+  "boost": 1,
+  "photo": "img/cosmonautics-museum.webp",
+  "photo_url": "https://kosmo-museum.ru/uploads/ckeditor/pictures/6707/content_0018.jpg",
+  "photo_page": "https://kosmo-museum.ru/static_pages/istoriya-muzeya",
+  "photo_credit": "Музей космонавтики, открытая лицензия не указана.",
+  "sources": [
+   "https://m.kosmo-museum.ru/excursions/rasskazy-o-kosmose-dlya-moskovskikh-shkolnikov",
+   "https://m.kosmo-museum.ru/static_pages/stoimost-biletov",
+   "https://www.mos.ru/upload/documents/docs/594-PP%28posostoyaniuna06092021%29.pdf",
+   "https://base.garant.ru/414847458/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+   "https://tripse.ru/excursions/russia/moscow/sight-muzei-kosmonavtiki-283",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-planetarium",
+  "title": "Планетарий: Лунариум",
+  "place": "Московский Планетарий",
+  "program": "«Окружающий мир» в Лунариуме",
+  "address": "Москва, Садовая-Кудринская ул., 5, стр. 1",
+  "lat": 55.761489,
+  "lon": 37.583805,
+  "cat": "science",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "7+, 1–3 классы",
+  "duration_min": 90,
+  "group_max": 16,
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 720,
+   "group_rub": 3500,
+   "group_covers": 15,
+   "text": "Вход в Лунариум 720 ₽ с ребёнка плюс экскурсовод и радиогид 3 500 ₽ на группу до 15 детей и 1 взрослого. Звёздный зал — отдельно."
+  },
+  "free_bus": "no",
+  "weekdays": true,
+  "days": "Школьные группы — по датам и слотам из заявки; субботу уточнить.",
+  "season": "В помещении, по записи.",
+  "booking": "Форма на сайте, +7 (495) 221-76-90, доб. 2301, i.sakal@planetarium-moscow.ru. Срок выкупа сообщают в письме.",
+  "highlights": [
+   "Увидеть, как маятник Фуко показывает вращение Земли",
+   "Разобраться, почему меняются день, ночь и времена года",
+   "Попробовать создать облако или посмотреть, как возникает торнадо",
+   "Узнать, откуда берутся молнии, с помощью плазменного шара"
+  ],
+  "cautions": "В группе максимум 15 детей и 1 взрослый — класс делят на две группы.",
+  "photo": "img/moscow-planetarium.webp",
+  "photo_url": "https://www.yarko-yarko.com/assets/images/resources/98/large/vbul7002-hdr-preview.jpg",
+  "photo_page": "https://yarko-yarko.com/projects/museums/lunarium",
+  "photo_credit": "YARKO, портфолио проекта освещения. Открытая лицензия не указана.",
+  "sources": [
+   "https://planetarium-moscow.ru/excursions/tematicheskie-ekskursii-v-muzee-lunarium-3",
+   "https://www.planetarium-moscow.ru/visitors/faq/ekskursii",
+   "https://www.planetarium-moscow.ru/visitors/faq/o-planetarii",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "experimentanium",
+  "title": "Экспериментаниум: занимательная механика",
+  "place": "Музей занимательных наук «Экспериментаниум»",
+  "program": "«Занимательная механика»",
+  "address": "Москва, Ленинградский проспект, 80, корп. 11",
+  "lat": 55.8088,
+  "lon": 37.5111,
+  "cat": "science",
+  "formats": [
+   "interactive",
+   "tour"
+  ],
+  "age": "1–6 классы, 7–13 лет",
+  "duration_min": 45,
+  "group_max": 20,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 950,
+   "text": "950 ₽ с ребёнка при группе 10–20 детей, двое взрослых бесплатно."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Экскурсия по предварительному заказу, в том числе в выходные по доступности.",
+  "season": "В помещении, круглый год по записи.",
+  "booking": "Форма для групп, +7 (495) 120-05-20 или enjoy@experimentanium.ru.",
+  "highlights": [
+   "Разобраться, как небольшое усилие помогает перемещать тяжёлый груз",
+   "Посмотреть, почему можно выиграть перетягивание каната, применив физику",
+   "Исследовать силы и механизмы вместе с экскурсоводом"
+  ],
+  "cautions": "Для 21–25 детей нужны две группы. Дети пользуются экспонатами вместе со взрослыми.",
+  "photo": "img/experimentanium.webp",
+  "photo_url": "https://www.xn--80akahgvf5ajn1b2c.xn--p1ai/wp-content/uploads/2019/07/Experimentanium-4-1024x682.jpg",
+  "photo_page": "https://www.xn--80akahgvf5ajn1b2c.xn--p1ai/en/about/project-geography/moscow/experimentanium-museum-of-entertaining-sciences/",
+  "photo_credit": "Портал «Частные музеи России», открытая лицензия не указана.",
+  "sources": [
+   "https://experimentanium.ru/show/zanimatelnaya-mexanika.html",
+   "https://experimentanium.ru/excursions/",
+   "https://experimentanium.ru/schools/",
+   "https://experimentanium.ru/o-muzee/faq/",
+   "https://experimentanium.ru/howtoget/",
+   "https://www.bebeshka.info/moskva/eksperimentanium-58464/",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-transport-museum",
+  "title": "Музей транспорта Москвы",
+  "place": "Музей Транспорта Москвы",
+  "program": "«История наземного городского транспорта» для организованных групп",
+  "address": "Москва, Новорязанская ул., 27",
+  "lat": 55.772181,
+  "lon": 37.666057,
+  "cat": "city",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "школьные группы",
+  "group_max": 15,
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 800,
+   "text": "Вход школьнику 450 ₽ + экскурсовод 350 ₽ с ребёнка. Взрослый вход 700 ₽, один взрослый на 10 детей бесплатно. Площадка музея на ВДНХ (павильон 26) входит в «Музеи — детям»."
+  },
+  "free_bus": "no",
+  "saturday": false,
+  "weekdays": true,
+  "days": "Вт–пт в первой половине дня для организованных школьных групп.",
+  "season": "В помещении, по записи.",
+  "booking": "Форма заказа групповой экскурсии. Указать возраст детей, число взрослых, дату и телефон. По FAQ ответ возможен в течение 10 рабочих дней. Телефон экскурсионного бюро +7 (495) 369-26-75.",
+  "highlights": [
+   "Рассмотреть настоящий городской транспорт",
+   "Посмотреть, как менялись способы поездок по Москве",
+   "Испытать интерактивные установки по выбранному маршруту"
+  ],
+  "cautions": "Школьные группы — со вторника по пятницу в первой половине дня. Группа до 15 человек, класс делят на две.",
+  "photo": "img/moscow-transport-museum.webp",
+  "photo_url": "https://static.tildacdn.com/tild3665-3331-4961-b863-653664376531/IMG_5678.jpg",
+  "photo_page": "https://en.mtmuseum.ru/",
+  "photo_credit": "Музей Транспорта Москвы, экспонаты музея. Открытая лицензия не указана.",
+  "sources": [
+   "https://new.mtmuseum.ru/",
+   "https://www.mtmuseum.ru/excursion-order/",
+   "https://new.mtmuseum.ru/exc-form",
+   "https://new.mtmuseum.ru/benefits",
+   "https://mtmuseum.ru/contacts/",
+   "https://archi.ru/projects/russia/21454/muzei-transporta-moskvy",
+   "https://base.garant.ru/414847458/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-metro-museum",
+  "title": "Музей метро и кабина машиниста",
+  "place": "Центр профессионального развития молодёжи Московского транспорта и музей метро",
+  "program": "Обзорная экскурсия по музею метро",
+  "address": "Москва, станция метро «Деловой центр» Филёвской линии (бывшая «Выставочная»), выходы 4–5",
+  "lat": 55.7502,
+  "lon": 37.5408,
+  "cat": "city",
+  "formats": [
+   "tour"
+  ],
+  "age": "школьники",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Посещение бесплатное. Музей находится за турникетами — условия прохода группы уточнить при записи."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Музей ежедневно 10:00–18:00 по карточке Мосметро. Групповой слот уточняется по телефону.",
+  "season": "В помещении, по записи.",
+  "booking": "Предварительная запись на экскурсию по +7 (499) 321-64-61.",
+  "highlights": [
+   "Увидеть макеты поездов и подлинные предметы метро",
+   "Посмотреть, как устроена кабина машиниста",
+   "Узнать о работе машиниста, диспетчера и дежурного по станции"
+  ],
+  "cautions": "Музей за турникетами метро — проход группы и возраст уточнить при записи.",
+  "photo": "img/moscow-metro-museum.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Moscow_Metro_Museum_2025.jpg/1280px-Moscow_Metro_Museum_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow_Metro_Museum_2025.jpg",
+  "photo_credit": "HartOve, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://www.mosmetro.ru/passengers/services/career-guidance-center",
+   "https://sop.mosmetro.ru/proforientatsiya/muzej-moskovskogo-metro/",
+   "https://transport.mos.ru/mostrans/all_news/113698",
+   "https://t-j.ru/list/free-moscow-museums/",
+   "https://en.wikipedia.org/wiki/Delovoy_Tsentr_(Filyovskaya_line)",
+   "https://sop.mosmetro.ru/proforientatsiya/ekskursionnoe-byuro-metrotur/",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "vdnh-space-aviation",
+  "title": "ВДНХ: ракеты в павильоне «Космос»",
+  "place": "Центр «Космонавтика и авиация»",
+  "program": "Обзорная экскурсия для организованных школьных групп",
+  "address": "Москва, проспект Мира, 119, павильон № 34 «Космос»",
+  "lat": 55.835471,
+  "lon": 37.621154,
+  "cat": "science",
+  "formats": [
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "7+",
+  "duration_min": 45,
+  "group_max": 35,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Школьная обзорная экскурсия бесплатна по письму-заявке от школы, в будни. В субботу — платный квест «Школа юных космонавтов»: 7 800 ₽ на 11–15 детей."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": false,
+  "weekdays": true,
+  "days": "Бесплатная школьная экскурсия вт–пт 11:00–20:00 по согласованию, кроме выходных и праздников.",
+  "season": "В помещении, по записи; регулярный квест есть в афише.",
+  "booking": "Записаться минимум за 7 дней через форму, admin_museum@vdnh.ru или +7 (495) 544-34-00. После предварительного согласования отправить подписанную заявку с печатью школы. В день экскурсии привезти оригинал.",
+  "highlights": [
+   "Рассмотреть ракеты, космические корабли и полноразмерные макеты",
+   "Узнать, как сфотографировали обратную сторону Луны",
+   "Посмотреть на возвращённый с орбиты спускаемый аппарат",
+   "Увидеть лунный грунт"
+  ],
+  "cautions": "Бесплатно — только в будни (подходят среда и пятница). В субботу — платный квест до 15 детей.",
+  "boost": 1,
+  "photo": "img/vdnh-space-aviation.webp",
+  "photo_url": "https://s3.vdnh.ru/vdnhru/cache/2025/02/26/f0400386f9bfcf876e378bd60fd7d976527effc0.jpg/b0a8ffa6357b47c6e344b8102f6dfbf3.webp",
+  "photo_page": "https://vdnh.ru/news/1162/",
+  "photo_credit": "ВДНХ, фото экспоната «Восток». Открытая лицензия не указана.",
+  "sources": [
+   "https://vdnh.ru/events/space-excursions-for-schools/",
+   "https://vdnh.ru/students-and-teachers/",
+   "https://vdnh.ru/places/pavilon-34-centr-kosmonavtika-i-aviaciya/",
+   "https://vdnh.ru/events/ekskursiya-kvest-shkola-yunykh-kosmonavtov/",
+   "https://vdnh.ru/cosmos/tickets/",
+   "https://www.tourister.ru/world/europe/russia/city/moscow/museum/29764",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-lights",
+  "title": "Музей «Огни Москвы»: от лучины до фонаря",
+  "place": "Негосударственное учреждение культуры «Музей «Огни Москвы»",
+  "program": "«От лучины к лампочке»",
+  "address": "Москва, Армянский пер., 3–5, стр. 1",
+  "lat": 55.76085,
+  "lon": 37.63546,
+  "cat": "science",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "7+",
+  "price": {
+   "kind": "unknown",
+   "text": "Музей входит в «Музеи — детям»: вход по «Москвёнку» бесплатный. Цену экскурсии для класса уточнить в музее."
+  },
+  "free_bus": "yes",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Музей открыт пн–ср и вс 10:00–18:00, чт 12:00–20:00, пт 12:00–22:00, сб 10:00–20:00. Группы — по записи.",
+  "season": "В помещении, по записи.",
+  "booking": "Предварительно по +7 (495) 624-73-74 или moscowlights@mail.ru.",
+  "highlights": [
+   "Увидеть лучины, свечи и керосиновые лампы",
+   "Сравнить старые фонари с электрическими",
+   "Попробовать себя в роли фонарщика"
+  ],
+  "cautions": "Цену экскурсии для класса уточнить в музее. Музей в центре — место высадки автобуса согласовать заранее.",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moscow%2C_Armyansky_Lane%2C_3k1%2C_Museum_of_city_lighting_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow,_Armyansky_Lane,_3k1,_Museum_of_city_lighting_02.jpg",
+  "photo_credit": "Shuvaev, CC BY-SA 3.0, Wikimedia Commons",
+  "sources": [
+   "https://museum.cpm.moscow/museums/186",
+   "https://mos-tour.com/tours/ekskursiya_v_muzej_ogni_moskvy/",
+   "https://moskvaved.ru/ekskursii-v-muzei/ekskursiya-v-muzey-ogni-moskvy-master-klass-po-rospisi-svechey/",
+   "https://kartogid.ru/moskva-ogni-moskvy.html",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-fire-museum",
+  "title": "Музей пожарной охраны",
+  "place": "Музейно-выставочная экспозиция пожарной охраны ГУ МЧС России по г. Москве",
+  "program": "Групповая экскурсия по пожарной выставке с правилами безопасности",
+  "address": "Москва, ул. Дурова, 49",
+  "lat": 55.7785,
+  "lon": 37.6293,
+  "cat": "city",
+  "formats": [
+   "tour"
+  ],
+  "age": "школьники",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Бесплатно по предварительной записи."
+  },
+  "free_bus": "no",
+  "days": "Только по предварительной договорённости; опубликованные часы на Пречистенке относятся к другой экспозиции.",
+  "season": "В помещении, по записи.",
+  "booking": "Запись на Дурова по +7 (495) 684-45-38. Для визита в действующее подразделение порядок заявки определяет территориальное подразделение МЧС.",
+  "highlights": [
+   "Увидеть пожарное снаряжение разных лет",
+   "Узнать, как вызвать пожарных",
+   "Разобрать правила поведения при пожаре",
+   "Посмотреть обучающие мультфильмы в рамках детского формата"
+  ],
+  "cautions": "Субботу, возраст и размер группы уточнить по телефону.",
+  "sources": [
+   "https://moscow.mchs.gov.ru/deyatelnost/press-centr/poleznaya-informaciya/ekskursii-v-pozharno-spasatelnye-podrazdeleniya-moskvy",
+   "https://moscow.mchs.gov.ru/deyatelnost/press-centr/vse_novosti/4070387",
+   "https://www.bebeshka.info/moskva/muzey-pozharnoy-ohrany-656425/",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "naukograd-domodedovsky",
+  "title": "Технопарк «Наукоград»: кабина самолёта",
+  "place": "Детский технопарк «Наукоград» МФЮА и МАСИ, площадка «Домодедовский»",
+  "program": "Обзорная экскурсия «Знакомство»",
+  "address": "Москва, ул. Генерала Белова, 7А",
+  "lat": 55.623032,
+  "lon": 37.718489,
+  "cat": "science",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "с 6 лет",
+  "duration_min": 40,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 450,
+   "text": "450 ₽ с человека за обзорную экскурсию «Знакомство»."
+  },
+  "free_bus": "no",
+  "days": "По заявке; расписание групп и суббота не опубликованы.",
+  "season": "В помещении, по записи.",
+  "booking": "Форма на сайте, +7 (967) 180-19-92, naukograd.belova@mfua.ru. Указать площадку «Домодедовский».",
+  "highlights": [
+   "Зайти в настоящую кабину пилотов Ту-134",
+   "Посмотреть экспонаты об авиации и космосе",
+   "Познакомиться с лабораториями детского технопарка"
+  ],
+  "cautions": "Размер группы, цену для взрослых и время для 1 класса уточнить.",
+  "photo": "img/naukograd-domodedovsky.webp",
+  "photo_url": "https://www.mfua.ru/upload/img/news/2022/7170-03.png",
+  "photo_page": "https://www.mfua.ru/news/novyy-korpus-mfyua-domodedovskiy-vveden-v-ekspluatatsiyu/",
+  "photo_credit": "Пресс-служба МФЮА, открытая лицензия не указана.",
+  "sources": [
+   "https://naukograd.mfua.ru/school-day/",
+   "https://domod.mfua.ru/technopark/",
+   "https://yandex.com/maps/213/moscow/house/ulitsa_generala_belova_7a/Z04YcQZoTU0OQFtvfXpzcnxgZQ%3D%3D/panorama/",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "vdnh-museum",
+  "title": "Музей ВДНХ: макеты и кинохроника",
+  "place": "Музей ВДНХ",
+  "program": "Обзорная экскурсия для организованных школьных групп в музее ВДНХ",
+  "address": "Москва, проспект Мира, 119, стр. 228, правое крыло арки Главного входа",
+  "lat": 55.826611,
+  "lon": 37.638105,
+  "cat": "city",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "школьники",
+  "duration_min": 40,
+  "group_max": 20,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 2500,
+   "group_covers": 18,
+   "text": "2 500 ₽ за экскурсовода на группу 6–20 человек вместе со взрослыми, вход бесплатный."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт–вс 11:00–19:00, включая субботу. Пн — выходной.",
+  "season": "В помещении, по записи.",
+  "booking": "Минимум за 10 дней по +7 (495) 544-34-00, admin_museum@vdnh.ru или tour@vdnh.ru.",
+  "highlights": [
+   "Посмотреть, как выглядели первые павильоны",
+   "Рассмотреть мультимедийные макеты и старую кинохронику",
+   "Угадать, какие республики изображают скульптуры фонтана",
+   "Соотнести пары скульптур с павильонами"
+  ],
+  "cautions": "Группа до 20 человек вместе со взрослыми.",
+  "photo": "img/vdnh-museum.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Moscow._Central_pavilion_VDNKh_P5293171_2350.jpg/1280px-Moscow._Central_pavilion_VDNKh_P5293171_2350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow._Central_pavilion_VDNKh_P5293171_2350.jpg",
+  "photo_credit": "Alexxx1979, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://vdnh.ru/events/tematicheskie-ekskursii-dlya-shkolnikov-puteshestvie-vo-vremeni/",
+   "https://vdnh.ru/events/muzey-vdnkh/",
+   "https://vdnh.ru/places/muzey-vdnkh/",
+   "https://vdnh.ru/places/pavilon-rabochiy-i-kolkhoznitsa/",
+   "https://www.runcity.org/ru/events/keymsk2021/routes/history/",
+   "https://vdnh.ru/students-and-teachers/",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "kuskovo-estate",
+  "title": "Усадьба Кусково: музейные странности",
+  "place": "Государственный дворцово-парковый музей-заповедник «Останкино и Кусково», усадьба Кусково",
+  "program": "«Музейные странности»",
+  "address": "Москва, ул. Юности, 2, стр. 30 (сбор у входа; программа во Дворце)",
+  "lat": 55.733333,
+  "lon": 37.811111,
+  "cat": "history",
+  "formats": [
+   "interactive",
+   "tour"
+  ],
+  "age": "От 7 лет",
+  "duration_min": 60,
+  "group_max": 15,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 9000,
+   "group_covers": 15,
+   "text": "9 000 ₽ за группу до 15 человек, двое взрослых бесплатно. Вход во дворец по «Москвёнку» бесплатный."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "По сеансам музея, включая субботу по календарю.",
+  "season": "По записи. Дворец не отапливается.",
+  "booking": "Выбрать сеанс на странице «Детское Кусково» или позвонить +7 (495) 375-31-31. Сбор в стеклянном павильоне при входе за 15 минут.",
+  "highlights": [
+   "Вместе с экскурсоводом исследовать Дворец Шереметевых",
+   "Искать ответы на вопросы героя путеводителя",
+   "Разобраться, зачем деревья могли ставить на стол",
+   "Отгадать название необычной «науки»"
+  ],
+  "cautions": "Для класса больше 15 детей заложить два сеанса. Большая каменная оранжерея в этот маршрут не входит; её можно посетить отдельно. При опоздании на 30 минут и более музей может отказать.",
+  "photo": "img/kuskovo-estate.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Moscow._Kuskovo_Estate._Palace_P5172739_2600.jpg/1280px-Moscow._Kuskovo_Estate._Palace_P5172739_2600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow._Kuskovo_Estate._Palace_P5172739_2600.jpg",
+  "photo_credit": "Alexxx1979, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://kids.kuskovo.ru/",
+   "https://kuskovo.ru/posetitelyam/stoimost_biletov/",
+   "https://kuskovo.ru/posetitelyam/independent_visit/",
+   "https://kuskovo.ru/our-events/exhibitions/kuskovskaya_botanika/",
+   "https://www.mos.ru/upload/documents/docs/594-PP%28posostoyaniuna06092021%29.pdf",
+   "https://base.garant.ru/414847458/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+   "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Kouskovo",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-utilities-museum",
+  "title": "Музей городского хозяйства: как работает Москва",
+  "place": "Музей городского хозяйства Москвы",
+  "program": "Обзорная экскурсия",
+  "address": "Москва, проспект Мира, 119, стр. 5, ВДНХ, павильон № 5",
+  "lat": 55.828774,
+  "lon": 37.629543,
+  "cat": "city",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "школьники",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Вход и обзорная экскурсия бесплатные, по записи."
+  },
+  "free_bus": "no",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Сборные обзорные экскурсии вт–пт в 16:00 и 18:00, сб–вс в 12:00, 14:00, 16:00 и 18:00. Организованный класс записывают отдельно.",
+  "season": "В помещении, круглый год по записи.",
+  "booking": "Организованные группы записывают по +7 (495) 609-20-25.",
+  "highlights": [
+   "Посмотреть, как городские службы управляют Москвой",
+   "Узнать, откуда в доме вода, свет и тепло",
+   "Разобраться, из чего состоит городская дорога",
+   "Попробовать управлять городским освещением"
+  ],
+  "cautions": "Возраст, длительность и вместимость для класса согласовать по телефону.",
+  "photo": "img/moscow-utilities-museum.webp",
+  "photo_url": "https://s3.vdnh.ru/vdnhru/cache/2025/02/26/1d17cf93c230863eac5e620377805a56017a5b0e.jpg/094479b43002783e5941fc66c24c4e31.webp",
+  "photo_page": "https://vdnh.ru/places/pavilon-5-muzey-gorodskogo-hozyaystva-moskvy/",
+  "photo_credit": "ВДНХ, фото павильона № 5. Открытая лицензия не указана.",
+  "sources": [
+   "https://kghmuseum.ru/excursions/obzornaya-ekskursiya-v-muzee-gorodskogo-khozyaystva-moskvy",
+   "https://vdnh.ru/places/pavilon-5-muzey-gorodskogo-hozyaystva-moskvy/",
+   "https://vdnh.ru/events/obzornye-ekskursii-v-muzee-gorodskogo-khozyaystva-moskvy/",
+   "https://www.mos-gaz.ru/press-service/news/2022/06/01/1884",
+   "https://commons.wikimedia.org/wiki/Category:VDNKh_Moscow_Public_Utilities_Pavilion_(No_5)",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-scale-model",
+  "title": "Макет Москвы на ВДНХ",
+  "place": "Павильон «Макет Москвы»",
+  "program": "«Макет Москвы. Детская»",
+  "address": "Москва, проспект Мира, 119, ВДНХ, Сиреневая аллея, павильон «Макет Москвы»",
+  "lat": 55.834383,
+  "lon": 37.630089,
+  "cat": "city",
+  "formats": [
+   "interactive",
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "до 10 лет",
+  "duration_min": 25,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Вход и детская экскурсия бесплатные, группа от 10 человек по записи."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Павильон открыт вт–вс 10:00–20:00; групповые экскурсии по календарю.",
+  "season": "В помещении, по записи.",
+  "booking": "Минимум за день через сайт, приложение «Макет Москвы» или по +7 (925) 237-37-28, +7 (925) 237-37-29. Дождаться письма о подтверждении.",
+  "highlights": [
+   "Увидеть Москву сверху на большом макете",
+   "Найти Кремль, реки и парки",
+   "Отыскать вокзалы и другие городские ориентиры",
+   "Поучаствовать в игре с экскурсоводом"
+  ],
+  "cautions": "Детская экскурсия короткая — 20–25 минут. Хорошо совмещать с другим павильоном ВДНХ.",
+  "photo": "img/moscow-scale-model.webp",
+  "photo_url": "https://s3.vdnh.ru/vdnhru/cache/2025/09/10/dca9992bce962a57430b186f56a4ea07c63f0c13.jpg/cbdb9d17e94837a7804698d5efe357a3.webp",
+  "photo_page": "https://vdnh.ru/news/4378/",
+  "photo_credit": "ВДНХ, фото макета. Открытая лицензия не указана.",
+  "sources": [
+   "https://maketmoskvy.ru/ru/tours",
+   "https://maketmoskvy.ru/ru/contacts",
+   "https://maketmoskvy.ru/ru/news/novaya-ekskursionnaya-programma",
+   "https://tripse.ru/excursions/russia/moscow/sight-maket-moskvy-379",
+   "https://vdnh.ru/places/maket-moskvy/",
+   "https://www.mos.ru/upload/documents/files/5045/5_Prilojenie5.pdf#page=505"
+  ]
+ },
+ {
+  "id": "moscow-first-grader",
+  "title": "Музей московского образования: «Московский первоклассник»",
+  "place": "Музей московского образования имени академика Г. А. Ягодина, отдел ГБУ «Московский городской Дом учителя»",
+  "program": "Московский первоклассник",
+  "address": "Москва, Вишняковский переулок, 12, стр. 1",
+  "lat": 55.73599,
+  "lon": 37.62956,
+  "cat": "history",
+  "formats": [
+   "interactive",
+   "show"
+  ],
+  "teacher_pick": "proposed",
+  "age": "1–2 классы",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Бесплатно по предварительной записи."
+  },
+  "free_bus": "no",
+  "saturday": false,
+  "weekdays": true,
+  "days": "Музей работает только по пятницам, 10:00–17:00",
+  "days_label": "только пятница",
+  "season": "В учебном году, по опубликованным сеансам.",
+  "booking": "Предварительная запись по телефону +7 (495) 951-50-33. Уточнить, нужно ли письмо от школы.",
+  "highlights": [
+   "На «машине времени» отправляются в школу XIX века.",
+   "Садятся за старинные парты с откидными крышками.",
+   "Пишут перьевыми ручками и чернилами на уроке чистописания.",
+   "Участвуют в театрализованном уроке с актёрами в костюмах той эпохи."
+  ],
+  "cautions": "Только пятница. Мест мало, запись востребована. Бесплатного городского автобуса сюда нет: музей относится к системе образования, а не культуры.",
+  "boost": 1,
+  "photo": "img/moscow-first-grader.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/School_desk_-_Kolomna_local_museum.jpg/1280px-School_desk_-_Kolomna_local_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:School_desk_-_Kolomna_local_museum.jpg",
+  "photo_credit": "Иллюстрация: старинная школьная парта (Коломенский краеведческий музей) — Лапоть, CC0, Wikimedia Commons",
+  "sources": [
+   "https://museum.cpm.moscow/museums/230",
+   "https://www.zmsk.ru/zamoskvoreche/gazeta-vesti-zamoskvorechya/2025/VESTI_ZAM_09m.pdf#page=2",
+   "https://mgdu.dogm.mos.ru/directions-of-activities/the-moscow-museum-of-education/",
+   "https://www.mos.ru/upload/documents/files/6256/AktGIKE%28Vishnyakovskiiper12str1%29.pdf#page=8",
+   "https://www.edustandart.ru/moskovskih-pervoklassnikov-priglashayut-v-puteshestvie-na-mashine-vremeni-v-muzej-moskovskogo-obrazovaniya/",
+   "https://moscow.vibirai.ru/muzei/moskovskiy_muzey_obrazovaniya-514846",
+   "https://b2b.house/activepurchase/13b8d719-b750-4fd9-a895-10924ec5cb81_85600f31/",
+   "https://yandex.kz/maps/ru/org/muzey_moskovskogo_obrazovaniya/1145487513/?lang=ru",
+   "https://www.timeout.ru/msk/place/257"
+  ]
+ },
+ {
+  "id": "moscow-museum",
+  "title": "Музей Москвы: как строилась Москва",
+  "place": "Музей Москвы, главное здание",
+  "program": "Как Москва строилась",
+  "address": "Москва, Зубовский бульвар, 2, корпус 3 (на карте: 2, стр. 7)",
+  "lat": 55.73625,
+  "lon": 37.5941,
+  "cat": "history",
+  "formats": [
+   "interactive",
+   "masterclass"
+  ],
+  "age": "6–11 лет",
+  "duration_min": 80,
+  "group_max": 15,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 12000,
+   "group_covers": 15,
+   "text": "12 000 ₽ за группу 10–15 детей, двое взрослых бесплатно. Вход по «Москвёнку» бесплатный."
+  },
+  "free_bus": "yes",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Организованные группы по записи. Музей работает со вторника по воскресенье.",
+  "season": "В течение года, по записи.",
+  "booking": "Городское экскурсионное бюро +7 (495) 637-70-05, mosburo-mm@culture.mos.ru, на странице есть групповая заявка. Срок и письмо школы для этой программы не указаны.",
+  "highlights": [
+   "Выясняют, почему в старой Москве большинство домов были деревянными.",
+   "Знакомятся со старинными способами соединять брёвна без гвоздей.",
+   "Собирают деревянный дом из конструктора.",
+   "Разыгрывают новоселье по старинному обычаю."
+  ],
+  "cautions": "Класс больше 15 детей делят на две группы.",
+  "photo": "img/moscow-museum.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Moscow%2C_Zubovsky_Boulevard_2_%2819184019215%29.jpg/1280px-Moscow%2C_Zubovsky_Boulevard_2_%2819184019215%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow,_Zubovsky_Boulevard_2_(19184019215).jpg",
+  "photo_credit": "Gennady Grachev from Moscow, Russia, CC BY 2.0, Wikimedia Commons",
+  "sources": [
+   "https://mosmuseum.ru/tours/p/moskva-stroilas/",
+   "https://mosmuseum.ru/visitors/",
+   "https://mosmuseum.ru/kids/p/muzeynyiy-urok/",
+   "https://transport.mos.ru/mostrans/all_news/123000",
+   "https://yandex.by/maps/213/moscow/house/zubovskiy_bulvar_2s7/Z04Ycw5kSUwOQFtvfXtyd35mZA%3D%3D/",
+   "https://mosmuseum.ru/visitors/tikets/",
+   "https://www.museum-vnukovo.ru/museum/project/muzei-detyam",
+   "https://edu.mosmuseum.ru/tpost/ya1bo0lbo1-kurs-povisheniya-kvalifikatsii-dlya-eksk"
+  ]
+ },
+ {
+  "id": "moscow-archaeology",
+  "title": "Музей археологии: подземный мост",
+  "place": "Музей археологии Москвы, филиал Музея Москвы",
+  "program": "Сказки старого моста",
+  "address": "Москва, Манежная площадь, 1А",
+  "lat": 55.75632,
+  "lon": 37.61718,
+  "cat": "history",
+  "formats": [
+   "interactive",
+   "tour"
+  ],
+  "age": "6–7 лет",
+  "duration_min": 60,
+  "group_max": 15,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 7500,
+   "group_covers": 15,
+   "text": "7 500 ₽ за группу до 15 детей и 1 взрослого. Можно две группы одновременно."
+  },
+  "free_bus": "yes",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Группа по записи, телефон бронирования работает со вторника по субботу. Часы сеансов на 2027 год не опубликованы.",
+  "booking": "+7 (495) 692-00-20 (вт–сб), muzarhmos@culture.mos.ru. Музей может принять две группы одновременно. Письмо школы и срок подачи не указаны.",
+  "highlights": [
+   "Спускаются под Манежную площадь и видят остатки Воскресенского моста.",
+   "Узнают, почему река Неглинная и мост оказались под землёй.",
+   "Выполняют задания об археологических находках на бумаге.",
+   "Пробуют себя в роли строителей старинных мостов и переправ."
+  ],
+  "cautions": "Группа до 15 детей и 1 взрослый — для класса заказать две группы одновременно.",
+  "photo": "img/moscow-archaeology.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/ArhMoskowMuseum.jpg/1280px-ArhMoskowMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:ArhMoskowMuseum.jpg",
+  "photo_credit": "Qweasdqwe, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://mosmuseum.ru/tours/p/interactive-for-kids/",
+   "https://mosmuseum.ru/visitors/tikets/",
+   "https://mosmuseum.ru/tours/p/moscow/",
+   "https://museum.cpm.moscow/museums/161/map_main",
+   "https://mosmuseum.ru/visitors/",
+   "https://transport.mos.ru/mostrans/all_news/123000",
+   "https://guidebook.ru/moskva/manezhnaya-ploschad/muzey-arheologii-moskvi.html",
+   "https://www.museum-vnukovo.ru/museum/project/muzei-detyam"
+  ]
+ },
+ {
+  "id": "kolomenskoye-old-school",
+  "title": "Коломенское: урок во дворце царя",
+  "place": "Московский государственный объединённый музей-заповедник «Коломенское — Измайлово»",
+  "program": "Учиться — всегда пригодится",
+  "address": "Москва, проспект Андропова, 39, стр. 69, дворец царя Алексея Михайловича, вход со стороны метро «Каширская»",
+  "lat": 55.65869,
+  "lon": 37.65891,
+  "cat": "history",
+  "formats": [
+   "interactive",
+   "masterclass"
+  ],
+  "age": "7+",
+  "duration_min": 90,
+  "group_max": 30,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 10660,
+   "group_covers": 27,
+   "text": "От 10 660 ₽ за группу до 30 человек вместе со взрослыми."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Выставки работают вт–вс 10:00–18:00. Сеанс экскурсии по предварительному заказу.",
+  "season": "В дворцовых интерьерах. Календарь на весну 2027 года не найден.",
+  "booking": "+7 (499) 614-88-80, доб. 1. В карточке программы есть заказ экскурсии. Срок записи и письмо школы не указаны.",
+  "highlights": [
+   "Заходят в комнаты деревянного царского дворца.",
+   "Узнают, чему учили царских детей.",
+   "Пробуют писать гусиным пером.",
+   "Переводят старинные цифры в современные."
+  ],
+  "cautions": "Вход во дворец — со стороны Каширского шоссе. Цена указана «от» — уточнить при заказе.",
+  "boost": 1,
+  "photo": "img/kolomenskoye-old-school.webp",
+  "photo_url": "https://api.mgomz.ru/storage/post/367/detail_image-bfef86704e918d612c93d1a588ce2d40.jpeg",
+  "photo_page": "https://www.mgomz.ru/ru/excursion/uchitsya-vsegda-prigoditsya",
+  "photo_credit": "МГОМЗ, фото программы; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://www.mgomz.ru/ru/excursion/uchitsya-vsegda-prigoditsya",
+   "https://www.mgomz.ru/ru/pages/dlya-gruppovogo-posescheniya",
+   "https://api.mgomz.ru/storage/content_block/file/917/file-ebd859429a31e451d70bc6947796b141.pdf",
+   "https://transport.mos.ru/mostrans/all_news/123000",
+   "https://www.etovidel.net/sights/dvorec-alekseia-mihajlovicha/",
+   "https://www.mgomz.ru/ru/excursion/v-gostyah-u-russkih-gosudarei",
+   "https://www.museum-vnukovo.ru/museum/project/muzei-detyam"
+  ]
+ },
+ {
+  "id": "tsaritsyno-palace",
+  "title": "Царицыно: загадки дворца",
+  "place": "Государственный музей-заповедник «Царицыно»",
+  "program": "Знакомство с Царицыно",
+  "address": "Москва, ул. Дольская, 1, Большой дворец и парк",
+  "lat": 55.61611,
+  "lon": 37.68278,
+  "cat": "history",
+  "formats": [
+   "interactive",
+   "tour"
+  ],
+  "age": "6–7 лет, первоклассники",
+  "duration_min": 60,
+  "group_max": 15,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 600,
+   "text": "600 ₽ с участника, программа для первоклассников. Вход по «Москвёнку» бесплатный."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "По записи. Часы музея: вт–чт и вс 10:00–18:00, пт–сб 10:00–20:00.",
+  "booking": "+7 (495) 322-44-33, доб. 1142. От 10 до 15 человек, две группы можно провести одновременно. Срок и письмо школы не указаны.",
+  "highlights": [
+   "Ищут каменные ордена, цветы и «застывшие фейерверки» на зданиях парка.",
+   "Выполняют игровые задания в парадных залах Большого дворца.",
+   "Выясняют, кто охраняет дворцовые сокровища."
+  ],
+  "cautions": "Часть встречи — на улице. Можно совместить в один день с оранжереями.",
+  "photo": "img/tsaritsyno-palace.webp",
+  "photo_url": "https://tsaritsyno-museum.ru/uploads/2023/03/kirpichi-uzory-arhitektura-7.jpg",
+  "photo_page": "https://tsaritsyno-museum.ru/events/education/p/znakomstvo-s-tsaritsyno/",
+  "photo_credit": "Музей-заповедник «Царицыно», фото программы; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://tsaritsyno-museum.ru/events/education/p/znakomstvo-s-tsaritsyno/",
+   "https://tsaritsyno-museum.ru/kids-2/school-interactive-programs/",
+   "https://tsaritsyno-museum.ru/events/education/p/skazka-imperatritsy/",
+   "https://transport.mos.ru/mostrans/all_news/123000",
+   "https://ru.wikipedia.org/wiki/Большой_Царицынский_дворец",
+   "https://www.museum-vnukovo.ru/museum/project/muzei-detyam"
+  ]
+ },
+ {
+  "id": "state-historical-museum",
+  "title": "Исторический музей: древняя Москва",
+  "place": "Государственный исторический музей",
+  "program": "Путешествие в Древнюю Москву XVI–XVII вв.",
+  "address": "Москва, Красная площадь, 1",
+  "lat": 55.75532,
+  "lon": 37.61772,
+  "cat": "history",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "1–2 классы",
+  "duration_min": 90,
+  "group_max": 15,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 12000,
+   "group_covers": 15,
+   "text": "12 000 ₽ за путёвку на группу до 15 школьников и одного взрослого."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Группы по предварительному заказу через музей.",
+  "booking": "Кнопка «Заказать экскурсию» в карточке. Экскурсионный центр: +7 (495) 692-37-31, visitor@shm.ru. Документы для оформляемого визита уточняются в центре.",
+  "highlights": [
+   "Совершат воображаемую прогулку через старинный московский торг.",
+   "Заглянут в дом горожанина и царские палаты.",
+   "Узнают, чем занимались ремесленники и кто охранял город.",
+   "Подержат копии старинных вещей."
+  ],
+  "cautions": "У музея нет парковки для автобуса. Класс делят на две группы.",
+  "photo": "img/state-historical-museum.webp",
+  "photo_url": "https://shm.ru/upload/iblock/13b/vtz81azvnkh3z4qdftlsm1gvgtnki3k7/IMG_0542_1.jpg",
+  "photo_page": "https://shm.ru/excursions/12120/",
+  "photo_credit": "Государственный исторический музей, фото программы; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://shm.ru/excursions/12120/",
+   "https://shm.ru/visit/services/gim/",
+   "https://shm.ru/visit/tickets/documents/",
+   "https://www.3dcheck.zkir.ru/RUS_TOP/R5963922",
+   "https://shm.ru/vash_vizit/"
+  ]
+ },
+ {
+  "id": "tretyakov-gallery",
+  "title": "Третьяковская галерея: первое путешествие",
+  "place": "Государственная Третьяковская галерея",
+  "program": "Первое путешествие по Третьяковской галерее",
+  "address": "Москва, Лаврушинский переулок, 10",
+  "lat": 55.74137,
+  "lon": 37.62016,
+  "cat": "art",
+  "formats": [
+   "tour"
+  ],
+  "age": "7+",
+  "price": {
+   "kind": "per_group",
+   "group_rub": 9500,
+   "group_covers": 15,
+   "text": "9 500 ₽ за экскурсию для группы; дети 7–17 лет с путёвкой проходят бесплатно. Размер группы уточнить (в расчёте — 15 детей)."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт–вс, здание открыто 10:00–21:00, вход до 20:00. Сеанс группы по записи.",
+  "booking": "Организованная группа через экскурсионное бюро +7 (495) 957-07-27. По памятке требуется ровно двое взрослых сопровождающих для формата школьной группы. Входные билеты для них оформляются при бронировании либо в кассе по направлению бюро.",
+  "highlights": [
+   "Знакомятся с историей галереи и её основателя.",
+   "Рассматривают «Утро в сосновом лесу».",
+   "Узнают, какие истории могут рассказать герои картин.",
+   "Встречаются с «Девочкой с персиками» Серова."
+  ],
+  "cautions": "Бесплатно проходят только двое взрослых. Размер группы уточнить в бюро.",
+  "photo": "img/tretyakov-gallery.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/State_Tretyakov_Gallery_Moscow.jpg/1280px-State_Tretyakov_Gallery_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:State_Tretyakov_Gallery_Moscow.jpg",
+  "photo_credit": "Bernt Rostad from Oslo, Norway, CC BY 2.0, Wikimedia Commons",
+  "sources": [
+   "https://www.tretyakovgallery.ru/excursions/o/pervoe-puteshestvie-po-tretyakovskoy-galeree/",
+   "https://www.tretyakovgallery.ru/for-visitors/excemption/",
+   "https://www.tretyakovgallery.ru/upload/iblock/ac6/7u4lf4i0jv42vvcc811u4nxdqdoh3j99.pdf",
+   "https://www.russian-goldenring.ru/sights/634/"
+  ]
+ },
+ {
+  "id": "pushkin-museum",
+  "title": "Пушкинский музей: сокровища дракона",
+  "place": "Государственный музей изобразительных искусств имени А. С. Пушкина",
+  "program": "Сокровища дракона",
+  "address": "Москва, ул. Волхонка, 12, Главное здание",
+  "lat": 55.74694,
+  "lon": 37.60611,
+  "cat": "art",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "1–3 классы",
+  "duration_min": 75,
+  "group_max": 15,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 14000,
+   "group_covers": 15,
+   "text": "14 000 ₽ за путёвку для школьной группы до 15 детей, вход детей и взрослых включён."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Школьные группы по сеансам бронирования сайта и экскурсионного бюро.",
+  "booking": "Онлайн или электронная заявка, справки +7 (495) 697-74-12, excurs@arts-museum.ru. Минимум двое взрослых, до 17 человек вместе с ними. Письмо на бланке нужно для льготного тарифа профильной школы.",
+  "highlights": [
+   "Ищут героев, которые смогут победить дракона и вернуть сокровища.",
+   "В картинах и скульптурах встречают Минотавра, Тритона и грифона.",
+   "Знакомятся с разными видами искусства и с музейными слепками."
+  ],
+  "cautions": "Класс больше 15 детей делят на две группы со сдвигом старта на 15 минут.",
+  "photo": "img/pushkin-museum.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pushkin_Museum_of_Fine_Arts_Volkhonka_str_12_str_1_2016-04-12_2387.jpg/960px-Pushkin_Museum_of_Fine_Arts_Volkhonka_str_12_str_1_2016-04-12_2387.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Pushkin_Museum_of_Fine_Arts_Volkhonka_str_12_str_1_2016-04-12_2387.jpg",
+  "photo_credit": "Mike1979 Russia, Wikimedia Commons, CC BY-SA 4.0.",
+  "sources": [
+   "https://pushkinmuseum.art/visitors/excursions/temi_ekskursiy_detskie/index.php",
+   "https://pushkinmuseum.art/visitors/excursions/detgroups/faq/index.php",
+   "https://www.pushkinmuseum.art/visitors/school.php",
+   "https://pushkinmuseum.art/visitors/excursions/detgroups/rules/index.php?lang=ru",
+   "https://ru.wikipedia.org/wiki/Главное_здание_Пушкинского_музея"
+  ]
+ },
+ {
+  "id": "izmailovo-bread",
+  "title": "Кремль в Измайлово: музей хлеба",
+  "place": "Музей хлеба, культурно-развлекательный комплекс «Кремль в Измайлово»",
+  "program": "Хлеб наш насущный",
+  "address": "Москва, Измайловское шоссе, 73Ж, Дворец русской трапезы, 3-й этаж",
+  "lat": 55.79472,
+  "lon": 37.75028,
+  "cat": "craft",
+  "formats": [
+   "tour"
+  ],
+  "age": "6+",
+  "duration_min": 20,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 400,
+   "text": "400 ₽ с человека при группе от 11 человек, один взрослый на 10–20 детей бесплатно. С выпечкой плюшки — 1 500 ₽."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Группы по записи. Субботний сеанс подтверждается при бронировании.",
+  "booking": "Кнопка бронирования групповых программ на сайте Кремля. Срок и необходимость письма не указаны.",
+  "highlights": [
+   "Узнают, откуда взялся хлеб и как выращивали зерно.",
+   "Увидят старинную утварь и орудия для обработки зерна.",
+   "Познакомятся с обычаями, связанными с хлебом."
+  ],
+  "cautions": "Экскурсия короткая — 20 минут. Лучше вместе с росписью игрушки в соседнем музее.",
+  "photo": "img/izmailovo-bread.webp",
+  "photo_url": "https://www.kremlin-izmailovo.com/sites/default/files/inline-images/IMG_20260818_145207_004.jpg",
+  "photo_page": "https://www.kremlin-izmailovo.com/muzei/muzey-hleba",
+  "photo_credit": "Кремль в Измайлово, фото Музея хлеба; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://www.kremlin-izmailovo.com/muzey-khleba-programmy",
+   "https://www.kremlin-izmailovo.com/muzei/muzey-hleba",
+   "https://yesgo.io/ru/russia/moscow/izmailovsky-kremlin"
+  ]
+ },
+ {
+  "id": "ochakovo-production",
+  "title": "Завод «Очаково»: как делают квас",
+  "place": "Московский пиво-безалкогольный комбинат «Очаково», Музей традиционных русских напитков",
+  "program": "Экскурсия для детей в организованной группе",
+  "address": "Москва, ул. Рябиновая, 44",
+  "lat": 55.67452,
+  "lon": 37.43474,
+  "cat": "production",
+  "formats": [
+   "tour"
+  ],
+  "age": "7+",
+  "duration_min": 90,
+  "group_max": 40,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 1000,
+   "text": "С 1 января 2027 года — 1 000 ₽ для ребёнка, 1 500 ₽ для взрослого."
+  },
+  "free_bus": "no",
+  "days": "Музей открыт ежедневно 10:00–21:00, детский сеанс по предварительному согласованию.",
+  "booking": "+7 (495) 785-39-07, excursion@ochakovo.ru, ссылка связи на сайте. Срок записи и письмо школы не указаны.",
+  "highlights": [
+   "Посещают действующее производство и узнают, как разливают напитки.",
+   "В «Избе квасовара» видят старинные вещи для приготовления кваса.",
+   "Пробуют безалкогольные напитки, квас и соки."
+  ],
+  "take_home": "сертификат на 200 ₽ в фирменный магазин",
+  "cautions": "Дегустация безалкогольных напитков — проверить для детей с пищевыми ограничениями.",
+  "photo": "img/ochakovo-production.webp",
+  "photo_url": "https://ochakovo.ru/wp-content/uploads/2024/12/0-2280h1520-excursia-1.jpg",
+  "photo_page": "https://ochakovo.ru/ekskursii/",
+  "photo_credit": "Фото с официальной страницы «Очаково»; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://ochakovo.ru/ekskursii/",
+   "https://ochakovo.ru/priglashaem-na-ekskursiyu-v-ochakovo/",
+   "https://kartogid.ru/moskva-muzey-traditsionnyh-russkih-napitkov.html"
+  ]
+ },
+ {
+  "id": "mishka-chocolate",
+  "title": "Музей шоколада «Мишка»: свои конфеты",
+  "place": "Музей истории шоколада и какао «МИШКА», холдинг «Объединённые кондитеры»",
+  "program": "Обзорная экскурсия с мастер-классом без посещения производства",
+  "address": "Москва, ул. Малая Красносельская, 7, вход со стороны ул. Лобачика, 1, стр. 1",
+  "lat": 55.78684,
+  "lon": 37.6589,
+  "cat": "production",
+  "formats": [
+   "masterclass",
+   "tour"
+  ],
+  "age": "6+",
+  "duration_min": 90,
+  "group_max": 35,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 1300,
+   "text": "Программа без посещения цеха — 1 300 ₽ с ребёнка."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Будни 11:00 и 14:00, суббота 10:00, 12:00, 14:30, 16:30.",
+  "booking": "Кнопка «Записаться» у нужной программы, +7 (495) 982-57-97, +7 (915) 027-65-77. Группы от 10 до 35 участников.",
+  "highlights": [
+   "Рассматривают старинные коробки от конфет, инструменты и шоколадные скульптуры.",
+   "Узнают историю шоколада и фабрик «Бабаевский» и «Красный Октябрь».",
+   "Делают четыре конфеты с начинками.",
+   "Пробуют фабричные конфеты."
+  ],
+  "take_home": "конфеты, сделанные своими руками",
+  "cautions": "В действующий цех пускают только с 8 лет — для первоклассников программа в музее. Проверить аллергии.",
+  "sources": [
+   "https://chokomuseum.ru/",
+   "https://chokomuseum.ru/visitingrules",
+   "https://yandex.by/maps/213/moscow/house/Z04YcAJoQEUDQFtvfXt5d3RnZA%3D%3D/"
+  ]
+ },
+ {
+  "id": "izmailovo-russian-toys",
+  "title": "Кремль в Измайлово: расписываем игрушку",
+  "place": "Музей русской игрушки, Кремль в Измайлово",
+  "program": "Плоская игрушка",
+  "address": "Москва, Измайловское шоссе, 73Ж",
+  "lat": 55.79472,
+  "lon": 37.75028,
+  "cat": "craft",
+  "formats": [
+   "masterclass"
+  ],
+  "age": "5+ для мастер-класса",
+  "duration_min": 40,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 600,
+   "text": "Мастер-класс 600 ₽ с участника. Школьная программа с экскурсией и росписью — 900 ₽ с человека от 11 детей."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Ср–вс, музей 10:00–18:00. Групповой час по записи.",
+  "booking": "«Бронирование групповых программ» на странице музея. Можно согласовать, поместится ли класс на мастер-классе и можно ли оплатить только его.",
+  "highlights": [
+   "Выбирают деревянную заготовку: например, бабочку, лошадку или зайца.",
+   "Распишут игрушку в музейной мастерской.",
+   "Забирают свою работу домой."
+  ],
+  "take_home": "расписанная деревянная игрушка",
+  "cautions": "Входит ли осмотр музея в цену мастер-класса, уточнить при записи. Можно совместить с музеем хлеба по соседству.",
+  "photo": "img/izmailovo-russian-toys.webp",
+  "photo_url": "https://www.kremlin-izmailovo.com/sites/default/files/inline-images/%D0%A1%D0%B2%D0%B5%D1%82%D0%B0.jpg",
+  "photo_page": "https://www.kremlin-izmailovo.com/muzey-russkoy-igrushki-programmy",
+  "photo_credit": "Кремль в Измайлово, фото программы Музея русской игрушки; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://www.kremlin-izmailovo.com/muzei/muzey-teatr-russkoy-igrushki",
+   "https://www.kremlin-izmailovo.com/muzey-russkoy-igrushki-programmy",
+   "https://yesgo.io/ru/russia/moscow/izmailovsky-kremlin"
+  ]
+ },
+ {
+  "id": "soyuzmultfilm",
+  "title": "«Союзмультфильм»: снимаем мультфильм",
+  "place": "Киностудия «Союзмультфильм», экскурсионная площадка «Союзмультклуб»",
+  "program": "Анимация без границ",
+  "address": "Москва, ул. Академика Королёва, 21, стр. 1",
+  "lat": 55.82103,
+  "lon": 37.60114,
+  "cat": "production",
+  "formats": [
+   "masterclass",
+   "tour"
+  ],
+  "age": "6+",
+  "duration_min": 120,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 1600,
+   "text": "Детский билет 1 600 ₽, взрослый 1 200 ₽, один взрослый на 10 детей бесплатно."
+  },
+  "free_bus": "no",
+  "days": "Клуб работает ежедневно 10:00–20:00 по предварительной записи. Сеанс группы согласуется отдельно.",
+  "booking": "+7 (495) 308-00-30. Экскурсия в составе группы, от 10 человек бронируют по телефону. Есть билетная кнопка на сайте.",
+  "highlights": [
+   "Посещают мультимедийный музей анимации и «Золотую коллекцию».",
+   "Смотрят авторскую анимацию в кинозале.",
+   "Дети создают свой мультфильм на мастер-классе.",
+   "Каждый ребёнок получает сувенир."
+  ],
+  "take_home": "сувенир киностудии",
+  "cautions": "Один из самых дорогих вариантов. Программа идёт 2 часа.",
+  "photo": "img/soyuzmultfilm.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Soyuzmultfilm_%282019-01-30%29_15.jpg/1280px-Soyuzmultfilm_%282019-01-30%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Soyuzmultfilm_(2019-01-30)_15.jpg",
+  "photo_credit": "Евгений Самарин, CC BY 4.0, Wikimedia Commons",
+  "sources": [
+   "https://souzmultclub.ru/programs/excursions/kinostudiya2/",
+   "https://souzmultclub.ru/programs/",
+   "https://prawdom.ru/dom.php?hm=akademikakoroleva77_21+%EF%BF%BD%EF%BF%BD%EF%BF%BD.1",
+   "https://souzmultclub.ru/contacts/",
+   "https://souzmult.ru/contacts"
+  ]
+ },
+ {
+  "id": "obraztsov-puppets",
+  "title": "Театр Образцова: музей кукол",
+  "place": "Музей театральных кукол Государственного академического Центрального театра кукол имени С. В. Образцова",
+  "program": "Путешествие по миру с куклами",
+  "address": "Москва, ул. Садовая-Самотёчная, 3",
+  "lat": 55.77417,
+  "lon": 37.61448,
+  "cat": "show",
+  "formats": [
+   "tour"
+  ],
+  "age": "6+",
+  "duration_min": 45,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 850,
+   "text": "850 ₽ с участника, один взрослый на 10 детей бесплатно."
+  },
+  "free_bus": "no",
+  "days": "Организованные группы по предварительной записи.",
+  "booking": "+7 (495) 699-55-53, puppetmuseum@mail.ru. Уточнить допустимый состав и время. Срок и письмо школы на странице не оговорены.",
+  "highlights": [
+   "Узнают, как появился театр кукол.",
+   "Посмотрят куклы из музейных запасников.",
+   "Сравнят театральных кукол и способы их управления.",
+   "Познакомятся с Петрушкой и его родственниками в разных странах."
+  ],
+  "cautions": "Экскурсия за кулисы театра — только с 12 лет; для 1 класса — музей кукол.",
+  "photo": "img/obraztsov-puppets.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D0%93%D0%90%D0%A6%D0%A2%D0%9A_1.jpg/960px-%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D0%93%D0%90%D0%A6%D0%A2%D0%9A_1.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D0%93%D0%90%D0%A6%D0%A2%D0%9A_1.jpg",
+  "photo_credit": "Teatrobraztsova2021, Wikimedia Commons, CC BY-SA 4.0.",
+  "sources": [
+   "https://puppet.ru/museum/events-of-children/gruppovye-ekskursii",
+   "https://www.puppet.ru/museum/posetitelyam",
+   "https://redkassa.ru/venue/teatr_kykol_obraztsova"
+  ]
+ },
+ {
+  "id": "victory-museum",
+  "title": "Музей Победы: «Вера в Победу»",
+  "place": "ФГБУК «Центральный музей Великой Отечественной войны 1941–1945 гг.» (Музей Победы)",
+  "program": "Путешествие в историю. Вера в Победу",
+  "address": "Москва, площадь Победы, 3",
+  "lat": 55.73059,
+  "lon": 37.50406,
+  "cat": "history",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "1 класс и старше",
+  "duration_min": 75,
+  "group_max": 25,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Бесплатная групповая экскурсия для московских школьников."
+  },
+  "free_bus": "no",
+  "weekdays": true,
+  "days": "Будни, по записи; субботу уточнить.",
+  "booking": "+7 (499) 449-81-81, info@victorymuseum.ru. Уточнить условия бесплатного входа для детей и взрослых, лимит сопровождающих и дату.",
+  "highlights": [
+   "Знакомятся с экспозицией «Подвиг народа» и выполняют задания в рабочей тетради.",
+   "Узнают, как помогали раненым и откуда пошло выражение «сестра милосердия».",
+   "Слушают истории об участии священнослужителей и людей разных конфессий в военные годы."
+  ],
+  "cautions": "Тема — история войны и милосердия, в том числе роль священнослужителей. Субботние даты не подтверждены.",
+  "photo": "img/victory-museum.webp",
+  "photo_url": "https://victorymuseum.ru/upload/resize_cache/iblock/d40/ohiyyltxmx4p69ivnhjj3fshrzzl9vkx/850_500_1/ANDR8118.jpg",
+  "photo_page": "https://victorymuseum.ru/excursions/podvig-naroda/puteshestvie-v-istoriyu-vera-v-pobedu-dlya-shkolnykh-grupp-moskvy/",
+  "photo_credit": "Музей Победы, фото программы; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://victorymuseum.ru/excursions/podvig-naroda/puteshestvie-v-istoriyu-vera-v-pobedu-dlya-shkolnykh-grupp-moskvy/",
+   "https://victorymuseum.ru/excursions/individualnye-ekskursii/?age=6%2B",
+   "https://victorymuseum.ru/excursions/sightseeing-tours/bitva-za-moskvu-pervaya-pobeda/",
+   "https://victorymuseum.ru/for-visitors/prices/",
+   "https://www.victorymuseum.ru/about/contacts/",
+   "https://experience.tripster.ru/sights/121125-muzej-pobedy/"
+  ]
+ },
+ {
+  "id": "roads-of-victory",
+  "title": "«Дороги Победы»: бесплатно с автобусом",
+  "place": "АНО «Агентство развития внутреннего туризма»",
+  "program": "Дороги Победы. Путешествия для школьников",
+  "address": "Москва, адрес зависит от маршрута. Офис оператора: Страстной бульвар, 13А",
+  "cat": "history",
+  "formats": [
+   "tour"
+  ],
+  "age": "1–11 классы",
+  "group_max": 50,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Бесплатно: автобус, экскурсовод и музей входят в программу."
+  },
+  "free_bus": "no",
+  "bus_included": true,
+  "no_location": true,
+  "days": "Дни поездок зависят от маршрута. Январская запись объявлена на 20 декабря 2026 года в 12:00. Общие правила также говорят о переносе бронирования с выходного на рабочий день, поэтому время нужно сверить у оператора.",
+  "season": "Январская волна объявлена. Даты на февраль–май 2027 не опубликованы.",
+  "booking": "Запись через личный кабинет на anoarvt.ru 15 и 20 числа каждого месяца. На январь — 20 декабря 2026 в 12:00.",
+  "highlights": [
+   "Готовый маршрут по музеям и мемориалам Москвы с экскурсоводом",
+   "Автобус от школы и обратно включён",
+   "Для школьников 1–11 классов московских школ"
+  ],
+  "cautions": "Нужна группа 40–50 человек: до 46 детей и до 4 взрослых — значит, ехать вместе с параллельным классом. Каждый ребёнок может поехать только раз за учебный год. Тема — военно-патриотическая.",
+  "photo": "img/roads-of-victory.webp",
+  "photo_url": "https://anoarvt.ru/images/bus.jpg",
+  "photo_page": "https://anoarvt.ru/tours/besplatnye-ekskursii-po-moskve/",
+  "photo_credit": "АНО «АРВТ», изображение автобуса с официальной страницы; открытая лицензия на странице не указана.",
+  "sources": [
+   "https://anoarvt.ru/tours/besplatnye-ekskursii-po-moskve/",
+   "https://anoarvt.ru/tours/usloviya-uchastiya/",
+   "https://anoarvt.ru/images/dpmos/instruction.pdf",
+   "https://mosmuseum.ru/tours/p/moskva-stroilas/",
+   "https://shm.ru/excursions/12120/",
+   "https://victorymuseum.ru/excursions/podvig-naroda/puteshestvie-v-istoriyu-vera-v-pobedu-dlya-shkolnykh-grupp-moskvy/",
+   "https://rvio.ru/activities/news/bolee-30-000-shkolnikov-stolitsy-stali-uchastnikami-programmy-dorogi-pobedy"
+  ]
+ },
+ {
+  "id": "lyublino-estate",
+  "title": "Усадьба Люблино: масленичные забавы",
+  "place": "Музей-усадьба «Люблино», ГМЗ «Кузьминки-Люблино»",
+  "program": "Привычки милой старины",
+  "address": "Москва, ул. Летняя, 1, стр. 1, дворец Н. А. Дурасова",
+  "lat": 55.68893,
+  "lon": 37.74525,
+  "cat": "history",
+  "formats": [
+   "interactive"
+  ],
+  "age": "6+",
+  "duration_min": 60,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 600,
+   "text": "600 ₽ при бесплатном входе по «Москвёнку»; полный билет — 1 000 ₽. Чаепитие и мастер-класс — за отдельную плату."
+  },
+  "free_bus": "yes",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Экскурсия заказывается на дату. Усадьба работает вт–вс 10:00–18:00 в зимнем режиме, субботний сеанс по запросу.",
+  "days_label": "февраль–март",
+  "season": "Только в масленичный сезон, февраль–март 2027",
+  "booking": "+7 (495) 350-15-53 или +7 (925) 000-16-36, группы от восьми человек.",
+  "highlights": [
+   "Узнают, откуда пошла Масленица.",
+   "Примерят роль участника масленичного маскарада.",
+   "Сыграют в старинные игры в залах дворца."
+  ],
+  "cautions": "Цена 600 ₽ — при бесплатном входе по «Москвёнку». Чаепитие и мастер-класс — за отдельную плату.",
+  "boost": 0.5,
+  "photo": "img/lyublino-estate.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Durasov-House.jpg/1280px-Durasov-House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Durasov-House.jpg",
+  "photo_credit": "V-Tatarinov, GFDL, Wikimedia Commons",
+  "sources": [
+   "https://park-kuzminki.ru/lublino/what-to-do/interaktivnaya-ekskursiya-privychki-miloy-stariny/",
+   "https://park-kuzminki.ru/lublino/events/informatsiya-dlya-uchastnikov-olimpiady-muzei-parki-usadby/",
+   "https://park-kuzminki.ru/lublino/what-to-do/dvorets-dlya-bolshikh-i-malenkikh/",
+   "https://www.park-kuzminki.ru/lublino/events/zimniy-rezhim-raboty-muzeya-usadby-lyublino/",
+   "https://daytrack.ru/content/muzei-usadba-durasovo",
+   "https://transport.mos.ru/mostrans/all_news/123000",
+   "https://www.museum-vnukovo.ru/museum/project/muzei-detyam"
+  ]
+ },
+ {
+  "id": "decorative-arts-russian-house",
+  "title": "Музей народного искусства: русский дом и роспись ложки",
+  "place": "Всероссийский музей декоративно-прикладного и народного искусства",
+  "program": "Русский дом",
+  "address": "Москва, ул. Делегатская, 3, стр. 1",
+  "lat": 55.77472,
+  "lon": 37.60972,
+  "cat": "craft",
+  "formats": [
+   "masterclass",
+   "tour"
+  ],
+  "age": "5+",
+  "duration_min": 90,
+  "group_max": 15,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 9000,
+   "group_covers": 15,
+   "text": "9 000 ₽ за группу до 15 детей и одного взрослого, вход включён."
+  },
+  "free_bus": "no",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "По заявке. Музей открыт вт–вс, в субботу 12:00–20:00.",
+  "season": "Круглый год, 1 января — 31 декабря.",
+  "booking": "+7 (499) 973-32-14, +7 (495) 609-01-03, mpc-vmdpni@yandex.ru. Форма на сайте временно недоступна.",
+  "highlights": [
+   "Ищут львов и русалок в резных украшениях русского дома.",
+   "Пробуют старинную прялку и гладят полотенце рубелем.",
+   "Распишут деревянную ложку в мастерской."
+  ],
+  "take_home": "расписанная деревянная ложка",
+  "cautions": "Класс больше 15 детей делят на две группы. Есть программа подешевле — «В гости к сказке».",
+  "photo": "img/decorative-arts-russian-house.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Moscow%2C_Delegatskaya_3_museum.jpg/500px-Moscow%2C_Delegatskaya_3_museum.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Delegatskaya_3_museum.jpg",
+  "photo_credit": "NVO, Wikimedia Commons, CC BY 3.0. Фото здания музея.",
+  "sources": [
+   "https://damuseum.ru/events/russkiy-dom-5-/",
+   "https://www.damuseum.ru/events/v-gosti-k-skazke/",
+   "https://damuseum.ru/excursions-programs-workshops/school-children/",
+   "https://damuseum.ru/visitors/",
+   "https://ru.wikipedia.org/wiki/Усадьба_Остермана_(Делегатская_улица)"
+  ]
+ },
+ {
+  "id": "scriabin-museum",
+  "title": "Музей Скрябина: музыка и цвет",
+  "place": "Мемориальный музей А. Н. Скрябина",
+  "program": "В гости к Александру Николаевичу Скрябину",
+  "address": "Москва, Большой Николопесковский переулок, 11, стр. 1",
+  "lat": 55.75072,
+  "lon": 37.59008,
+  "cat": "art",
+  "formats": [
+   "tour"
+  ],
+  "age": "6+",
+  "duration_min": 45,
+  "group_max": 15,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 3000,
+   "group_covers": 15,
+   "text": "3 000 ₽ за группу 7–15 человек, вход по «Москвёнку» бесплатный."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Группы по записи. Детские сборные сеансы в афише были по воскресеньям, субботний заказ школьной группы проверяется по телефону.",
+  "booking": "+7 (499) 241-19-01 для группы, +7 (499) 241-77-04 — экскурсионный отдел в афише детской программы. В общих правилах музея есть возможность провести две группы одновременно.",
+  "highlights": [
+   "Посещают настоящую квартиру композитора.",
+   "Рассматривают вещи, которыми пользовались сто лет назад.",
+   "Узнают, как Скрябин учился музыке.",
+   "Знакомятся с его идеей связи музыки и цвета."
+  ],
+  "cautions": "Для класса больше 15 детей — две путёвки.",
+  "boost": -0.5,
+  "photo": "img/scriabin-museum.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Moscow_BNikolopeskovsky11_asv2018-09.jpg/500px-Moscow_BNikolopeskovsky11_asv2018-09.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow_BNikolopeskovsky11_asv2018-09.jpg",
+  "photo_credit": "А. Савин, Wikimedia Commons, лицензия «Свободное искусство» (Free Art License).",
+  "sources": [
+   "https://scriabinmuseum.ru/poster/10043/",
+   "https://scriabinmuseum.ru/pages/questions/",
+   "https://scriabinmuseum.ru/wp-content/uploads/2026/11/Прейскурант-на-услуги-с-03.10.2026-1.pdf",
+   "https://www.mos.ru/upload/documents/files/3535/Perechen_myzeev_MYZEI_DETYaM_09_2024.pdf#page=8",
+   "https://transport.mos.ru/mostrans/all_news/123000",
+   "https://yandex.com/maps/?text=55.750722%2C37.590084",
+   "https://www.museum-vnukovo.ru/museum/project/muzei-detyam"
+  ]
+ },
+ {
+  "id": "usadba-deda-moroza",
+  "title": "Усадьба Деда Мороза в Кузьминках",
+  "place": "Московская усадьба Деда Мороза, площадка музея-заповедника «Кузьминки-Люблино»",
+  "program": "Интерактивно-экскурсионная программа «Алхимия желаний. Лаборатория Нового года»",
+  "address": "Москва, Волгоградский проспект, вл. 168Д, Терем Волшебства",
+  "lat": 55.688487,
+  "lon": 37.80978,
+  "cat": "show",
+  "formats": [
+   "interactive",
+   "show"
+  ],
+  "age": "7–14 лет",
+  "duration_min": 45,
+  "group_max": 25,
+  "price": {
+   "kind": "per_child",
+   "child_rub": 825,
+   "text": "С 18 по 31 января 2027 — 825 ₽ со школьника, 1 000 ₽ со взрослого. С 11 по 17 января дороже: 1 225 ₽ и 1 400 ₽."
+  },
+  "free_bus": "yes",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Усадьба работает ежедневно 09:00–21:00, кассы до 18:00. Время сеанса для класса и места на субботу уточняют при бронировании.",
+  "days_label": "январь, каждый день",
+  "season": "Только январь 2027 (до 31 января)",
+  "booking": "Групповая бронь по телефонам +7 (495) 291-70-53 или +7 (495) 291-07-53. Отдел продаж ежедневно 09:00–18:00. Срок подачи и необходимость письма от школы для этой программы не указаны.",
+  "highlights": [
+   "Заглянуть в Терем Волшебства",
+   "Выполнять задания и собирать ингредиенты для сказочного зелья",
+   "Встретить Деда Мороза, Снегурочку и Снеговика"
+  ],
+  "cautions": "Только до 31 января — бронировать сразу. Группа до 25 человек вместе со взрослыми.",
+  "boost": 0.5,
+  "photo": "img/usadba-deda-moroza.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%94%D0%B5%D0%B4%D0%B0_%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%B0.jpg/1280px-%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%94%D0%B5%D0%B4%D0%B0_%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%94%D0%B5%D0%B4%D0%B0_%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%B0.jpg",
+  "photo_credit": "AlixSaz, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://dedmorozmos.ru/programs/ekskursii-i-kvesty/interaktivno-ekskursionnaya-programma-v-tereme-volshebstva-alkhimiya-zhelaniy-laboratoriya-novogo-go/",
+   "https://dedmorozmos.ru/",
+   "https://www.mos.ru/upload/documents/docs/spisok_myzeidocx%281%29.pdf",
+   "https://www.mos.ru/upload/documents/files/539/MoskovskayaysadbaDedaMoroza.pdf#page=2",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=110",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=686"
+  ]
+ },
+ {
+  "id": "dedushkin-cherdak",
+  "title": "«Дедушкин чердак»: потрогать космический корабль",
+  "place": "Частное учреждение культуры «Интерактивный политехнический музей „Дедушкин чердак“»",
+  "program": "Экскурсия по космической экспозиции «Космический чердак»",
+  "address": "Москва, Измайловское шоссе, д. 73Ж, 2-й этаж, Измайловский кремль",
+  "lat": 55.794463,
+  "lon": 37.749149,
+  "cat": "science",
+  "formats": [
+   "tour",
+   "interactive"
+  ],
+  "age": "6+",
+  "duration_min": 45,
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 650,
+   "text": "Вход по «Москвёнку» бесплатный, групповая экскурсия — 650 ₽ с человека. Сопровождающие по приказу школы — бесплатно."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Музей работает ежедневно, включая субботу, 11:00–20:00. Время сеанса для класса согласуют с музеем.",
+  "season": "Круглый год по общему режиму музея. Календарь бронирования на январь–май 2027 не опубликован на странице экскурсии.",
+  "booking": "Для группы +7 (901) 501-80-85, +7 (966) 086-78-61, museumcherdak@gmail.com. С собой карты «Москвёнок». Для льготного входа без карты музей указывает копию приказа на сопровождение на бланке школы с печатью и подписью директора или заместителя. Срок брони не опубликован.",
+  "highlights": [
+   "Потрогать теплозащитную обшивку «Союза», которая побывала в космосе",
+   "Посмотреть, как работают элементы системы безопасности корабля",
+   "Узнать, где начинается космос и зачем ракете двигатель",
+   "Сфотографироваться на фоне космических экспонатов"
+  ],
+  "cautions": "Вместимость сеанса для всего класса и условия для взрослых уточнить при записи.",
+  "photo": "img/dedushkin-cherdak.webp",
+  "photo_url": "https://static.tildacdn.com/stor3063-3463-4133-a366-633566663938/74292147.jpg",
+  "photo_page": "https://museumsnight.moscow/tproduct/745824091-972554609012-ekskursiya-po-kosmicheskoi-ekspozitsii-m",
+  "photo_credit": "Официальная афиша акции «Ночь в музее», 2024. Автор и открытая лицензия не указаны.",
+  "sources": [
+   "https://www.museumcherdak.ru/excursions",
+   "https://museumcherdak.ru/docs",
+   "https://www.museumcherdak.ru/contacts",
+   "https://msk.kassir.ru/muzey/ekspozitsiya-kosmicheskiy-cherdak",
+   "https://museumsnight.moscow/tproduct/745824091-972554609012-ekskursiya-po-kosmicheskoi-ekspozitsii-m",
+   "https://www.mos.ru/upload/shared/projects/museums/796-od-2025-09-01.pdf#page=6",
+   "https://yandex.com/maps/213/moscow/house/izmaylovskoye_shosse_73zh/Z04YcQNpSEEOQFtvfXt4dXhlZg%3D%3D/?lang=ru",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=686"
+  ]
+ },
+ {
+  "id": "muzei-vatnoi-igrushki",
+  "title": "Музей ватной игрушки: игрушка своими руками",
+  "place": "Музей ватной игрушки, центр ремёсел «Семейные традиции»",
+  "program": "«Сластёна» — экскурсия «От потешного ремесла до Москвы — артельной» и мастер-класс",
+  "address": "Москва, Плетешковский переулок, д. 5",
+  "lat": 55.771266,
+  "lon": 37.677014,
+  "cat": "craft",
+  "formats": [
+   "masterclass",
+   "tour"
+  ],
+  "age": "7+",
+  "duration_min": 90,
+  "group_max": 35,
+  "price": {
+   "kind": "ticket_plus_program",
+   "child_rub": 1100,
+   "text": "Экскурсия 500 ₽ + мастер-класс 600 ₽, вход по «Москвёнку» бесплатный. Один взрослый на 9 детей бесплатно. Обзорная экскурсия без поделки — 650 ₽."
+  },
+  "free_bus": "yes",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт–вс 11:00–18:00, в том числе суббота, строго по записи. Для экскурсий сайт также указывает понедельник по записи групп. Для «Сластёны» понедельник не заявлен.",
+  "season": "Авторские мастер-классы проводятся в течение года. Тема поделок меняется по сезону. Даты «Сластёны» на январь–май 2027 согласуют с музеем.",
+  "booking": "Группы 15–35 человек по телефону +7 (910) 422-45-72. Предоплата 30% в течение 5–7 дней после согласования, остаток в день визита. В общих правилах организованного льготного входа указан школьный приказ со списком. В карточке «Сластёны» отдельно просят карты «Москвёнок».",
+  "highlights": [
+   "Рассмотреть старинные новогодние игрушки из ваты",
+   "Узнать, как мастера превращали вату в фигурки для ёлки",
+   "Сделать ватную игрушку своими руками"
+  ],
+  "take_home": "ватная игрушка, сделанная своими руками",
+  "cautions": "Строго по записи. Тема поделки меняется по сезону.",
+  "photo": "img/muzei-vatnoi-igrushki.webp",
+  "photo_url": "https://static.tildacdn.com/tild6335-6233-4763-b932-326434643663/photo_2024-02-09_194.jpeg",
+  "photo_page": "https://manufactura-mi.ru/o-nas",
+  "photo_credit": "Официальный сайт Музея ватной игрушки. Автор и открытая лицензия не указаны.",
+  "sources": [
+   "https://manufactura-mi.ru/master-klass",
+   "https://manufactura-mi.ru/ekskursii",
+   "https://manufactura-mi.ru/o-nas",
+   "https://manufactura-mi.ru/kontakty",
+   "https://www.mos.ru/upload/shared/projects/museums/796-od-2025-09-01.pdf#page=6",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=686"
+  ]
+ },
+ {
+  "id": "slovo-vdnh",
+  "title": "ВДНХ: музей «Слово» — от азбуки до книги",
+  "place": "Музей славянской письменности «Слово» на ВДНХ",
+  "program": "Обзорная экскурсия в Музее «Слово» для организованных школьных групп",
+  "address": "Москва, проспект Мира, д. 119, стр. 58, ВДНХ",
+  "lat": 55.832725,
+  "lon": 37.627031,
+  "cat": "history",
+  "formats": [
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "1–7 классы",
+  "duration_min": 45,
+  "group_max": 30,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Школьная экскурсия бесплатная по заявке от школы, один взрослый на 10 детей бесплатно."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": false,
+  "weekdays": true,
+  "days": "Вт–пт по будням, сеансы в 11:00, 12:30 и 17:00 после согласования. Сб для бесплатного школьного формата не указана.",
+  "season": "Регулярная программа в учебное время. Конкретную дату на январь–май 2027 согласует музей.",
+  "booking": "Не менее чем за 7 дней забронировать время по +7 (495) 544-34-00, затем направить скан заявки на бланке школы на slovo@vdnh.ru или admin_museum@vdnh.ru. ВДНХ указывает срок подтверждения в один рабочий день.",
+  "highlights": [
+   "Рассмотреть старинные рукописи и письменные принадлежности",
+   "Увидеть, как выглядела первая печатная книга на Руси",
+   "Разобраться, зачем в старых книгах украшали первую букву"
+  ],
+  "cautions": "Бесплатный школьный сеанс — только вт–пт (11:00, 12:30, 17:00). Письмо пером в эту экскурсию не входит.",
+  "photo": "img/slovo-vdnh.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/VDNKh_Decorative_tower_of_Pavilion_No_58_Ukraine_and_street_light.jpg/1280px-VDNKh_Decorative_tower_of_Pavilion_No_58_Ukraine_and_street_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:VDNKh_Decorative_tower_of_Pavilion_No_58_Ukraine_and_street_light.jpg",
+  "photo_credit": "Dmitry Ivanov, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://vdnh.ru/events/ekskursii-v-muzee-slovo-dlya-organizovannykh-shkolnykh-grupp/",
+   "https://vdnh.ru/School-excursions/",
+   "https://vdnh.ru/places/tsentr-slavyanskoy-pismennosti-slovo/",
+   "https://vdnh.ru/students-and-teachers/",
+   "https://museum.cpm.moscow/museums/459/visit",
+   "https://vdnh.ru/visitors/transport/",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://commons.wikimedia.org/wiki/File:Moscow_Pavilion_No._58_Ukraine_at_the_VDNKh_2020-08_1596380658.JPG",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=686"
+  ]
+ },
+ {
+  "id": "pchelovodstvo-vdnh",
+  "title": "ВДНХ: пчёлы в павильоне «Пчеловодство»",
+  "place": "Государственный биологический музей имени К. А. Тимирязева, павильон № 28 «Пчеловодство» на ВДНХ",
+  "program": "«Остров открытий» с занятием «Прыг-скок: с цветка на цветок!»",
+  "address": "Москва, проспект Мира, д. 119, стр. 28, ВДНХ",
+  "lat": 55.836389,
+  "lon": 37.616389,
+  "cat": "nature",
+  "formats": [
+   "interactive",
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "6+",
+  "duration_min": 90,
+  "group_max": 30,
+  "price": {
+   "kind": "per_group",
+   "group_rub": 6500,
+   "group_covers": 15,
+   "text": "Занятие «Прыг-скок: с цветка на цветок» — 6 500 ₽ за группу до 15 человек, 60 минут. Большая программа «Остров открытий» — 16 000 ₽ до 30 детей. Вход по «Москвёнку» бесплатный."
+  },
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Павильон открыт ср–вс 11:00–19:00, включая субботу. День и время занятия по брони.",
+  "season": "Регулярная программа в крытом павильоне. Сезонного ограничения на странице программы нет.",
+  "booking": "Бронирование, выбор второго занятия и предоплата через экскурсионное бюро +7 (495) 544-38-38, DFKU-excursioncultur@culture.mos.ru. Для бесплатного входа карты «Москвёнок» или карты москвича. В особых случаях музей указывает справку либо школьный приказ по образцу. Минимальный срок бронирования не назван.",
+  "highlights": [
+   "Узнать, как насекомые переносят пыльцу и зачем это растениям",
+   "Разобраться, почему жужжит муха и как устроен хоботок бабочки",
+   "Поработать в двух подгруппах и через 45 минут поменяться занятиями"
+  ],
+  "cautions": "Класс больше 15 детей делят на две группы. Павильон есть в списке «Музеи — детям», но бесплатный автобус именно сюда стоит подтвердить при заказе.",
+  "sources": [
+   "https://www.gbmt.ru/ru/excursion/ekskursionnaya-programma-ostrov-otkrytiy/",
+   "https://www.gbmt.ru/ru/excursion/pryg-skok-s-tsvetka-na-tsvetok/",
+   "https://www.gbmt.ru/ru/ticket/",
+   "https://www.gbmt.ru/ru/excursion/teacher/",
+   "https://www.gbmt.ru/ru/about/rule/",
+   "https://vdnh.ru/places/pavilon-28-pchelovodstvo/",
+   "https://vdnh.ru/visitors/transport/",
+   "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_%E2%84%96_28_%C2%AB%D0%9F%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%C2%BB_%D0%BD%D0%B0_%D0%92%D0%94%D0%9D%D0%A5",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=686"
+  ]
+ },
+ {
+  "id": "galereya-pechatniki",
+  "title": "Галерея «Печатники»: соломенная кукла",
+  "place": "Галерея «Печатники», отдел ГБУК города Москвы «Объединение „Выставочные залы Москвы“»",
+  "program": "«Игрушка-забава» — мастер-класс «Игрушка из соломы»",
+  "address": "Москва, ул. Батюнинская, д. 14",
+  "lat": 55.660163,
+  "lon": 37.705123,
+  "cat": "craft",
+  "formats": [
+   "masterclass"
+  ],
+  "age": "7–16 лет",
+  "price": {
+   "kind": "per_child",
+   "child_rub": 500,
+   "text": "Мастер-класс «Игрушка из соломы» — 500 ₽ с ребёнка. Другие мастер-классы для школ — от 350 ₽. Вход на выставку по «Москвёнку» бесплатный."
+  },
+  "free_bus": "yes",
+  "weekdays": true,
+  "days": "Галерея открыта вт–вс 11:00–20:00. Мастер-класс по согласованию. Субботний сеанс для школы требуется подтвердить.",
+  "season": "Групповой мастер-класс по записи, сезонное ограничение на странице не указано.",
+  "booking": "От 10 человек. Предварительная запись у администратора по +7 (499) 356-21-10, контактная почта pechatniki@vzmoscow.ru. Минимальный срок и требование письма школы не опубликованы.",
+  "highlights": [
+   "Узнать, как на Руси делали игровые куклы из соломы",
+   "Своими руками сделать куклу-стригушку",
+   "Увидеть, как соломенная кукла пляшет на подносе"
+  ],
+  "take_home": "соломенная кукла-стригушка",
+  "cautions": "Совсем рядом с Капотней. Субботний сеанс для класса нужно подтвердить; место высадки автобуса — согласовать.",
+  "boost": 1,
+  "sources": [
+   "https://pechatniki.vzmoscow.ru/toys",
+   "https://pechatniki.vzmoscow.ru/school",
+   "https://pechatniki.vzmoscow.ru/contacts",
+   "https://museum.cpm.moscow/museums/619",
+   "https://www.mos.ru/upload/documents/files/1934/Prilojenie_4.pdf#page=220",
+   "https://www.mos.ru/upload/documents/docs/spisok_myzeidocx%281%29.pdf#page=7",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=686"
+  ]
+ }
+]
