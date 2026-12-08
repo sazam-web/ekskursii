@@ -269,17 +269,29 @@ function render() {
 }
 
 /* ---------- голосование ---------- */
+/* Итоги (числа на карточках и топ-12) родитель видит после своей первой отметки — чтобы первые голоса
+   не подталкивали остальных (решение владельца 08.12.2026). */
 function heartBtn(id) {
   const on = golos.mine.has(id), n = golos.counts[id] || 0;
   return `<button class="heart" type="button" data-heart="${esc(id)}" aria-pressed="${on}">${on ? "♥" : "♡"} Хочу</button>` +
-    (n ? `<span class="heart-n">отметили: ${n}</span>` : "");
+    (n && golos.mine.size ? `<span class="heart-n">отметили: ${n}</span>` : "");
+}
+function renderTop() {
+  const titles = Object.fromEntries(ALL.map((e) => [e.id, e.title]));
+  const top = Object.entries(golos.counts).filter(([id, n]) => titles[id] && n > 0)
+    .sort((a, b) => b[1] - a[1] || sortKey(titles[a[0]]).localeCompare(sortKey(titles[b[0]]), "ru")).slice(0, 12);
+  $("#golosTop").hidden = !(golos.mine.size && top.length);
+  $("#golosTopList").innerHTML = top.map(([id, n]) =>
+    `<li><a href="#${esc(id)}" data-goto="${esc(id)}">${esc(titles[id])}</a><span class="n">♥&nbsp;${n}</span></li>`).join("");
 }
 function setGolos(s) {
   golos.mine = new Set(s.mine); golos.counts = s.counts; golos.limit = s.limit;
   document.querySelectorAll(".vote").forEach((v) => { v.innerHTML = heartBtn(v.dataset.vote); });
   const n = golos.mine.size;
   $("#golosMine").textContent = `Вы отметили: ${n} из ${golos.limit}` +
-    (n >= golos.limit ? ". Чтобы отметить другое место, снимите сердечко с одного из отмеченных." : "");
+    (n >= golos.limit ? ". Чтобы отметить другое место, снимите сердечко с одного из отмеченных."
+      : n === 0 ? ". Список лидеров появится после вашей первой отметки." : "");
+  renderTop();
 }
 let toastTimer;
 function toast(text) {
@@ -312,7 +324,12 @@ async function onHeart(ev) {
     if (r.status === 429) throw new Error("часто");
     const s = await r.json();
     if (!s.mine) throw new Error(r.status);
+    const before = b.getBoundingClientRect().top;
     setGolos(s);
+    // список лидеров растёт над карточкой — держим нажатую кнопку на том же месте экрана (не везде браузер делает это сам)
+    const nb = $(`.vote[data-vote="${id}"] .heart`);
+    const shift = nb ? nb.getBoundingClientRect().top - before : 0;
+    if (shift) scrollBy({ top: shift, behavior: "instant" });
     toast(r.status === 409 ? `Уже ${lim} из ${lim}. Снимите сердечко с другого места.`
       : on ? `♥ Отмечено: ${golos.mine.size} из ${lim}` : `Сердечко снято: ${golos.mine.size} из ${lim}`);
   } catch (err) {
@@ -456,16 +473,24 @@ async function init() {
   };
   addEventListener("scroll", onScroll, { passive: true });
   toF.addEventListener("click", (ev) => { ev.preventDefault(); tb.scrollIntoView({ block: "start" }); });
-  $("#resetFilters").addEventListener("click", () => {
-    Object.assign(state, { q: "", price: "any", travel: "any" });
-    ["cat", "fmt", "days", "flags"].forEach((k) => state[k].clear());
-    $("#q").value = "";
-    render();
+  $("#resetFilters").addEventListener("click", resetFilters);
+  $("#golosTopList").addEventListener("click", (ev) => {
+    const a = ev.target.closest("[data-goto]");
+    if (!a) return;
+    ev.preventDefault();
+    if (!document.getElementById(a.dataset.goto)) resetFilters();  // карточку скрыл фильтр
+    document.getElementById(a.dataset.goto)?.scrollIntoView({ block: "start" });
   });
   render();
-  restoreScroll();
   $("#cards").addEventListener("click", onHeart);
-  loadGolos();
+  await loadGolos();
+  restoreScroll();  // после итогов: они меняют высоту блока над карточками
+}
+function resetFilters() {
+  Object.assign(state, { q: "", price: "any", travel: "any" });
+  ["cat", "fmt", "days", "flags"].forEach((k) => state[k].clear());
+  $("#q").value = "";
+  render();
 }
 init().catch((err) => {
   console.error(err);
