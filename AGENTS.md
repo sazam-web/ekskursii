@@ -9,6 +9,9 @@
 ## Выкладка
 - GitHub Pages из ветки `main` (репозиторий sazam-web/ekskursii). Выкладка = слияние в `main` и `git push`; Pages пересобирается сам за 1–2 минуты.
 - Откат: `git revert` нужного слияния в `main` и `git push`.
+- Адрес для родителей — https://memogo.top (с 07.12.2026): nginx Верстака (`/etc/nginx/sites-enabled/00-moved-memogo`) показывает GitHub Pages,
+  `/api/` и app.memogo.top уводит на memogo.zabby.top. Выкладка та же (push в `main`). Откат адреса — команда в шапке `~/ops/oneoff/ekskursii-memogo-20261207.nginx`.
+- После выкладки: `node ../ekskursii-research/e2e/test.js https://memogo.top/` — должно быть «Всё зелёное».
 - Не на zabby.top и createch.top — решение владельца 07.12.2026.
 
 ## Данные
