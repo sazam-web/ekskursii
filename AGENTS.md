@@ -7,10 +7,12 @@
 - Проверка данных: `python3 -I tools/check_data.py` (схема, источники, файлы фото).
 
 ## Выкладка
-- GitHub Pages из ветки `main` (репозиторий sazam-web/ekskursii). Выкладка = слияние в `main` и `git push`; Pages пересобирается сам за 1–2 минуты.
-- Откат: `git revert` нужного слияния в `main` и `git push`.
-- Адрес для родителей — https://memogo.top (с 07.12.2026): nginx Верстака (`/etc/nginx/sites-enabled/00-moved-memogo`) показывает GitHub Pages,
-  `/api/` и app.memogo.top уводит на memogo.zabby.top. Выкладка та же (push в `main`). Откат адреса — команда в шапке `~/ops/oneoff/ekskursii-memogo-20261207.nginx`.
+- Сайт живёт на Верстаке (решение владельца 08.12.2026, GitHub Pages выключен): nginx (`/etc/nginx/sites-enabled/00-moved-memogo`)
+  отдаёт https://memogo.top из `/srv/ekskursii/current` → `releases/<дата>-<коммит>`. `/api/` и app.memogo.top уводятся на memogo.zabby.top.
+- Выкладка: коммит → слить в `main` → `git push` → `bash deploy.sh`. Скрипт берёт `origin/main`, кладёт новую папку, атомарно
+  переключает ссылку и сверяет, что сайт отдаёт именно эти файлы; не совпало — сам возвращает прежнюю выкладку.
+- Откат: `bash deploy.sh --rollback` (на предыдущую выкладку). Старые выкладки не удаляются.
+- Наружу идут только файлы сайта (список `FILES` в `deploy.sh`): `.git`, `AGENTS.md`, `tools/` не публикуются.
 - После выкладки: `node ../ekskursii-research/e2e/test.js https://memogo.top/` — должно быть «Всё зелёное».
 - Не на zabby.top и createch.top — решение владельца 07.12.2026.
 
@@ -22,5 +24,6 @@
 - Сайт закрыт от поисковиков (`noindex`, `robots.txt`). Номер школы, имена детей и учителя на сайт не писать (решение владельца).
 
 ## Ловушки (с причиной)
+- `/srv/ekskursii` создан владельцем (sudo), владелец папки — developer. У developer umask 007: без `chmod` в `deploy.sh` nginx (www-data) не прочитает файлы и сайт отдаст 403.
 - Cloudflare (Pages, прокси) не использовать: в России его замедляют с 09.06.2025, у родителей сайт не откроется.
 - Бесплатный автобус Мосгортранса — только в музеи из перечня «Музеи — детям» (PDF на mos.ru, редакция 01.09.2026). Поле `free_bus: "yes"` ставить только по этому перечню.
