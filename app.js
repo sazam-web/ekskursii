@@ -39,7 +39,7 @@ const state = {
 };
 let ALL = [];
 
-/* Голосование «Сердечки» — шаг 1 (решение владельца 08.12.2026). Пока видно только по ссылке ?golos=1.
+/* Голосование «Сердечки» — шаг 1 (решение владельца 08.12.2026, видно всем с 08.12).
    Без входа: у телефона случайный номер, до 9 сердечек; сервер — server/hearts.py за nginx на /golos/api/. */
 const GOLOS_API = "golos/api/";
 const golos = { on: false, mine: new Set(), counts: {}, limit: 9 };
@@ -449,10 +449,8 @@ async function init() {
     render();
   });
   render();
-  if (new URLSearchParams(location.search).get("golos") === "1") {
-    $("#cards").addEventListener("click", onHeart);
-    loadGolos();
-  }
+  $("#cards").addEventListener("click", onHeart);
+  loadGolos();
 }
 init().catch((err) => {
   console.error(err);
