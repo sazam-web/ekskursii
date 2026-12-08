@@ -1,0 +1,19 @@
+# Сердечки для memogo.top — голосование, шаг 1 (решение владельца 08.12.2026). Служба пользователя developer
+# (Linger=yes — работает и без входа). Код кладёт deploy.sh в /srv/ekskursii/app, база — /srv/ekskursii/votes/hearts.db.
+# Установка: install -m 644 server/ekskursii-hearts.service ~/.config/systemd/user/ && systemctl --user daemon-reload
+#            && systemctl --user enable --now ekskursii-hearts
+# Итоги для опроса в MAX: python3 -I /srv/ekskursii/app/hearts.py --db /srv/ekskursii/votes/hearts.db \
+#            --places /srv/ekskursii/current/data/excursions.json --top 12
+[Unit]
+Description=memogo.top: сердечки (голосование за экскурсии)
+
+[Service]
+ExecStart=/usr/bin/python3 -I /srv/ekskursii/app/hearts.py --db /srv/ekskursii/votes/hearts.db --places /srv/ekskursii/current/data/excursions.json
+Restart=on-failure
+RestartSec=5
+MemoryMax=150M
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

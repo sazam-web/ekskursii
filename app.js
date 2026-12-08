@@ -39,6 +39,19 @@ const state = {
 };
 let ALL = [];
 
+/* Голосование «Сердечки» — шаг 1 (решение владельца 08.12.2026). Пока видно только по ссылке ?golos=1.
+   Без входа: у телефона случайный номер, до 9 сердечек; сервер — server/hearts.py за nginx на /golos/api/. */
+const GOLOS_API = "golos/api/";
+const golos = { on: false, mine: new Set(), counts: {}, limit: 9 };
+const DEVICE = (() => {
+  const make = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, "0")).join("");
+  try {
+    let d = localStorage.getItem("ekskursii:device");
+    if (!d) { d = make(); localStorage.setItem("ekskursii:device", d); }
+    return d;
+  } catch { return make(); }
+})();
+
 /* ---------- helpers ---------- */
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -202,6 +215,7 @@ function card(e, c) {
       ${e.price_note ? `<p class="price-note">${esc(e.price_note).replace(/(\d) (?=\d{3})/g, "$1&nbsp;")}</p>` : ""}
       ${e.highlights?.length ? `<ul class="hl">${e.highlights.slice(0, 4).map((h) => `<li>${esc(clean(h))}</li>`).join("")}</ul>` : ""}
       ${e.take_home ? `<div class="home">🎁 Домой: ${esc(clean(e.take_home).replace(/^./, (ch) => ch.toLowerCase()))}</div>` : ""}
+      ${golos.on ? `<div class="vote" data-vote="${esc(e.id)}">${heartBtn(e.id)}</div>` : ""}
       <details>
         <summary>Подробности и расчёт цены</summary>
         <div class="more">
@@ -252,6 +266,61 @@ function render() {
   const found = `${rows.length} ${plural(rows.length, "вариант", "варианта", "вариантов")}`;
   $("#resultCount").textContent = found;
   $("#applyFilters").textContent = rows.length ? `Показать ${found}` : "Ничего не нашлось";
+}
+
+/* ---------- голосование ---------- */
+function heartBtn(id) {
+  const on = golos.mine.has(id), n = golos.counts[id] || 0;
+  return `<button class="heart" type="button" data-heart="${esc(id)}" aria-pressed="${on}">${on ? "♥" : "♡"} Хочу</button>` +
+    (n ? `<span class="heart-n">отметили: ${n}</span>` : "");
+}
+function setGolos(s) {
+  golos.mine = new Set(s.mine); golos.counts = s.counts; golos.limit = s.limit;
+  document.querySelectorAll(".vote").forEach((v) => { v.innerHTML = heartBtn(v.dataset.vote); });
+  const n = golos.mine.size;
+  $("#golosMine").textContent = `Вы отметили: ${n} из ${golos.limit}` +
+    (n >= golos.limit ? ". Чтобы отметить другое место, снимите сердечко с одного из отмеченных." : "");
+}
+let toastTimer;
+function toast(text) {
+  const t = $("#golosToast");
+  t.textContent = text; t.hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 2500);
+}
+async function loadGolos() {
+  try {
+    const r = await fetch(`${GOLOS_API}state?device=${DEVICE}`, { cache: "no-store" });
+    if (!r.ok) return;
+    const s = await r.json();
+    golos.on = true;
+    $("#golos").hidden = false;
+    render();
+    setGolos(s);
+  } catch { /* голосование недоступно — каталог работает как обычно */ }
+}
+async function onHeart(ev) {
+  const b = ev.target.closest(".heart");
+  if (!b) return;
+  const id = b.dataset.heart, on = !golos.mine.has(id), lim = golos.limit;
+  if (on && golos.mine.size >= lim) return toast(`Уже ${lim} из ${lim}. Снимите сердечко с другого места.`);
+  b.disabled = true;
+  try {
+    const r = await fetch(`${GOLOS_API}heart`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ device: DEVICE, place: id, on }),
+    });
+    if (r.status === 429) throw new Error("часто");
+    const s = await r.json();
+    if (!s.mine) throw new Error(r.status);
+    setGolos(s);
+    toast(r.status === 409 ? `Уже ${lim} из ${lim}. Снимите сердечко с другого места.`
+      : on ? `♥ Отмечено: ${golos.mine.size} из ${lim}` : `Сердечко снято: ${golos.mine.size} из ${lim}`);
+  } catch (err) {
+    b.disabled = false;
+    toast(err.message === "часто" ? "Слишком много нажатий подряд. Подождите пару минут." : "Не получилось сохранить. Проверьте интернет и нажмите ещё раз.");
+    return;
+  }
+  $(`.vote[data-vote="${id}"] .heart`)?.focus({ preventScroll: true });
 }
 
 /* ---------- calendar ---------- */
@@ -380,6 +449,10 @@ async function init() {
     render();
   });
   render();
+  if (new URLSearchParams(location.search).get("golos") === "1") {
+    $("#cards").addEventListener("click", onHeart);
+    loadGolos();
+  }
 }
 init().catch((err) => {
   console.error(err);

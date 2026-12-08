@@ -62,6 +62,13 @@
         <p class="muted">Цена — примерная, на одного ребёнка: вход, программа и автобус. Взрослые и дополнительные занятия — отдельно. Если детей будет больше или меньше, двигайте ползунок — цена пересчитается.</p>
       </div>
 
+      <div class="golos" id="golos" hidden>
+        <h3>Голосование: куда хотели бы поехать?</h3>
+        <p>Нажмите «♡&nbsp;Хочу» на карточках мест, которые вам нравятся, — до 9 мест. Входить никуда не нужно, отметка сохраняется сразу. Передумали — нажмите ещё раз.</p>
+        <p>Потом 12 мест, которые отметили чаще всего, попадут в опрос в чате класса в MAX. По его итогам учитель выберет поездки.</p>
+        <p class="golos-mine" id="golosMine"></p>
+      </div>
+
       <div class="toolbar">
         <label class="search">
           <span class="sr-only">Поиск</span>
@@ -102,6 +109,7 @@
       <p class="empty" id="empty" hidden>Ничего не нашлось — попробуйте убрать часть фильтров.</p>
     </div>
     <a class="to-filters" id="toFilters" href="#catalog" hidden>Поиск и фильтры ↑</a>
+    <p class="golos-toast" id="golosToast" role="status" aria-live="polite" hidden></p>
   </section>
 
   <section class="wrap calendar" aria-labelledby="calTitle">

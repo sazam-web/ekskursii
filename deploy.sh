@@ -66,6 +66,16 @@ case "${1:-}" in
     python3 -I -c 'import json,sys; n=len(json.load(open(sys.argv[1]))); assert n > 0; print("мест:", n)' "$tmp/data/excursions.json"
     chmod -R u=rwX,go=rX "$tmp"
     mv "$tmp" "$REL/$name"
+    # сервер сердечек (голосование) — рядом, вне папки сайта: nginx его не отдаёт; служба ekskursii-hearts читает его отсюда
+    mkdir -p "$ROOT/app"
+    git show "$sha:server/hearts.py" > "$ROOT/app/hearts.py.new"
+    if cmp -s "$ROOT/app/hearts.py.new" "$ROOT/app/hearts.py"; then rm -f "$ROOT/app/hearts.py.new"
+    else
+      mv "$ROOT/app/hearts.py.new" "$ROOT/app/hearts.py"; echo "сервер сердечек обновлён"
+      if [ -z "${EKSK_ROOT:-}" ] && systemctl --user -q is-active ekskursii-hearts; then
+        systemctl --user restart ekskursii-hearts || echo "!!! службу ekskursii-hearts перезапустить не удалось"
+      fi
+    fi
     switch_checked "$name" "$(current)" new
     ;;
   *) echo "использование: bash deploy.sh [--rollback]"; exit 2 ;;
