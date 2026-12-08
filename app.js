@@ -42,7 +42,7 @@ let ALL = [];
 /* Голосование «Сердечки» — шаг 1 (решение владельца 08.12.2026, видно всем с 08.12).
    Без входа: у телефона случайный номер, до 9 сердечек; сервер — server/hearts.py за nginx на /golos/api/. */
 const GOLOS_API = "golos/api/";
-const golos = { on: false, mine: new Set(), counts: {}, limit: 9 };
+const golos = { on: true, mine: new Set(), counts: {}, limit: 9 };  // кнопки рисуются сразу, счёт приходит потом
 const DEVICE = (() => {
   const make = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, "0")).join("");
   try {
@@ -290,13 +290,13 @@ function toast(text) {
 async function loadGolos() {
   try {
     const r = await fetch(`${GOLOS_API}state?device=${DEVICE}`, { cache: "no-store" });
-    if (!r.ok) return;
-    const s = await r.json();
-    golos.on = true;
-    $("#golos").hidden = false;
+    if (!r.ok) throw new Error(r.status);
+    setGolos(await r.json());
+  } catch {  // голосование недоступно — убираем кнопки, каталог работает как обычно
+    golos.on = false;
+    $("#golos").hidden = true;
     render();
-    setGolos(s);
-  } catch { /* голосование недоступно — каталог работает как обычно */ }
+  }
 }
 async function onHeart(ev) {
   const b = ev.target.closest(".heart");
@@ -413,6 +413,20 @@ function renderHow() {
     `<details class="how-item"${i === 0 ? " open" : ""}><summary><span class="ico">${ico}</span>${t}</summary><div class="how-body">${body}</div></details>`).join("");
 }
 
+/* После перезагрузки — туда же, где был человек. Браузер восстанавливает место раньше, чем появляются карточки,
+   и промахивается (08.12: с 2500 px попадал на 1778). Поэтому сами: только при перезагрузке и «назад». */
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+addEventListener("pagehide", () => { try { sessionStorage.setItem("ekskursii:y", String(Math.round(scrollY))); } catch {} });
+async function restoreScroll() {
+  const nav = performance.getEntriesByType?.("navigation")?.[0];
+  if (!nav || !["reload", "back_forward"].includes(nav.type)) return;
+  let y = null;
+  try { y = sessionStorage.getItem("ekskursii:y"); } catch {}
+  if (y === null) return;
+  await document.fonts?.ready;  // шрифт меняет переносы строк, а значит и высоту карточек
+  scrollTo({ top: +y, behavior: "instant" });  // без плавной прокрутки: иначе видно, как страницу везёт вниз
+}
+
 /* ---------- init ---------- */
 async function init() {
   renderCalendar();
@@ -449,6 +463,7 @@ async function init() {
     render();
   });
   render();
+  restoreScroll();
   $("#cards").addEventListener("click", onHeart);
   loadGolos();
 }
