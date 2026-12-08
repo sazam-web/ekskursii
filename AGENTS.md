@@ -24,7 +24,10 @@
   127.0.0.1:18781, nginx отдаёт как `/golos/api/`. Код кладёт `deploy.sh` в `/srv/ekskursii/app/` (вне папки сайта), база — `/srv/ekskursii/votes/hearts.db`.
 - Хранится только случайный номер телефона, место и время — ни имён, ни IP. Журнал запросов выключен.
 - Итоги для опроса: `python3 -I /srv/ekskursii/app/hearts.py --db /srv/ekskursii/votes/hearts.db --places /srv/ekskursii/current/data/excursions.json --top 12`.
-- Проверки: `../ekskursii-research/golos-test/api_test.py` (сервер), `golos.js` и `down.js` (браузер на локальном стенде `nginx-test`).
+- Проверки: `../ekskursii-research/golos-test/api_test.py` (сервер), `golos.js` и `down.js` (браузер на локальном стенде `nginx-test`),
+  `live.js` — на живом сайте (нажимает и снимает сердечко, в базе следа не остаётся). Живую базу тестами не трогать иначе.
+- Бэкап (решение владельца 08.12.2026): `/srv/ekskursii` — в `RESTIC_PATHS` Сейфа (IDrive), база голосов — в `SQLITE_SCAN_ROOTS`
+  (снимок `VACUUM INTO` в оба Сейфа). Исходник — `~/ops/vault/hosts/prod.conf`.
 
 ## Данные
 - Все места — `data/excursions.json`. Цены — с официальных сайтов, ссылка в `sources`. Без источника цену не ставить.
