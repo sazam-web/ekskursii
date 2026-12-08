@@ -26,6 +26,8 @@
 - Итоги для опроса: `python3 -I /srv/ekskursii/app/hearts.py --db /srv/ekskursii/votes/hearts.db --places /srv/ekskursii/current/data/excursions.json --top 12`.
 - Проверки: `../ekskursii-research/golos-test/api_test.py` (сервер), `golos.js` и `down.js` (браузер на локальном стенде `nginx-test`),
   `live.js` — на живом сайте (нажимает и снимает сердечко, в базе следа не остаётся). Живую базу тестами не трогать иначе.
+- Сторож (решение владельца 08.12.2026): `~/ops/watchdog/fleet-watch.py` раз в 10 минут проверяет `/golos/api/state`, пока служба
+  в автозапуске. Голосование кончилось — `systemctl --user disable --now ekskursii-hearts`, сторож замолчит сам (ложной тревоги не будет).
 - Бэкап (решение владельца 08.12.2026): `/srv/ekskursii` — в `RESTIC_PATHS` Сейфа (IDrive), база голосов — в `SQLITE_SCAN_ROOTS`
   (снимок `VACUUM INTO` в оба Сейфа). Исходник — `~/ops/vault/hosts/prod.conf`.
 
