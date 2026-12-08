@@ -20,12 +20,11 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="eyebrow">1 класс · январь–май 2027 · из Капотни</p>
+      <p class="eyebrow">1 класс · январь–май 2027 · выезд из Капотни</p>
       <h1>Куда поедем<br>с классом?</h1>
-      <p class="lead">Девять экскурсий за полгода. Здесь собраны варианты: что там происходит, сколько это стоит вместе с автобусом и в какие дни можно поехать.</p>
-      <div class="hero-stats" id="heroStats" aria-live="polite"></div>
+      <p class="lead">Родители собрали варианты экскурсий для нашего класса: что там делают дети, сколько это стоит вместе с автобусом и в какие дни можно поехать. Поездки на январь–май выберет учитель.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#catalog">Смотреть варианты</a>
+        <a class="btn btn-primary" href="#catalog">Посмотреть экскурсии</a>
         <a class="btn btn-ghost" href="#how">Как это устроено</a>
       </div>
     </div>
@@ -56,54 +55,24 @@
 </header>
 
 <main>
-  <section class="wrap facts" aria-labelledby="factsTitle">
-    <h2 id="factsTitle" class="section-title">Три вещи, которые экономят деньги</h2>
-    <div class="facts-grid">
-      <article class="fact fact-green">
-        <div class="fact-icon">🚌</div>
-        <h3>Автобус может быть бесплатным</h3>
-        <p>По городскому проекту «Музеи — детям» Мосгортранс бесплатно возит класс от дверей школы до городского музея и обратно. Заявку подаёт школа.</p>
-      </article>
-      <article class="fact fact-blue">
-        <div class="fact-icon">🎟️</div>
-        <h3>Вход — по «Москвёнку»</h3>
-        <p>В городские музеи проекта «Музеи — детям» (их больше сотни) московские школьники проходят бесплатно по карте. Сопровождающие группы — тоже: двое на 11–20 детей, трое на 20–30.</p>
-      </article>
-      <article class="fact fact-orange">
-        <div class="fact-icon">💸</div>
-        <h3>Платный автобус — главная трата</h3>
-        <p>Заказной автобус обычно берут минимум на 4+2 часа: <b>9–18 тыс. ₽</b>. На класс из 20 детей это <b>≈450–900 ₽ с ребёнка</b> — ещё до билетов.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="wrap calendar" aria-labelledby="calTitle">
-    <div class="section-head">
-      <h2 id="calTitle" class="section-title">Когда можно поехать</h2>
-      <p class="muted">Субботы с января по май. Серым — каникулы и праздники по рекомендации Департамента образования. Точный график — у школы.</p>
-    </div>
-    <div class="cal-grid" id="calendar"></div>
-    <p class="cal-note">Будни (среда, пятница) — для отдельных программ и бесплатного «Учебного дня в музее», если школа согласует.</p>
-  </section>
-
   <section class="catalog" id="catalog" aria-labelledby="catTitle">
     <div class="wrap">
       <div class="section-head">
         <h2 id="catTitle" class="section-title">Все варианты</h2>
-        <p class="muted">Цена — на одного ребёнка, всё вместе: вход, программа и автобус. Двигайте ползунок, если в поездке будет другое число детей.</p>
+        <p class="muted">Цена — примерная, на одного ребёнка: вход, программа и автобус. Взрослые и дополнительные занятия — отдельно. Если детей будет больше или меньше, двигайте ползунок — цена пересчитается.</p>
       </div>
 
       <div class="toolbar">
         <label class="search">
           <span class="sr-only">Поиск</span>
-          <input id="q" type="search" placeholder="Поиск: зоопарк, космос, мастер-класс…" autocomplete="off">
+          <input id="q" type="search" placeholder="Например, зоопарк" autocomplete="off">
         </label>
         <label class="sort">
           <span class="sr-only">Сортировка</span>
           <select id="sort">
-            <option value="best">Сначала лучшие</option>
-            <option value="price">Сначала дешёвые</option>
-            <option value="near">Сначала близкие</option>
+            <option value="best">По подборке</option>
+            <option value="price">По цене</option>
+            <option value="near">Сначала ближе</option>
             <option value="name">По алфавиту</option>
           </select>
         </label>
@@ -118,9 +87,10 @@
         <div class="frow"><span class="flabel">Цена на ребёнка</span><div class="chips" data-group="price" data-mode="single"></div></div>
         <div class="frow"><span class="flabel">Тема</span><div class="chips" data-group="cat" data-mode="multi"></div></div>
         <div class="frow"><span class="flabel">Что делают</span><div class="chips" data-group="fmt" data-mode="multi"></div></div>
-        <div class="frow"><span class="flabel">Дорога от школы</span><div class="chips" data-group="travel" data-mode="single"></div></div>
+        <div class="frow"><span class="flabel">Дорога из Капотни</span><div class="chips" data-group="travel" data-mode="single"></div></div>
         <div class="frow"><span class="flabel">Дни</span><div class="chips" data-group="days" data-mode="multi"></div></div>
         <div class="frow"><span class="flabel">Ещё</span><div class="chips" data-group="flags" data-mode="multi"></div></div>
+        <button type="button" class="btn btn-primary apply" id="applyFilters">Показать варианты</button>
       </div>
 
       <div class="result-bar">
@@ -131,18 +101,29 @@
       <div class="cards" id="cards"></div>
       <p class="empty" id="empty" hidden>Ничего не нашлось — попробуйте убрать часть фильтров.</p>
     </div>
+    <a class="to-filters" id="toFilters" href="#catalog" hidden>Поиск и фильтры ↑</a>
+  </section>
+
+  <section class="wrap calendar" aria-labelledby="calTitle">
+    <div class="section-head">
+      <h2 id="calTitle" class="section-title">Субботы с января по май</h2>
+      <p class="muted">Даты поездок ещё не выбраны — их согласуют школа и площадка. Серым — каникулы и праздники (примерно, по рекомендации Департамента образования).</p>
+    </div>
+    <div class="cal-grid" id="calendar"></div>
+    <p class="cal-note">Многие программы бывают и в будни — дни написаны в каждой карточке.</p>
   </section>
 
   <section class="wrap how" id="how" aria-labelledby="howTitle">
     <h2 id="howTitle" class="section-title">Как это устроено</h2>
     <p class="muted">Коротко о том, как класс попадает на экскурсию и где можно сэкономить. Ссылки — на официальные страницы.</p>
     <div class="how-list" id="howList"></div>
+    <p class="back"><a href="#catalog">↑ К экскурсиям</a></p>
   </section>
 </main>
 
 <footer class="footer">
   <div class="wrap">
-    <p>Подборку собрали родители для родителей. Цены и условия взяты с официальных сайтов в декабре 2026 года — перед записью их стоит уточнить по телефону.</p>
+    <p>Подборку собрали родители для родителей. Цены и условия собраны в декабре 2026 года по сайтам площадок, источники — в каждой карточке. Часть цифр — оценка (например, заказной автобус); перед записью цену и условия подтверждают площадка и перевозчик.</p>
     <p class="muted">Фотографии — с сайтов музеев и Wikimedia Commons, источник указан в каждой карточке. Время в пути — оценка для автобуса без сильных пробок.</p>
   </div>
 </footer>

@@ -17,7 +17,7 @@ const CATS = {
 };
 const FMTS = {
   masterclass: "Мастер-класс",
-  interactive: "Интерактив и игра",
+  interactive: "Игры и задания",
   tour:        "Экскурсия",
   show:        "Шоу и спектакль",
 };
@@ -27,9 +27,8 @@ const PRICE_OPTS = [
 const TRAVEL_OPTS = [["any", "Любая"], ["30", "до 30 мин"], ["45", "до 45 мин"], ["60", "до 1 часа"]];
 const DAY_OPTS = [["sat", "Суббота"], ["weekday", "Будни"]];
 const FLAG_OPTS = [
-  ["teacher", "⭐ От учителя"],
   ["freebus", "🚌 Бесплатный автобус"],
-  ["home", "🎁 Уносят что-то домой"],
+  ["home", "🎁 Поделка с собой"],
   ["lesson", "🏫 Есть «Учебный день»"],
 ];
 
@@ -51,6 +50,13 @@ const plural = (n, a, b, c) => {
   if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return b;
   return c;
 };
+const norm = (s) => String(s ?? "").toLowerCase().replace(/ё/g, "е");
+const sortKey = (t) => t.replace(/^[«"„“\s]+/, "");
+const clean = (t) => String(t).trim().replace(/[.\s]+$/, "");
+function duration(min) {
+  const h = Math.floor(min / 60), m = min % 60;
+  return h ? `${h} ч${m ? ` ${m} мин` : ""}` : `${m} мин`;
+}
 function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } }
 
 function travelMinutes(e) {
@@ -66,19 +72,19 @@ function travelMinutes(e) {
 
 function cost(e, kids) {
   const p = e.price || {};
-  let program = 0, programNote = p.text || "";
+  let program = 0, programNote = p.text || "", groups = 1;
   const unknown = p.kind === "unknown";
   if (p.group_rub && p.group_covers) {
-    const groups = Math.ceil(kids / p.group_covers);
+    groups = Math.ceil(kids / p.group_covers);
     program = round10(groups * p.group_rub / kids) + (p.child_rub || 0);
   } else if (p.child_rub) {
     program = p.child_rub;
   }
   let bus = 0, busNote;
   if (e.bus_included) { busNote = "входит в программу"; }
-  else if (e.free_bus === "yes") { busNote = "бесплатный, по заявке школы в Мосгортранс"; }
+  else if (e.free_bus === "yes") { busNote = "бесплатный, если заявку школы одобрит Мосгортранс"; }
   else { bus = round10(BUS_COST / kids); busNote = `заказной: ≈${rub(BUS_COST)} на всех`; }
-  return { program, programNote, bus, busNote, unknown, total: program + bus };
+  return { program, programNote, bus, busNote, unknown, groups, total: program + bus };
 }
 
 function score(e, c) {
@@ -128,15 +134,19 @@ function syncChips() {
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
   });
-  const n = (state.price !== "any") + (state.travel !== "any") + state.cat.size + state.fmt.size + state.days.size + state.flags.size + (state.q ? 1 : 0);
+  const n = filterCount();
   $("#filterCount").textContent = n ? `· ${n}` : "";
   $("#resetFilters").hidden = n === 0;
 }
 
+function filterCount() {
+  return (state.price !== "any") + (state.travel !== "any") + state.cat.size + state.fmt.size + state.days.size + state.flags.size + (state.q ? 1 : 0);
+}
+
 function matches(e, c) {
   if (state.q) {
-    const hay = [e.title, e.place, e.program, e.tagline, (e.highlights || []).join(" "), CATS[e.cat]?.label].join(" ").toLowerCase();
-    if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
+    const hay = norm([e.title, e.place, e.program, e.tagline, (e.highlights || []).join(" "), e.take_home, e.price?.text, e.cautions, CATS[e.cat]?.label].join(" "));
+    if (!norm(state.q).split(/\s+/).every((w) => hay.includes(w))) return false;
   }
   if (state.price !== "any" && c.unknown) return false;
   if (state.price === "free" && c.total > 0) return false;
@@ -146,9 +156,7 @@ function matches(e, c) {
   if (state.travel !== "any" && (e._travel == null || e._travel > +state.travel)) return false;
   if (state.cat.size && !state.cat.has(e.cat)) return false;
   if (state.fmt.size && !(e.formats || []).some((f) => state.fmt.has(f))) return false;
-  if (state.days.has("sat") && e.saturday !== true) return false;
-  if (state.days.has("weekday") && e.weekdays !== true) return false;
-  if (state.flags.has("teacher") && !e.teacher_pick) return false;
+  if (state.days.size && !((state.days.has("sat") && e.saturday === true) || (state.days.has("weekday") && e.weekdays === true))) return false;
   if (state.flags.has("freebus") && !(e.free_bus === "yes" || e.bus_included)) return false;
   if (state.flags.has("home") && !e.take_home) return false;
   if (state.flags.has("lesson") && !e.lesson_day) return false;
@@ -159,21 +167,19 @@ function matches(e, c) {
 function card(e, c) {
   const cat = CATS[e.cat] || { label: "", emoji: "📍", color: "#888" };
   const badges = [];
-  if (e.teacher_pick === "proposed") badges.push(`<span class="badge teacher">⭐ Предложено учителем</span>`);
-  else if (e.teacher_pick) badges.push(`<span class="badge teacher">💬 Учитель упоминала</span>`);
   if (c.total === 0 && !c.unknown) badges.push(`<span class="badge free">Бесплатно</span>`);
-  if (e.free_bus === "yes") badges.push(`<span class="badge badge-bus">🚌 Бесплатный автобус</span>`);
+  if (e.free_bus === "yes") badges.push(`<span class="badge badge-bus">🚌 Бесплатный автобус по заявке школы</span>`);
   else if (e.bus_included) badges.push(`<span class="badge badge-bus">🚌 Автобус включён</span>`);
-  const priceTag = c.unknown ? "цена по запросу" : c.total === 0 ? "0 ₽" : `≈ ${rub(c.total)}`;
+  const priceTag = c.unknown ? (c.bus ? `≈ ${rub(c.bus)} + программа` : "цена уточняется") : c.total === 0 ? "0 ₽" : `≈ ${rub(c.total)}`;
   const meta = [];
-  if (e._travel) meta.push(`🚌 ~${e._travel} мин`);
-  if (e.duration_min) meta.push(`⏱ ${e.duration_min >= 60 ? (e.duration_min / 60).toString().replace(".", ",") + " ч" : e.duration_min + " мин"}`);
+  if (e._travel) meta.push(`🚌 ~${e._travel} мин в пути`);
+  if (e.duration_min) meta.push(`⏱ программа ${duration(e.duration_min)}`);
   if (e.days_label) meta.push(`📅 ${e.days_label}`);
   else if (e.saturday === true && e.weekdays === true) meta.push("📅 сб и будни");
   else if (e.saturday === true) meta.push("📅 суббота");
   else if (e.weekdays === true && e.saturday === false) meta.push("📅 только будни");
   else if (e.weekdays === true) meta.push("📅 будни, сб — уточнить");
-  if (e.age) meta.push(`👧 ${e.age}`);
+  if (e.age) meta.push(`🧒 ${e.age}`);
   const photo = e.photo
     ? `<img src="${esc(e.photo)}" alt="${esc(e.title)}" loading="lazy" decoding="async" onerror="this.remove()">`
     : "";
@@ -186,31 +192,32 @@ function card(e, c) {
       <div class="ph" aria-hidden="true">${cat.emoji}</div>
       ${photo}
       <div class="badges">${badges.join("")}</div>
-      <div class="price-tag" title="на одного ребёнка, всё вместе">${priceTag}${c.unknown ? "" : "<small> / реб.</small>"}</div>
+      <div class="price-tag" title="примерно на одного ребёнка: вход, программа и автобус">${priceTag}<small> / реб.</small></div>
     </div>
     <div class="card-body">
       <div class="cat-line" style="color:${cat.color}">${cat.emoji} ${esc(cat.label)}${fm ? ` · <span style="color:var(--muted)">${esc(fm)}</span>` : ""}</div>
       <h3>${esc(e.title)}</h3>
       ${e.place ? `<p class="place">${esc(e.place)}</p>` : ""}
       <div class="meta">${meta.map((m) => `<span>${esc(m)}</span>`).join("")}</div>
-      ${e.highlights?.length ? `<ul class="hl">${e.highlights.slice(0, 4).map((h) => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
-      ${e.take_home ? `<div class="home">🎁 Домой: ${esc(e.take_home)}</div>` : ""}
+      ${e.price_note ? `<p class="price-note">${esc(e.price_note).replace(/(\d) (?=\d{3})/g, "$1&nbsp;")}</p>` : ""}
+      ${e.highlights?.length ? `<ul class="hl">${e.highlights.slice(0, 4).map((h) => `<li>${esc(clean(h))}</li>`).join("")}</ul>` : ""}
+      ${e.take_home ? `<div class="home">🎁 Домой: ${esc(clean(e.take_home).replace(/^./, (ch) => ch.toLowerCase()))}</div>` : ""}
       <details>
-        <summary>Цена, запись и подробности</summary>
+        <summary>Подробности и расчёт цены</summary>
         <div class="more">
           <div>
-            <h4>Деньги на одного ребёнка (детей: ${state.kids})</h4>
+            <h4>Примерно на одного ребёнка (детей: ${state.kids})</h4>
             <table class="cost">
-              <tr><td>Вход и программа</td><td>${c.unknown ? "уточнить" : c.program ? rub(c.program) : "0 ₽"}</td></tr>
+              <tr><td>Вход и программа${c.groups > 1 ? ` — ${c.groups} ${plural(c.groups, "группа", "группы", "групп")}` : ""}</td><td>${c.unknown ? "уточнить" : c.program ? rub(c.program) : "0 ₽"}</td></tr>
               <tr><td>Автобус — ${esc(c.busNote)}</td><td>${c.bus ? "≈ " + rub(c.bus) : "0 ₽"}</td></tr>
-              <tr class="total"><td>Итого</td><td>${c.unknown ? (c.bus ? "≈ " + rub(c.bus) + " + программа" : "программа по запросу") : c.total ? "≈ " + rub(c.total) : "бесплатно"}</td></tr>
+              <tr class="total"><td>Итого</td><td>${c.unknown ? (c.bus ? "≈ " + rub(c.bus) + " + программа" : "цена уточняется") : c.total ? "≈ " + rub(c.total) : "0 ₽"}</td></tr>
             </table>
             ${c.programNote ? `<p class="src" style="margin-top:6px">${esc(c.programNote)}</p>` : ""}
           </div>
           ${e.program ? `<div><h4>Программа</h4><p>${esc(e.program)}</p></div>` : ""}
-          ${e.days || e.season ? `<div><h4>Когда</h4><p>${esc([e.days, e.season].filter(Boolean).join(". "))}</p></div>` : ""}
-          ${e.booking ? `<div><h4>Как записаться</h4><p>${esc(e.booking)}</p></div>` : ""}
-          ${e.lesson_day ? `<div><h4>Учебный день в музее</h4><p>Музей участвует в бесплатном городском проекте: в будний день класс проводит уроки в музее, город даёт автобус. Записывает школа на museumday.mgpu.ru.</p></div>` : ""}
+          ${e.days || e.season ? `<div><h4>Когда</h4><p>${esc([e.days, e.season].filter(Boolean).map(clean).join(". ") + ".")}</p></div>` : ""}
+          ${e.booking ? `<div><h4>Как записывают класс</h4><p>${esc(e.booking)}</p></div>` : ""}
+          ${e.lesson_day ? `<div><h4>Ещё вариант: «Учебный день в музее»</h4><p>Отдельная бесплатная программа для будних дней: учитель проводит в музее уроки по его материалам, автобус — по заявке школы. Подробнее — в блоке «Как это устроено».</p></div>` : ""}
           ${e.cautions ? `<div class="warn"><h4>Учесть</h4><p>${esc(e.cautions)}</p></div>` : ""}
           ${e.address ? `<div><h4>Где</h4><p>${esc(e.address)} · ${map}</p></div>` : ""}
           <p class="src">Источники: ${sources || "—"}${e.photo_credit ? `<br>Фото: ${e.photo_page ? `<a href="${esc(e.photo_page)}" target="_blank" rel="noopener">${esc(e.photo_credit)}</a>` : esc(e.photo_credit)}` : ""}</p>
@@ -231,26 +238,20 @@ function render() {
     best:  (a, b) => b.s - a.s || a.c.total - b.c.total,
     price: (a, b) => (a.c.unknown - b.c.unknown) || a.c.total - b.c.total || b.s - a.s,
     near:  (a, b) => (a.e._travel ?? 999) - (b.e._travel ?? 999),
-    name:  (a, b) => a.e.title.localeCompare(b.e.title, "ru"),
+    name:  (a, b) => sortKey(a.e.title).localeCompare(sortKey(b.e.title), "ru"),
   }[state.sort];
   rows.sort(by);
+  if (state.q) {  // совпадение в названии — выше
+    const q = norm(state.q);
+    rows.sort((a, b) => norm(b.e.title).includes(q) - norm(a.e.title).includes(q));
+  }
   $("#cards").innerHTML = rows.map(({ e, c }) => card(e, c)).join("");
   $("#empty").hidden = rows.length > 0;
-  $("#resultCount").textContent = `${rows.length} ${plural(rows.length, "вариант", "варианта", "вариантов")}`;
-  renderStats();
-}
-
-function renderStats() {
-  const cs = ALL.map((e) => cost(e, state.kids));
-  const free = cs.filter((c) => c.total === 0 && !c.unknown).length;
-  const cheap = cs.filter((c) => c.total <= 700 && !c.unknown).length;
-  const fb = ALL.filter((e) => e.free_bus === "yes" || e.bus_included).length;
-  $("#heroStats").innerHTML = [
-    [ALL.length, plural(ALL.length, "вариант", "варианта", "вариантов")],
-    [free, "полностью бесплатно"],
-    [cheap, "укладываются в 700 ₽"],
-    [fb, "с бесплатным автобусом"],
-  ].map(([n, t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join("");
+  const onlyQuery = state.q && filterCount() === 1;
+  $("#empty").textContent = onlyQuery ? `По запросу «${state.q}» ничего не нашлось — попробуйте другое слово.` : "Ничего не нашлось — снимите часть фильтров или нажмите «Сбросить фильтры».";
+  const found = `${rows.length} ${plural(rows.length, "вариант", "варианта", "вариантов")}`;
+  $("#resultCount").textContent = found;
+  $("#applyFilters").textContent = rows.length ? `Показать ${found}` : "Ничего не нашлось";
 }
 
 /* ---------- calendar ---------- */
@@ -266,63 +267,69 @@ function renderCalendar() {
   ];
   const months = ["Январь", "Февраль", "Март", "Апрель", "Май"];
   const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-  let html = "", total = 0;
+  let html = "";
   months.forEach((name, m) => {
     let days = "", ok = 0;
     for (let d = new Date(2027, m, 1); d.getMonth() === m; d.setDate(d.getDate() + 1)) {
       if (d.getDay() !== 6) continue;
       const k = iso(d), o = off.find(([a, b]) => k >= a && k <= b);
       if (!o) ok++;
-      days += `<span class="cal-day${o ? " off" : ""}" title="${o ? o[2] : "можно"}">${d.getDate()}${o ? `<small>${o[2]}</small>` : ""}</span>`;
+      days += `<span class="cal-day${o ? " off" : ""}"${o ? ` title="${o[2]}"` : ""}>${d.getDate()}${o ? `<small>${o[2]}</small>` : ""}</span>`;
     }
-    total += ok;
-    html += `<div class="cal-month"><h3>${name}</h3><div class="cal-days">${days}</div><div class="cal-count">${ok} ${plural(ok, "свободная суббота", "свободные субботы", "свободных суббот")}</div></div>`;
+    html += `<div class="cal-month"><h3>${name}</h3><div class="cal-days">${days}</div><div class="cal-count">вне каникул: ${ok}</div></div>`;
   });
   $("#calendar").innerHTML = html;
-  $("#calTitle").textContent = `Когда можно поехать: ${total} ${plural(total, "суббота", "субботы", "суббот")} на 9 поездок`;
 }
 
 /* ---------- how it works ---------- */
 const HOW = [
+  ["👪", "Кто что делает", `
+    <ul>
+      <li>Родители смотрят варианты и отмечают, куда хотели бы поехать.</li>
+      <li>Учитель выбирает поездки и согласует их со школой. Записывает класс и подаёт заявку на бесплатный автобус школа — телефоны в карточках нужны для этого.</li>
+      <li>Цена в карточке — примерная, на одного ребёнка при выбранном числе детей. Окончательную сумму называют площадка и перевозчик при записи.</li>
+      <li>Возраст в карточке — как его указывает площадка. Если там «7+», а кому-то в классе ещё 6, это уточняют при записи.</li>
+      <li>Если ребёнку что-то может не подойти — еда на мастер-классе, воск, живые животные, — посмотрите описание программы и скажите учителю.</li>
+    </ul>`],
   ["🚌", "Бесплатный автобус: «Музеи — детям»", `
     <p>Мосгортранс бесплатно возит группы школьников от дверей школы до городского музея и обратно — для детей и сопровождающих. Автобусы до 50 мест, с ремнями безопасности.</p>
     <ul>
-      <li>Заявку подаёт школа: форма есть в личном кабинете директора. По данным города, хватает недели до поездки (раньше уходил месяц).</li>
-      <li>Работает только для музеев из списка проекта — в карточках такие места отмечены «🚌 Бесплатный автобус».</li>
-      <li>Зоопарк, планетарий, Москвариум, Политех и частные музеи в список не входят — туда нужен заказной автобус.</li>
+      <li>Заявку подаёт школа, форма есть в личном кабинете директора. Срок подачи и свободные даты школа уточняет в Мосгортрансе.</li>
+      <li>Работает только для музеев из списка проекта — в карточках они отмечены «🚌 Бесплатный автобус по заявке школы».</li>
+      <li>Зоопарк, планетарий, Москвариум и Политех в список не входят. Для мест не из списка в цене карточки заложен заказной автобус.</li>
     </ul>
     <p><a href="https://www.mos.ru/city/projects/museums/children/" target="_blank" rel="noopener">Проект на mos.ru</a> · <a href="https://www.mos.ru/mayor/themes/2299/4926050/" target="_blank" rel="noopener">порядок бесплатных перевозок</a> · <a href="https://www.mos.ru/upload/shared/projects/museums/%D0%9F%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%8C_%D0%BC%D1%83%D0%B7%D0%B5%D0%B5%D0%B2_2026_%D0%9C%D0%94_%D0%B0%D0%BA%D1%83%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_1%20%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2026%D0%B3.pdf" target="_blank" rel="noopener">список музеев на 1.09.2026 (PDF)</a></p>`],
   ["🎟️", "Вход по «Москвёнку» и кто из взрослых проходит бесплатно", `
     <p>Московские школьники проходят в музеи проекта бесплатно: карту «Москвёнок» прикладывают у кассы. Если карты нет — подойдёт справка из школы.</p>
     <ul>
-      <li>Сопровождающие организованной группы — бесплатно: один на 8–11 детей, двое на 11–20, трое на 20–30.</li>
+      <li>Сопровождающие организованной группы тоже проходят бесплатно — двое-трое взрослых, в зависимости от числа детей. Сколько именно, скажет музей.</li>
       <li>Бесплатный — именно вход. Экскурсия или мастер-класс в музее может стоить отдельно — это учтено в цене карточек.</li>
     </ul>`],
   ["🏫", "«Учебный день в музее» — бесплатно, в будни", `
-    <p>Городской проект для школ: класс (до 30 человек) проводит в музее учебный день — 3–5 уроков по 45 минут. Уроки ведут сами учителя по готовым материалам музея, экскурсоводов нет. Город даёт автобусы, вход по картам.</p>
+    <p>Отдельный городской проект для школ: класс (до 30 человек) проводит в музее учебный день — 3–5 уроков по 45 минут. Уроки ведут сами учителя по готовым материалам музея, экскурсоводов нет. Автобус — по заявке школы, вход по картам.</p>
     <ul>
       <li>Среди площадок — Московский зоопарк, Дарвиновский музей, Царицыно, Коломенское, Измайлово, Музей космонавтики, ВДНХ, «Дедушкин чердак».</li>
       <li>Записывает школа на портале <a href="https://museumday.mgpu.ru/site/museums" target="_blank" rel="noopener">museumday.mgpu.ru</a>.</li>
-      <li>Хороший вариант для поездок в среду или пятницу — без денег родителей.</li>
+      <li>Подходит для будних дней, если школа согласует.</li>
     </ul>
     <p><a href="https://www.mos.ru/city/projects/museums/lesson/" target="_blank" rel="noopener">Проект на mos.ru</a></p>`],
   ["🎖️", "«Дороги Победы» — бесплатно, с автобусом и гидом", `
     <p>Программа для московских школьников 1–11 классов: бесплатный маршрут по музеям и мемориалам, автобус и экскурсовод включены.</p>
     <ul>
-      <li>Группа 40–50 человек (до 46 детей и до 4 взрослых) — то есть два класса вместе, например с параллельным.</li>
-      <li>Каждый ребёнок может поехать только один раз за учебный год.</li>
-      <li>Запись — 15 и 20 числа каждого месяца. <b>На январь — 20 декабря 2026 в 12:00.</b></li>
+      <li>Группа 40–50 человек (до 46 детей и до 4 взрослых) — например, вместе с параллельным классом.</li>
+      <li>Каждый ребёнок может поехать только один раз за учебный год. Тема — военная история.</li>
+      <li>Запись — 15 и 20 числа каждого месяца. Запись на январь объявлена на 20 декабря 2026 в 12:00 (это воскресенье; в правилах есть перенос с выходного на рабочий день — время лучше сверить у организатора).</li>
     </ul>
     <p><a href="https://anoarvt.ru/tours/besplatnye-ekskursii-po-moskve/" target="_blank" rel="noopener">Условия и запись</a></p>`],
   ["💸", "Если нужен заказной автобус", `
     <ul>
-      <li>Цены — от 1 100 до 4 000 ₽ в час, почти везде минимум «4 часа + 2 часа подачи». Итого обычно 9–18 тыс. ₽ за автобус. В карточках заложено ≈12 000 ₽.</li>
+      <li>Перевозчики берут от 1 100 до 4 000 ₽ в час и обычно минимум 6 часов (4 часа поездки и 2 часа подачи автобуса). Выходит 9–18 тыс. ₽ за автобус. В карточках для сравнения заложено ≈12 000 ₽.</li>
       <li>Бронировать лучше за 3–4 недели. Уведомление в ГИБДД подаёт перевозчик.</li>
-      <li>С 1 сентября 2026 года перевозку детских групп регулирует новое постановление правительства № 680. Детей до 7 лет нельзя везти, если маршрут по графику дольше 4 часов.</li>
-      <li>Совет: автобус на 45–50 мест можно разделить с параллельным классом — на ребёнка выйдет почти вдвое дешевле.</li>
+      <li>С 1 сентября 2026 года перевозку детских групп регулирует постановление правительства № 680. Для детей младше 7 лет время в пути по графику не должно быть больше 4 часов — это не то же самое, что минимальный заказ автобуса.</li>
+      <li>Автобус на 45–50 мест можно разделить с параллельным классом — на ребёнка выйдет дешевле.</li>
     </ul>
     <p><a href="https://pomoskve.ru/kak-organizovat-shkolnuyu-ekskursiyu-v-moskve-gaid-dlya-roditelya/" target="_blank" rel="noopener">Гид для родителей</a> · <a href="https://www.klavto.ru/arenda/school-bus/" target="_blank" rel="noopener">пример цен перевозчика</a></p>`],
-  ["❓", "Что уточнить у учителя и школы", `
+  ["❓", "Что нужно будет согласовать со школой", `
     <ul>
       <li>Подаёт ли школа заявки на бесплатный автобус Мосгортранса («Музеи — детям») и кто этим занимается?</li>
       <li>Можно ли ехать в субботу на бесплатном автобусе, или только в будни?</li>
@@ -354,6 +361,18 @@ async function init() {
     f.classList.toggle("open", open);
     $("#filterToggle").setAttribute("aria-expanded", open);
   });
+  $("#applyFilters").addEventListener("click", () => {
+    $("#filters").classList.remove("open");
+    $("#filterToggle").setAttribute("aria-expanded", "false");
+    $("#resultCount").scrollIntoView({ block: "start" });
+  });
+  const toF = $("#toFilters"), cat = $("#catalog"), tb = $(".toolbar");
+  const onScroll = () => {
+    const r = cat.getBoundingClientRect(), t = tb.getBoundingClientRect();
+    toF.hidden = !(t.bottom < 0 && r.bottom > innerHeight);
+  };
+  addEventListener("scroll", onScroll, { passive: true });
+  toF.addEventListener("click", (ev) => { ev.preventDefault(); tb.scrollIntoView({ block: "start" }); });
   $("#resetFilters").addEventListener("click", () => {
     Object.assign(state, { q: "", price: "any", travel: "any" });
     ["cat", "fmt", "days", "flags"].forEach((k) => state[k].clear());
