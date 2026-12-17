@@ -60,15 +60,16 @@ class Votes:
         valid = self.places()
         with self.lock:
             rows = self.db.execute("select place, count(*) from hearts group by place").fetchall()
-            voters = self.db.execute("select count(distinct device) from hearts").fetchone()[0]
+            voters = len({d for d, p in self.db.execute("select device, place from hearts") if p in valid})
             mine = [p for (p,) in self.db.execute("select place from hearts where device=?", (device,))] if device else []
         return {"counts": {p: n for p, n in rows if p in valid}, "voters": voters,
                 "mine": [p for p in mine if p in valid], "limit": LIMIT}
 
     def toggle(self, device, place, on):
+        valid = self.places()  # места, убранные с сайта, лимит не съедают (их отметки остаются в базе)
         with self.lock:
             if on:
-                n = self.db.execute("select count(*) from hearts where device=?", (device,)).fetchone()[0]
+                n = sum(p in valid for (p,) in self.db.execute("select place from hearts where device=?", (device,)))
                 have = self.db.execute("select 1 from hearts where device=? and place=?", (device, place)).fetchone()
                 if not have and n >= LIMIT:
                     return False
