@@ -157,6 +157,50 @@
   ]
  },
  {
+  "id": "timiryazev-biology-museum",
+  "title": "Биологический музей Тимирязева: от грибов до динозавров",
+  "place": "Государственный биологический музей имени К. А. Тимирязева",
+  "program": "Осмотр залов с учителем, без экскурсовода",
+  "address": "Москва, Малая Грузинская ул., 15",
+  "lat": 55.764353,
+  "lon": 37.571533,
+  "cat": "nature",
+  "formats": [
+   "interactive"
+  ],
+  "age": "1–11 классы",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Московским школьникам вход бесплатный по «Москвёнку» (проект «Музеи — детям»). Класс осматривает залы с учителем — так музей разрешает организованным группам. Взрослый билет — 500 ₽. Экскурсия с экскурсоводом — платно и отдельно."
+  },
+  "price_note": "Осмотр с учителем, без экскурсовода. Взрослые — по билету 500 ₽.",
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт, ср, пт, сб 10:00–18:00, чт 12:00–21:00, вс 11:00–18:00. Последний вторник месяца — санитарный день.",
+  "season": "Круглый год",
+  "booking": "Без экскурсии записываться не нужно, но музей просит перед приездом позвонить в экскурсионное бюро +7 (495) 544-38-38 и уточнить, не заняты ли залы. Учитель может бесплатно забронировать зал музея для своего урока на 60 минут. Детям — карта «Москвёнок» или справка из школы.",
+  "highlights": [
+   "Зайдут в старинный особняк, похожий на сказочный терем",
+   "Увидят растения и животных — от грибов и орхидей до динозавров",
+   "Пройдут залы о том, как устроены растения и живые организмы"
+  ],
+  "cautions": "Без экскурсовода — рассказывает учитель. Залы небольшие и часто заняты экскурсиями — перед поездкой позвонить. У музея несколько площадок: ехать на Малую Грузинскую, 15.",
+  "photo": "img/timiryazev-biology-museum.webp",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hall_5_of_rusian_state_biological_museum_named_after_timiryazev.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Hall_5_of_rusian_state_biological_museum_named_after_timiryazev.jpg",
+  "photo_credit": "Sakrob / Wikimedia Commons · CC BY-SA 3.0",
+  "sources": [
+   "https://www.gbmt.ru/ru/excursion/teacher/",
+   "https://museum.cpm.moscow/museums/154",
+   "https://www.mos.ru/city/projects/museums/children/",
+   "https://www.gbmt.ru/ru/ticket/",
+   "https://commons.wikimedia.org/wiki/File:Hall_5_of_rusian_state_biological_museum_named_after_timiryazev.jpg"
+  ]
+ },
+ {
   "id": "orlov-paleontology-museum",
   "title": "Палеонтологический музей: динозавры",
   "place": "Палеонтологический музей имени Ю. А. Орлова Палеонтологического института имени А. А. Борисяка РАН",
@@ -201,50 +245,6 @@
    "https://www.paleo.ru/museum/",
    "https://experience.tripster.ru/sights/246931-paleontologicheskij-muzej-im-yu-a-orlova/",
    "https://commons.wikimedia.org/wiki/File:Paleontology_museum_moscow.jpg"
-  ]
- },
- {
-  "id": "kuzminki-ecocenter",
-  "title": "Экоцентр «Кузьминки»: козы и птицы",
-  "place": "Эколого-просветительский центр «Кузьминки» Государственного природоохранного центра Москвы",
-  "program": "Коза-дереза",
-  "address": "Москва, Кузьминская ул., 10, стр. 1, экоцентр у вольерного комплекса",
-  "lat": 55.693358,
-  "lon": 37.788171,
-  "cat": "nature",
-  "formats": [
-   "tour"
-  ],
-  "age": "6+",
-  "price": {
-   "kind": "free",
-   "child_rub": 0,
-   "text": "Посещение бесплатное — так в каталоге городской олимпиады (museum.cpm.moscow) и в районной газете. Дату и программу для класса согласовать по телефону."
-  },
-  "free_bus": "no",
-  "days": "Группа по договорённости. Режим открытого доступа в тёплый сезон 2025 года — Вт–Вс 10:00–17:00. Сеансы 2027 года не опубликованы.",
-  "days_label": "только май",
-  "season": "Лучше в мае: вольеры на улице, больше птиц",
-  "booking": "+7 (495) 377-35-93, TuninskyOL@eco.mos.ru. При записи экоцентр уточнит дату, размер группы и место высадки.",
-  "highlights": [
-   "Посмотрят на коз, овцу и белок",
-   "Узнают, как ухаживают за животными",
-   "В тёплый сезон увидят фазанов, гусей и других птиц"
-  ],
-  "cautions": "Мини-ферма принимает группы с мая по сентябрь — из наших месяцев подходит только май. Программа на улице, рядом живые животные: если ребёнок их боится или у него аллергия, это стоит учесть.",
-  "photo": "img/kuzminki-ecocenter.webp",
-  "photo_url": "https://mag.shkolamoskva.ru/wp-content/uploads/2018/03/Sloj-109-1.png",
-  "photo_page": "https://mag.shkolamoskva.ru/ekologo-prosvetitelskij-tsentr-kuzminki/",
-  "photo_credit": "Пресс-служба природно-исторического парка «Кузьминки-Люблино» / «Школа.Москва» · лицензия не указана",
-  "sources": [
-   "https://www.kuzpark.ru/kuzpark/ru/excursions/o_17503",
-   "https://mosecopros.ru/kuzminki",
-   "https://uv-kurier.ru/wp-content/uploads/2024/06/YVK_19_2024.pdf#page=14",
-   "https://mdn.ru/download/BED/2026/bed-2026_list.pdf#page=8",
-   "https://yandex.com/maps/?text=55.693358%2C37.788171",
-   "https://mag.shkolamoskva.ru/ekologo-prosvetitelskij-tsentr-kuzminki/",
-   "https://www.kuzpark.ru/kuzpark/ru/news/o_25122",
-   "https://uv-kurier.ru/2024/06/13/v-volernyj-kompleks-ekotsentra-kuzminki-vernulis-fazany/"
   ]
  },
  {
@@ -1331,5 +1331,72 @@
    "https://www.culture.ru/institutes/59941/muzei-unikalnykh-kukol",
    "https://yandex.com/maps/213/moscow/house/ulitsa_pokrovka_13s2/Z04YcANkTU0BQFtvfXt0eH9gYA%3D%3D/inside/"
   ]
+ },
+ {
+  "title": "Экоцентр «Воробьёвы горы»: экологичная квартира",
+  "place": "Эколого-просветительский центр «Воробьёвы горы» (природоохранный центр Москвы)",
+  "program": "Интерактивная экспозиция «Экология нашего дома»",
+  "address": "Москва, Андреевская наб., 1",
+  "lat": 55.712533,
+  "lon": 37.576232,
+  "cat": "nature",
+  "formats": [
+   "interactive"
+  ],
+  "age": "1–11 классы",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Посещение бесплатное — так в каталоге городской олимпиады («Всегда бесплатно»). Заказной автобус — отдельно."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт, чт и сб 11:00–17:00, по предварительной записи.",
+  "booking": "Запись по телефону +7 (495) 225-65-92 (портал priroda.mos.ru, через который записывались раньше, сейчас не работает).",
+  "highlights": [
+   "Зайдут в макет обычной городской квартиры",
+   "На знакомых вещах сравнят, как пользоваться ими бережнее к природе",
+   "Экспозиция из интерактивных модулей — можно трогать и пробовать"
+  ],
+  "cautions": "Сменная обувь обязательна для детей и взрослых. Как проходит посещение для класса и сколько длится — уточнить при записи.",
+  "sources": [
+   "https://museum.cpm.moscow/museums/271"
+  ],
+  "id": "vorobyovy-gory-ecocenter"
+ },
+ {
+  "title": "«Русская изба»: музей, где всё можно трогать",
+  "place": "Трогательный музей «Русская изба» — школьный музей на Балаклавском проспекте",
+  "program": "Посещение музея-избы",
+  "address": "Москва, Балаклавский проспект, д. 3, корп. А",
+  "lat": 55.6391,
+  "lon": 37.611293,
+  "cat": "history",
+  "formats": [
+   "interactive"
+  ],
+  "age": "1–4 классы",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Бесплатно — так в каталоге городской олимпиады. Заказной автобус — отдельно."
+  },
+  "free_bus": "no",
+  "saturday": true,
+  "weekdays": true,
+  "days": "Вт и чт 14:00–18:00, сб 10:00–15:00, по записи.",
+  "booking": "Запись по телефону или в мессенджере: +7 (906) 744-00-55. Запись на месяц открывается 1-го числа этого месяца.",
+  "highlights": [
+   "Побывают в русской избе",
+   "Вещи предков можно трогать — поэтому музей и называется «Трогательный»",
+   "Познакомятся с бытом наших прабабушек и прадедушек"
+  ],
+  "cautions": "Музей школьный и небольшой: сколько детей принимают за раз, уточнить при записи — класс, скорее всего, разделят на группы. Сменная обувь обязательна для детей и взрослых.",
+  "sources": [
+   "https://museum.cpm.moscow/museums/754",
+   "https://sch1179u.mskobr.ru/o-nas/obshchestvennaya-zhizn/shkolnyiy-muzey"
+  ],
+  "id": "russkaya-izba-museum"
  }
 ]
