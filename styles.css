@@ -133,6 +133,7 @@ img { max-width: 100%; display: block; }
 .badge-bus { background: #3a6fd8; color: #fff; }
 .price-tag { position: absolute; z-index: 2; right: 10px; bottom: 10px; background: var(--ink); color: #fff; font-weight: 900; font-size: 18px; padding: 6px 12px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,.2); }
 .price-tag small { font-size: 12px; font-weight: 700; opacity: .8; }
+.price-tag .price-bus { display: block; text-align: right; }
 .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .cat-line { font-size: 13px; font-weight: 900; text-transform: uppercase; letter-spacing: .04em; }
 .card h3 { margin: 0; font-size: 21px; line-height: 1.2; font-weight: 900; }

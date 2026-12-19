@@ -22,7 +22,7 @@ const FMTS = {
   show:        "Шоу и спектакль",
 };
 const PRICE_OPTS = [
-  ["any", "Любая"], ["free", "Бесплатно"], ["300", "до 300 ₽"], ["700", "до 700 ₽"], ["1200", "до 1200 ₽"],
+  ["any", "Любая"], ["free", "Вход бесплатный"], ["300", "до 300 ₽"], ["700", "до 700 ₽"], ["1200", "до 1200 ₽"],
 ];
 const TRAVEL_OPTS = [["any", "Любая"], ["30", "до 30 мин"], ["45", "до 45 мин"], ["60", "до 1 часа"]];
 const DAY_OPTS = [["sat", "Суббота"], ["weekday", "Будни"]];
@@ -162,7 +162,7 @@ function matches(e, c) {
     if (!norm(state.q).split(/\s+/).every((w) => hay.includes(w))) return false;
   }
   if (state.price !== "any" && c.unknown) return false;
-  if (state.price === "free" && c.total > 0) return false;
+  if (state.price === "free" && c.program > 0) return false;  // бесплатные вход и программа; автобус может быть заказным (решение владельца 19.12.2026)
   if (state.price === "300" && c.total > 300) return false;
   if (state.price === "700" && c.total > 700) return false;
   if (state.price === "1200" && c.total > 1200) return false;
@@ -180,7 +180,7 @@ function matches(e, c) {
 function card(e, c) {
   const cat = CATS[e.cat] || { label: "", emoji: "📍", color: "#888" };
   const badges = [];
-  if (c.total === 0 && !c.unknown) badges.push(`<span class="badge free">Бесплатно</span>`);
+  if (c.program === 0 && !c.unknown) badges.push(`<span class="badge free">Вход бесплатный</span>`);
   if (e.free_bus === "yes") badges.push(`<span class="badge badge-bus">🚌 Бесплатный автобус по заявке школы</span>`);
   else if (e.bus_included) badges.push(`<span class="badge badge-bus">🚌 Автобус включён</span>`);
   const priceTag = c.unknown ? (c.bus ? `≈ ${rub(c.bus)} + программа` : "цена уточняется") : c.total === 0 ? "0 ₽" : `≈ ${rub(c.total)}`;
@@ -205,7 +205,7 @@ function card(e, c) {
       <div class="ph" aria-hidden="true">${cat.emoji}</div>
       ${photo}
       <div class="badges">${badges.join("")}</div>
-      <div class="price-tag" title="примерно на одного ребёнка: вход, программа и автобус">${priceTag}<small> / реб.</small></div>
+      <div class="price-tag" title="примерно на одного ребёнка: вход, программа и автобус">${priceTag}<small> / реб.</small>${c.program === 0 && c.bus && !c.unknown ? `<small class="price-bus">это автобус</small>` : ""}</div>
     </div>
     <div class="card-body">
       <div class="cat-line" style="color:${cat.color}">${cat.emoji} ${esc(cat.label)}${fm ? ` · <span style="color:var(--muted)">${esc(fm)}</span>` : ""}</div>
