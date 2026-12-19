@@ -74,7 +74,7 @@
   "price": {
    "kind": "free",
    "child_rub": 0,
-   "text": "Расчёт предполагает бесплатный вход для детей по льготе зоопарка для московских школьников; условия льготы и нужные документы уточняют при записи. Взрослый билет — 1 700 ₽. Экскурсовод по желанию: ориентир 7 500 ₽ за группу до 10 человек (по сторонним сайтам, уточнить в зоопарке)."
+   "text": "Вход бесплатный детям до 17 лет с московской регистрацией — так пишут путеводители со ссылкой на сайт зоопарка; подтвердить при записи. Ребёнок без московской регистрации — около 1 000 ₽, взрослый — 1 700 ₽. Экскурсовод по желанию: ориентир 7 500 ₽ за группу до 10 человек (по сторонним сайтам, уточнить в зоопарке)."
   },
   "price_note": "Цена — прогулка без экскурсовода. С экскурсоводом выйдет дороже 1 200 ₽.",
   "free_bus": "no",
@@ -97,61 +97,15 @@
   "sources": [
    "https://moscowzoo.ru/visitors/excursions",
    "https://moscowzoo.ru/visitors/tickets",
+   "https://travel2moscow.com/attractions/moskovskiy-zoopark/",
    "https://mos-tour.com/tours/ekskursiya_v_moskovskij_zoopark/",
    "https://moskvaved.ru/populyarnye-ekskursii/fermy-i-pitomniki/ekskursiya-v-moskovskiy-zoopark/",
    "https://t.me/s/Moscowzoo_official?before=4497",
-   "https://www.mos.ru/upload/documents/files/4084/Prikaz699_ODot15avgusta.pdf#page=2",
    "https://transport.mos.ru/mostrans/all_news/126054",
    "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_-_Moscow_zoo%2C_Moscow.jpg",
    "https://moscowzoo.ru/visitors/tickets/buy-ticket",
    "https://7holmov-moscow.ru/blog/zoopark",
    "https://moscowzoo.moscow/kupit-bilet"
-  ]
- },
- {
-  "id": "moskvarium",
-  "title": "Москвариум: акулы и скаты",
-  "place": "Центр океанографии и морской биологии «Москвариум»",
-  "program": "Самостоятельный осмотр по городской олимпиаде «Музеи. Парки. Усадьбы»",
-  "address": "Москва, просп. Мира, 119, стр. 23, ВДНХ",
-  "lat": 55.83331,
-  "lon": 37.6194,
-  "cat": "nature",
-  "formats": [
-   "tour"
-  ],
-  "teacher_pick": "mentioned",
-  "age": "младшие школьники",
-  "duration_min": 50,
-  "group_max": 35,
-  "price": {
-   "kind": "free",
-   "child_rub": 0,
-   "text": "Вход бесплатный для участников городской олимпиады «Музеи. Парки. Усадьбы» в отдельные среды: 20 и 27 января, 17 и 24 февраля, 17 и 24 марта — если заявке достанутся места. В остальные дни детский билет 950 ₽ (пн–чт) или 1 100 ₽ (пт–вс), без экскурсовода. ≈600 ₽ на карточке — это заказной автобус при бесплатном входе."
-  },
-  "price_note": "0 ₽ за вход — только по олимпиаде, если заявке достанутся места (их разыгрывают). В обычный день ≈1 550–1 700 ₽.",
-  "free_bus": "no",
-  "saturday": false,
-  "weekdays": true,
-  "days": "Олимпиада: 20 и 27 января, 17 и 24 февраля, 17 и 24 марта (среды). Обычное посещение — ежедневно 10:00–20:00, кроме санитарных дней.",
-  "days_label": "отдельные среды января–марта",
-  "booking": "Дети участвуют в олимпиаде «Музеи. Парки. Усадьбы» командами до 10 человек. Заявка — во вторую пятницу месяца с 10:00 до 18:00 по ссылке на странице музея на museum.cpm.moscow; места разыгрывают, ответ — письмом в течение 3 дней.",
-  "highlights": [
-   "Увидят акул, скатов и рыб-клоунов",
-   "Сравнят обитателей моря и рек"
-  ],
-  "cautions": "Бесплатно — только по городской олимпиаде «Музеи. Парки. Усадьбы»: в отдельные среды января–марта организатор разыгрывает места среди заявок, команды — до 10 детей. Ехать классом можно, когда места подтвердят для всех команд. Взрослые платят 1 450 ₽. Вне олимпиады при 29 детях с автобусом выйдет около 1 360 ₽ (пн–чт) или 1 510 ₽ (пт–вс) на ребёнка. 18 января 2027 — санитарный день.",
-  "photo": "img/moskvarium.webp",
-  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/VDNKh_Moskvarium.jpg/1280px-VDNKh_Moskvarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "photo_page": "https://commons.wikimedia.org/wiki/File:VDNKh_Moskvarium.jpg",
-  "photo_credit": "Dmitry Ivanov, CC BY-SA 4.0, Wikimedia Commons",
-  "sources": [
-   "https://moskvarium.ru/lectures/exkursiya-dlya-organizovanih-grup/tayni_carstva_neptyna/",
-   "https://moskvarium.ru/prices/",
-   "https://moskvarium.ru/about/news/spetsialnye-programmy-dlya-shkolnykh-grupp/",
-   "https://kartogid.ru/moskva-moskvarium.html",
-   "https://museum.cpm.moscow/museums/365",
-   "https://moskvarium.ru/excursion/"
   ]
  },
  {
@@ -247,6 +201,50 @@
    "https://www.paleo.ru/museum/",
    "https://experience.tripster.ru/sights/246931-paleontologicheskij-muzej-im-yu-a-orlova/",
    "https://commons.wikimedia.org/wiki/File:Paleontology_museum_moscow.jpg"
+  ]
+ },
+ {
+  "id": "kuzminki-ecocenter",
+  "title": "Экоцентр «Кузьминки»: козы и птицы",
+  "place": "Эколого-просветительский центр «Кузьминки» Государственного природоохранного центра Москвы",
+  "program": "Коза-дереза",
+  "address": "Москва, Кузьминская ул., 10, стр. 1, экоцентр у вольерного комплекса",
+  "lat": 55.693358,
+  "lon": 37.788171,
+  "cat": "nature",
+  "formats": [
+   "tour"
+  ],
+  "age": "6+",
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Посещение бесплатное — так в каталоге городской олимпиады (museum.cpm.moscow) и в районной газете. Дату и программу для класса согласовать по телефону."
+  },
+  "free_bus": "no",
+  "days": "Группа по договорённости. Режим открытого доступа в тёплый сезон 2025 года — Вт–Вс 10:00–17:00. Сеансы 2027 года не опубликованы.",
+  "days_label": "только май",
+  "season": "Лучше в мае: вольеры на улице, больше птиц",
+  "booking": "+7 (495) 377-35-93, TuninskyOL@eco.mos.ru. При записи экоцентр уточнит дату, размер группы и место высадки.",
+  "highlights": [
+   "Посмотрят на коз, овцу и белок",
+   "Узнают, как ухаживают за животными",
+   "В тёплый сезон увидят фазанов, гусей и других птиц"
+  ],
+  "cautions": "Мини-ферма принимает группы с мая по сентябрь — из наших месяцев подходит только май. Программа на улице, рядом живые животные: если ребёнок их боится или у него аллергия, это стоит учесть.",
+  "photo": "img/kuzminki-ecocenter.webp",
+  "photo_url": "https://mag.shkolamoskva.ru/wp-content/uploads/2018/03/Sloj-109-1.png",
+  "photo_page": "https://mag.shkolamoskva.ru/ekologo-prosvetitelskij-tsentr-kuzminki/",
+  "photo_credit": "Пресс-служба природно-исторического парка «Кузьминки-Люблино» / «Школа.Москва» · лицензия не указана",
+  "sources": [
+   "https://www.kuzpark.ru/kuzpark/ru/excursions/o_17503",
+   "https://mosecopros.ru/kuzminki",
+   "https://uv-kurier.ru/wp-content/uploads/2024/06/YVK_19_2024.pdf#page=14",
+   "https://mdn.ru/download/BED/2026/bed-2026_list.pdf#page=8",
+   "https://yandex.com/maps/?text=55.693358%2C37.788171",
+   "https://mag.shkolamoskva.ru/ekologo-prosvetitelskij-tsentr-kuzminki/",
+   "https://www.kuzpark.ru/kuzpark/ru/news/o_25122",
+   "https://uv-kurier.ru/2024/06/13/v-volernyj-kompleks-ekotsentra-kuzminki-vernulis-fazany/"
   ]
  },
  {
@@ -762,49 +760,6 @@
   ]
  },
  {
-  "id": "soyuzmultfilm",
-  "title": "«Союзмультфильм»: музей анимации",
-  "place": "Киностудия «Союзмультфильм», экскурсионная площадка «Союзмультклуб»",
-  "program": "Музей анимации по городской олимпиаде «Музеи. Парки. Усадьбы»",
-  "address": "Москва, ул. Академика Королёва, 21, стр. 1",
-  "lat": 55.82103,
-  "lon": 37.60114,
-  "cat": "production",
-  "formats": [
-   "tour"
-  ],
-  "age": "6+",
-  "duration_min": 120,
-  "price": {
-   "kind": "free",
-   "child_rub": 0,
-   "text": "Бесплатный осмотр музея анимации — для участников городской олимпиады «Музеи. Парки. Усадьбы» в последний рабочий понедельник января, февраля и марта, при наличии мест. Программа с созданием своего мультфильма — 1 600 ₽ с ребёнка. ≈600 ₽ на карточке — это заказной автобус при бесплатном входе."
-  },
-  "price_note": "0 ₽ за вход — по олимпиаде, при наличии мест. Снять свой мультфильм — отдельная программа, ≈2 200 ₽.",
-  "free_bus": "no",
-  "saturday": false,
-  "weekdays": true,
-  "days": "Олимпиада — в последний рабочий понедельник января, февраля и марта. Обычная работа клуба — ежедневно 10:00–20:00 по записи.",
-  "days_label": "последний рабочий понедельник, январь–март",
-  "booking": "+7 (495) 308-00-30. Экскурсия в составе группы, от 10 человек бронируют по телефону. Есть билетная кнопка на сайте.",
-  "highlights": [
-   "Посещают мультимедийный музей анимации и «Золотую коллекцию»"
-  ],
-  "cautions": "Бесплатно — только по олимпиаде и в один день месяца. Свой мультфильм дети снимают только в платной программе: с автобусом около 2 200 ₽ с ребёнка.",
-  "photo": "img/soyuzmultfilm.webp",
-  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Soyuzmultfilm_%282019-01-30%29_15.jpg/1280px-Soyuzmultfilm_%282019-01-30%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "photo_page": "https://commons.wikimedia.org/wiki/File:Soyuzmultfilm_(2019-01-30)_15.jpg",
-  "photo_credit": "Евгений Самарин, CC BY 4.0, Wikimedia Commons",
-  "sources": [
-   "https://souzmultclub.ru/programs/excursions/kinostudiya2/",
-   "https://souzmultclub.ru/programs/",
-   "https://prawdom.ru/dom.php?hm=akademikakoroleva77_21+%EF%BF%BD%EF%BF%BD%EF%BF%BD.1",
-   "https://souzmultclub.ru/contacts/",
-   "https://souzmult.ru/contacts",
-   "https://museum.cpm.moscow/museums/576"
-  ]
- },
- {
   "id": "obraztsov-puppets",
   "title": "Театр Образцова: музей кукол",
   "place": "Музей театральных кукол Государственного академического Центрального театра кукол имени С. В. Образцова",
@@ -847,50 +802,6 @@
   ]
  },
  {
-  "id": "victory-museum",
-  "title": "Музей Победы: занятие о милосердии в годы войны",
-  "place": "ФГБУК «Центральный музей Великой Отечественной войны 1941–1945 гг.» (Музей Победы)",
-  "program": "Путешествие в историю. Вера в Победу",
-  "address": "Москва, площадь Победы, 3",
-  "lat": 55.73059,
-  "lon": 37.50406,
-  "cat": "history",
-  "formats": [
-   "tour",
-   "interactive"
-  ],
-  "age": "1 класс и старше",
-  "duration_min": 75,
-  "group_max": 25,
-  "price": {
-   "kind": "free",
-   "child_rub": 0,
-   "text": "Бесплатная групповая экскурсия для московских школьников."
-  },
-  "free_bus": "no",
-  "weekdays": true,
-  "days": "Будни, по записи; субботу уточнить.",
-  "booking": "+7 (499) 449-81-81, info@victorymuseum.ru. Уточнить условия бесплатного входа для детей и взрослых, лимит сопровождающих и дату.",
-  "highlights": [
-   "Знакомятся с экспозицией «Подвиг народа» и выполняют задания в рабочей тетради.",
-   "Узнают, как помогали раненым и откуда пошло выражение «сестра милосердия».",
-   "Слушают истории об участии священнослужителей и людей разных конфессий в военные годы."
-  ],
-  "cautions": "Тема — история войны и милосердия, в том числе роль священнослужителей. Субботние даты не подтверждены.",
-  "photo": "img/victory-museum.webp",
-  "photo_url": "https://victorymuseum.ru/upload/resize_cache/iblock/d40/ohiyyltxmx4p69ivnhjj3fshrzzl9vkx/850_500_1/ANDR8118.jpg",
-  "photo_page": "https://victorymuseum.ru/excursions/podvig-naroda/puteshestvie-v-istoriyu-vera-v-pobedu-dlya-shkolnykh-grupp-moskvy/",
-  "photo_credit": "Музей Победы, фото программы; открытая лицензия на странице не указана.",
-  "sources": [
-   "https://victorymuseum.ru/excursions/podvig-naroda/puteshestvie-v-istoriyu-vera-v-pobedu-dlya-shkolnykh-grupp-moskvy/",
-   "https://victorymuseum.ru/excursions/individualnye-ekskursii/?age=6%2B",
-   "https://victorymuseum.ru/excursions/sightseeing-tours/bitva-za-moskvu-pervaya-pobeda/",
-   "https://victorymuseum.ru/for-visitors/prices/",
-   "https://www.victorymuseum.ru/about/contacts/",
-   "https://experience.tripster.ru/sights/121125-muzej-pobedy/"
-  ]
- },
- {
   "id": "roads-of-victory",
   "title": "«Дороги Победы»: бесплатный маршрут по военной истории",
   "place": "АНО «Агентство развития внутреннего туризма»",
@@ -911,9 +822,9 @@
   "free_bus": "no",
   "bus_included": true,
   "no_location": true,
-  "days": "Дни поездок зависят от маршрута. Январская запись объявлена на 20 декабря 2026 года в 12:00. Общие правила также говорят о переносе бронирования с выходного на рабочий день, поэтому время нужно сверить у оператора.",
-  "season": "Январская волна объявлена. Даты на февраль–май 2027 не опубликованы.",
-  "booking": "Запись — через личный кабинет на anoarvt.ru 15 и 20 числа каждого месяца. Запись на январь объявлена на 20 декабря 2026 в 12:00; это воскресенье, а в правилах есть перенос записи с выходного на рабочий день — время лучше сверить у организатора.",
+  "days": "Дни поездок зависят от маршрута; свободные даты открываются в дни записи, 15 и 20 числа.",
+  "season": "Даты на февраль–май откроются в дни записи.",
+  "booking": "Запись — через личный кабинет на anoarvt.ru 15 и 20 числа каждого месяца: в 12:00 открываются свободные даты, их быстро разбирают.",
   "highlights": [
    "Маршрут по музеям и мемориалам военной истории Москвы с экскурсоводом",
    "Автобус от школы и обратно входит в программу",
@@ -1081,6 +992,57 @@
   ]
  },
  {
+  "id": "slovo-vdnh",
+  "title": "ВДНХ: музей «Слово» — от азбуки до книги",
+  "place": "Музей славянской письменности «Слово» на ВДНХ",
+  "program": "Обзорная экскурсия в Музее «Слово» для организованных школьных групп",
+  "address": "Москва, проспект Мира, д. 119, стр. 58, ВДНХ",
+  "lat": 55.832725,
+  "lon": 37.627031,
+  "cat": "history",
+  "formats": [
+   "tour"
+  ],
+  "teacher_pick": "mentioned",
+  "age": "1–7 классы",
+  "duration_min": 45,
+  "group_max": 30,
+  "price": {
+   "kind": "free",
+   "child_rub": 0,
+   "text": "Школьная экскурсия бесплатная по заявке от школы, один взрослый на 10 детей бесплатно."
+  },
+  "price_note": "0 ₽ — в будни по заявке школы.",
+  "free_bus": "yes",
+  "lesson_day": true,
+  "saturday": false,
+  "weekdays": true,
+  "days": "Вт–пт по будням, сеансы в 11:00, 12:30 и 17:00 после согласования. Сб для бесплатного школьного формата не указана.",
+  "season": "Регулярная программа в учебное время. Конкретную дату на январь–май 2027 согласует музей.",
+  "booking": "Не менее чем за 7 дней забронировать время по +7 (495) 544-34-00, затем направить скан заявки на бланке школы на slovo@vdnh.ru или admin_museum@vdnh.ru. ВДНХ указывает срок подтверждения в один рабочий день.",
+  "highlights": [
+   "Рассмотрят старинные рукописи и письменные принадлежности",
+   "Увидят, как выглядела первая печатная книга на Руси",
+   "Разберутся, зачем в старых книгах украшали первую букву"
+  ],
+  "cautions": "Бесплатный школьный сеанс — только вт–пт; после уроков подходит сеанс в 17:00. Письмо пером в эту экскурсию не входит.",
+  "photo": "img/slovo-vdnh.webp",
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/VDNKh_Decorative_tower_of_Pavilion_No_58_Ukraine_and_street_light.jpg/1280px-VDNKh_Decorative_tower_of_Pavilion_No_58_Ukraine_and_street_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:VDNKh_Decorative_tower_of_Pavilion_No_58_Ukraine_and_street_light.jpg",
+  "photo_credit": "Dmitry Ivanov, CC BY-SA 4.0, Wikimedia Commons",
+  "sources": [
+   "https://vdnh.ru/events/ekskursii-v-muzee-slovo-dlya-organizovannykh-shkolnykh-grupp/",
+   "https://vdnh.ru/School-excursions/",
+   "https://vdnh.ru/places/tsentr-slavyanskoy-pismennosti-slovo/",
+   "https://vdnh.ru/students-and-teachers/",
+   "https://museum.cpm.moscow/museums/459/visit",
+   "https://vdnh.ru/visitors/transport/",
+   "https://transport.mos.ru/mostrans/all_news/126054",
+   "https://commons.wikimedia.org/wiki/File:Moscow_Pavilion_No._58_Ukraine_at_the_VDNKh_2020-08_1596380658.JPG",
+   "https://www.mos.ru/upload/documents/files/9349/1_Prilojenie2_ReestrMNO.pdf#page=686"
+  ]
+ },
+ {
   "id": "zagorye-soviet-childhood",
   "title": "Загорье: игрушки и школьные вещи детей СССР",
   "place": "Галерея «Загорье», Объединение «Выставочные залы Москвы»",
@@ -1123,7 +1085,7 @@
   "id": "izmailovo-royal-estate",
   "title": "Усадьба Измайлово: остров и царские изразцы",
   "place": "Музей-заповедник «Коломенское — Измайлово», усадьба «Измайлово»",
-  "program": "Царская усадьба Измайлово, очный тур олимпиады «Музеи. Парки. Усадьбы»",
+  "program": "Царская усадьба Измайлово: выставки и остров, осмотр с учителем",
   "address": "Москва, городок им. Баумана, д. 2, стр. 14",
   "lat": 55.792,
   "lon": 37.763,
@@ -1131,24 +1093,23 @@
   "formats": [
    "interactive"
   ],
-  "age": "1–9 классы (олимпиада)",
   "price": {
    "kind": "free",
    "child_rub": 0,
    "text": "Для московских школьников по «Москвёнку» или Социальной карте вход бесплатный. Взрослый без льготы — 250 ₽ на основную выставку и 200 ₽ в открытое хранение."
   },
-  "price_note": "Это задания олимпиады без экскурсовода, а не экскурсия.",
+  "price_note": "Осмотр с учителем, без экскурсовода. Задания олимпиады здесь — только до 20 января.",
   "free_bus": "yes",
   "saturday": true,
   "weekdays": true,
-  "days_label": "вт–вс, до 31 марта",
-  "booking": "Сначала участники проходят заочный этап олимпиады, потом время визита согласуют с музеем: +7 (499) 614-88-80, доб. 808 или 811. Для командного зачёта класс делится на команды по 2–10 детей.",
+  "days_label": "вт–вс",
+  "booking": "Время визита группы согласовать с музеем: +7 (499) 614-88-80, доб. 808 или 811. Школьники проходят бесплатно по «Москвёнку» или Социальной карте.",
   "highlights": [
-   "Ищут ответы в двух выставках и в центральной части острова",
+   "Проходят две выставки и центральную часть острова",
    "Рассматривают печи и старинные изразцы",
    "Увидят макет острова и модель ботика Петра I"
   ],
-  "cautions": "Задания олимпиады «Музеи. Парки. Усадьбы», без экскурсовода; действуют до 31 марта 2027. Часть маршрута на улице, парковки на острове нет — место высадки согласовать заранее.",
+  "cautions": "Задания олимпиады «Музеи. Парки. Усадьбы» здесь действуют только до 20 января 2027 — в феврале–мае класс осматривает выставки и остров с учителем, без экскурсовода. Часть маршрута на улице, парковки на острове нет — место высадки согласовать заранее.",
   "photo": "img/izmailovo-royal-estate.webp",
   "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Moscow._Izmaylovo_Estate._Front_gate_P5140046_2685.jpg/1280px-Moscow._Izmaylovo_Estate._Front_gate_P5140046_2685.jpg",
   "photo_page": "https://commons.wikimedia.org/wiki/File:Moscow._Izmaylovo_Estate._Front_gate_P5140046_2685.jpg",
